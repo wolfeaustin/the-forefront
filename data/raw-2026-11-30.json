@@ -1,0 +1,345 @@
+{
+  "date": "2026-11-30",
+  "fetchedAt": "2026-11-30T10:10:36.583Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Invest Like the Best",
+      "error": "Request timed out after 15000ms"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "publishedAt": "2026-11-30T03:49:48.000Z",
+      "snippet": "236 points · 107 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50695539",
+      "hnPoints": 236
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The state of Rust allocators in 2026: stabilised",
+      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+      "publishedAt": "2026-11-28T09:42:09.000Z",
+      "snippet": "96 points · 20 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50676130",
+      "hnPoints": 96
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "publishedAt": "2026-11-29T23:31:48.000Z",
+      "snippet": "274 points · 129 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693569",
+      "hnPoints": 274
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "publishedAt": "2026-11-29T23:39:37.000Z",
+      "snippet": "371 points · 147 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693649",
+      "hnPoints": 371
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "publishedAt": "2026-11-29T17:02:54.000Z",
+      "snippet": "412 points · 103 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50689816",
+      "hnPoints": 412
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "publishedAt": "2026-11-29T23:36:19.000Z",
+      "snippet": "189 points · 81 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693617",
+      "hnPoints": 189
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "publishedAt": "2026-11-29T23:42:42.000Z",
+      "snippet": "236 points · 203 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693701",
+      "hnPoints": 236
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "publishedAt": "2026-11-29T23:36:54.000Z",
+      "snippet": "99 points · 30 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693623",
+      "hnPoints": 99
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "publishedAt": "2026-11-29T17:26:09.000Z",
+      "snippet": "244 points · 131 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50690043",
+      "hnPoints": 244
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "publishedAt": "2026-11-29T17:12:02.000Z",
+      "snippet": "231 points · 73 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50689903",
+      "hnPoints": 231
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "publishedAt": "2026-11-29T23:02:27.000Z",
+      "snippet": "578 points · 295 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50693315",
+      "hnPoints": 578
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "publishedAt": "2026-11-30T01:40:11.000Z",
+      "snippet": "83 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50694650",
+      "hnPoints": 83
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "publishedAt": "2026-11-29T19:54:02.000Z",
+      "snippet": "446 points · 391 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50691466",
+      "hnPoints": 446
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "publishedAt": "2026-11-24T21:49:50.000Z",
+      "snippet": "156 points · 111 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50635246",
+      "hnPoints": 156
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "So, I rewrote my game in C3",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "publishedAt": "2026-11-27T20:29:30.000Z",
+      "snippet": "124 points · 25 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50671342",
+      "hnPoints": 124
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "publishedAt": "2026-11-29T18:35:02.000Z",
+      "snippet": "847 points · 376 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50690685",
+      "hnPoints": 847
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "publishedAt": "2026-11-29T18:03:47.000Z",
+      "snippet": "192 points · 62 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50690404",
+      "hnPoints": 192
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "publishedAt": "2026-11-28T18:57:47.000Z",
+      "snippet": "279 points · 169 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50680841",
+      "hnPoints": 279
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "publishedAt": "2026-11-30T00:53:27.000Z",
+      "snippet": "193 points · 129 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50694304",
+      "hnPoints": 193
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Looped Models are Fast Multi-Token Predictors",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "publishedAt": "2026-11-30T01:08:47.000Z",
+      "snippet": "102 points · 15 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50694426",
+      "hnPoints": 102
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "publishedAt": "2026-11-27T10:47:20.000Z",
+      "snippet": "378 points · 62 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50665337",
+      "hnPoints": 378
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "trustno1-coder/VIctory-NVIDIA — VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "publishedAt": "2026-11-25T23:35:29Z",
+      "snippet": "10053 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "nexu-io/opengame — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-game",
+      "url": "https://github.com/nexu-io/opengame",
+      "publishedAt": "2026-11-25T10:35:45Z",
+      "snippet": "3916 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "alesha-pro/llm.asm — Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc,",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "publishedAt": "2026-11-25T07:28:51Z",
+      "snippet": "3896 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Reukix/Reloc — iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "url": "https://github.com/Reukix/Reloc",
+      "publishedAt": "2026-11-25T17:29:48Z",
+      "snippet": "3778 stars · Swift"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "fxceless/victory-fork — Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "url": "https://github.com/fxceless/victory-fork",
+      "publishedAt": "2026-11-24T18:02:37Z",
+      "snippet": "3398 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "gary23w/f-ck_data_brokers — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "publishedAt": "2026-11-26T17:53:07Z",
+      "snippet": "2669 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Leaf82770/windows-mica-backdrop-customizer — Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "publishedAt": "2026-11-27T15:24:42Z",
+      "snippet": "1904 stars · C#"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "quartzdev666/windows-pdf-editor — Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "publishedAt": "2026-11-27T15:09:07Z",
+      "snippet": "1857 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Codelab781/windows-clipboard-sync-manager — Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "publishedAt": "2026-11-27T15:29:52Z",
+      "snippet": "1840 stars · C#"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "ZigZagBoi1/ScarlettPort — Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+      "publishedAt": "2026-11-24T09:36:26Z",
+      "snippet": "1774 stars · Rust"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "snippet": " <p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong></p> I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April</a>. We talked about what has changed in software engineering over the past twelve months thanks to wi",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "publishedAt": "2026-11-29T22:28:22.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.2.2\">sqlite-utils 4.2.2</a></p> <p>A pretty sizable bugfix release for <a href=\"https://sqlite-utils.datasette.io/\">sqlite-utils</a>, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/sqlite-utils\">sqlite-utils</a>,",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "Coding is solved—now what do we do? | Simon Willison",
+      "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+      "publishedAt": "2026-11-29T13:31:32.000Z",
+      "snippet": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
+      "enclosure": "https://api.substack.com/feed/podcast/225548309/71d8275eeec412027acf9c647a26c592.mp3"
+    }
+  ]
+}
