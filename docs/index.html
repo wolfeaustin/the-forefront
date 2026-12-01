@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Forefront — Nov 30, 2026</title>
+<title>The Forefront — Dec 1, 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -175,13 +175,13 @@
 </header>
 <main class="wrap">
   <div class="dayhead">
-    <div class="datemeta mono"><span>Monday</span><span class="dot"></span><span>Nov 30, 2026</span></div>
+    <div class="datemeta mono"><span>Tuesday</span><span class="dot"></span><span>Dec 1, 2026</span></div>
     <h1>14 things worth your attention today.</h1>
     <div class="filterstat">
-      <span>Scanned <b>33</b></span>
+      <span>Scanned <b>42</b></span>
       <span class="kept">Kept <b>14</b></span>
       <span>Total read <b>~17 min</b></span>
-      <span>Filtered out <b>58%</b></span>
+      <span>Filtered out <b>67%</b></span>
     </div>
   </div>
   <section class="section">
@@ -193,11 +193,27 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
       </div>
       <div>
-        <h2><a href="https://twitter.com/AndrewCurran_/status/2127127873802911864" target="_blank" rel="noopener">Anthropic Claims Major Cryptanalysis Breakthrough — Implications Still Unfolding</a></h2>
-        <p class="summary">Anthropic has reportedly achieved a significant theoretical advance in cryptanalysis, with the HN thread drawing nearly 400 comments as the community works through what it means. If substantiated, this could have profound implications for encryption standards and timelines for post-quantum migration.</p>
-        <p class="why"><b>Why it matters:</b> A credible cryptanalysis breakthrough from a major AI lab would accelerate the urgency of post-quantum encryption adoption for any business handling sensitive data.</p>
+        <h2><a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf" target="_blank" rel="noopener">New Quantum Algorithm Threatens Lattice-Based Post-Quantum Cryptography</a></h2>
+        <p class="summary">A new paper presents galactic quasi-polynomial quantum algorithms that attack integral and module lattices — the mathematical foundation of NIST's newly standardized post-quantum cryptography schemes like CRYSTALS-Kyber and CRYSTALS-Dilithium. This is not a full break, but the complexity improvements are significant enough to warrant serious scrutiny from the cryptography community.</p>
+        <p class="why"><b>Why it matters:</b> If you are building products that rely on post-quantum cryptography for long-term security, this is the foundational threat model shifting under your feet in real time.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50691466" target="_blank" rel="noopener">Hacker News · 446 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50707904" target="_blank" rel="noopener">Hacker News · 270 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·93</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Anthropic's Own Analysis: Lattice Cryptography Threat Is Real but Not an Immediate Break</a></h2>
+        <p class="summary">Anthropic published a direct assessment of the lattice cryptography quantum algorithm results, clarifying what the attack does and does not accomplish and what it means for currently deployed post-quantum standards. This is a primary source from a major lab that takes cryptographic risk seriously, offering a measured read versus media panic.</p>
+        <p class="why"><b>Why it matters:</b> Anthropic's direct technical assessment is the clearest signal available on whether to treat this as an immediate operational risk or a medium-term research concern — exactly the distinction a founder managing security infrastructure needs.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50707834" target="_blank" rel="noopener">Hacker News · 648 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -209,11 +225,11 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://radar.cloudflare.com/post-quantum" target="_blank" rel="noopener">Post-Quantum Encryption Adoption: Where Things Actually Stand</a></h2>
-        <p class="summary">A substantive community discussion on the real-world state of post-quantum cryptography adoption — covering which algorithms are deployed, which standards are finalized, and where the gaps remain. This is a primary-source-adjacent thread with high signal-to-noise given the 274 HN points and 129 comments.</p>
-        <p class="why"><b>Why it matters:</b> Founders building anything that handles user data or financial transactions need to understand the realistic migration timeline before regulators or a cryptographic event forces their hand.</p>
+        <h2><a href="https://blog.cloudflare.com/pq-is-still-safe/" target="_blank" rel="noopener">Post-Quantum Cryptography Standards Remain Safe — With Important Caveats</a></h2>
+        <p class="summary">Despite the new lattice algorithm results making headlines, cryptographers are clarifying that the NIST-standardized post-quantum schemes are not broken — the algorithmic improvements don't yet close the gap to practical attacks. The piece explains what parameters would actually need to change and what the realistic timeline pressure looks like.</p>
+        <p class="why"><b>Why it matters:</b> This is the sanity-check counterweight to the alarm; a technical founder needs both the threat signal and the grounded assessment to make a proportionate infrastructure decision.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50693569" target="_blank" rel="noopener">Hacker News · 274 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50709585" target="_blank" rel="noopener">Hacker News · 126 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -221,15 +237,40 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·85</div>
+        <div class="score">S·82</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/" target="_blank" rel="noopener">Why Unit Economics Make a €1/Month Email Inbox Impossible to Sell Profitably</a></h2>
-        <p class="summary">A founder walks through the brutal cost structure of running email infrastructure — spam filtering, storage, deliverability, support — and demonstrates why low-price consumer email is a structural trap rather than a growth opportunity. The analysis is specific and grounded in actual numbers.</p>
-        <p class="why"><b>Why it matters:</b> Understanding the hidden cost floors in infrastructure-adjacent SaaS prevents founders from pricing into a loss or pursuing markets that look simple but are economically hostile.</p>
+        <h2><a href="https://usb2shell.com/" target="_blank" rel="noopener">USB2Shell: Physical USB Access Grants Root on Linux Systems — No Authentication Required</a></h2>
+        <p class="summary">A published technique called USB2Shell demonstrates that plugging a specially crafted USB device into an unattended Linux machine yields a root shell, exploiting the Linux USB gadget subsystem with no additional credentials. The attack works on a wide range of distributions and is relevant to any organization running Linux on physical hardware accessible to others.</p>
+        <p class="why"><b>Why it matters:</b> Any technical founder running Linux infrastructure in shared spaces, colocations, or with physical device exposure — including embedded or IoT products — needs to understand this attack surface and audit their physical security posture.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50690685" target="_blank" rel="noopener">Hacker News · 847 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50706614" target="_blank" rel="noopener">Hacker News · 270 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>New Quantum Algorithm Threatens Lattice-Based Post-Quantum Cryptography</h3>
+    <p>Security audit tooling, migration advisory services, or libraries that make cryptographic agility (easy algorithm swapping) a first-class feature become immediately more valuable if post-quantum standards face credible threats.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·87</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/" target="_blank" rel="noopener">DoorDash Cut LLM Search Costs by 98% Without Accuracy Loss — Here's the Playbook</a></h2>
+        <p class="summary">DoorDash's engineering team published a detailed account of how they replaced expensive LLM calls in their search pipeline with a combination of smaller specialized models and semantic caching, achieving a 98% cost reduction while maintaining quality metrics. The techniques — query classification, tiered model routing, and aggressive caching — are directly replicable by small teams.</p>
+        <p class="why"><b>Why it matters:</b> This is a concrete, actionable cost-optimization playbook for any team running LLMs in production search or recommendation pipelines, not a vague case study.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50703563" target="_blank" rel="noopener">Hacker News · 224 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -241,36 +282,27 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://bencane.com/posts/2026-11-25-failover-often/" target="_blank" rel="noopener">Failover That Isn't Exercised Regularly Will Fail When You Need It Most</a></h2>
-        <p class="summary">This piece argues that failover systems decay silently and the only way to know they work is to use them continuously in production, not just test them in staging. It draws on real outage patterns to show that the confidence gap between 'we have failover' and 'our failover works' is where most incidents live.</p>
-        <p class="why"><b>Why it matters:</b> For any technical founder running revenue-generating infrastructure, this is a direct operational playbook: treat failover as a live muscle, not a fire extinguisher.</p>
+        <h2><a href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses" target="_blank" rel="noopener">Visual Guide to Agent Harnesses: How Production AI Agents Are Actually Structured</a></h2>
+        <p class="summary">This guide maps the architectural patterns used to orchestrate AI agents in production — covering how tools, memory, context windows, and execution loops are connected in real systems rather than toy demos. It distinguishes harness types (sequential, parallel, hierarchical) with clear diagrams and trade-off analysis.</p>
+        <p class="why"><b>Why it matters:</b> If you are building or evaluating agentic products, this gives you the vocabulary and structure to reason about architecture before writing a line of code.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50689816" target="_blank" rel="noopener">Hacker News · 412 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50702171" target="_blank" rel="noopener">Hacker News · 296 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
     </article>
-  </section>
-  <aside class="opp">
-    <div class="eyebrow">Opportunity Hidden in Today's News</div>
-    <h3>Anthropic Claims Major Cryptanalysis Breakthrough — Implications Still Unfolding</h3>
-    <p>Security auditing and post-quantum migration consulting services for SMBs could see sharply increased demand; a small technical team could build tooling to audit and flag vulnerable cryptographic implementations in codebases.</p>
-    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
-  </aside>
-  <section class="section">
-    <div class="eyebrow">AI &amp; Research</div>
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·76</div>
+        <div class="score">S·80</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://arxiv.org/abs/2611.27425" target="_blank" rel="noopener">TrojanMaxxing: Researchers Show VLM Backdoors Can Be Implanted via Weight-Space Programming in One Shot</a></h2>
-        <p class="summary">A new paper demonstrates that vision-language models can be backdoored with a single-shot attack by directly manipulating weights rather than through data poisoning, achieving high attack success rates. This is a primary research result with serious implications for anyone deploying fine-tuned or third-party VLMs.</p>
-        <p class="why"><b>Why it matters:</b> Founders integrating VLMs into products (e-commerce visual search, document processing, etc.) need to understand that weight-space attacks mean supply-chain trust for model weights is now a real security concern.</p>
+        <h2><a href="https://bel.belfortlabs.com/" target="_blank" rel="noopener">Homomorphically Encrypted Llama 3.1 8B Inference Runs at 1.7 Tokens per Second</a></h2>
+        <p class="summary">Researchers have demonstrated fully homomorphic encryption (FHE) applied to Llama 3.1 8B inference, achieving 1.7 tokens per second — slow by GPU standards but orders of magnitude faster than previous FHE-on-LLM results, and fast enough to be practically useful for high-privacy applications. This matters because the model never sees the plaintext query or response at any point in computation.</p>
+        <p class="why"><b>Why it matters:</b> FHE-based LLM inference is the missing piece for regulated industries (healthcare, legal, finance) that cannot send sensitive data to third-party APIs — if this performance curve continues, it becomes a viable product layer within 2–3 years.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50689903" target="_blank" rel="noopener">Hacker News · 231 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50707490" target="_blank" rel="noopener">Hacker News · 183 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -278,31 +310,15 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·71</div>
+        <div class="score">S·70</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://arxiv.org/abs/2611.33896" target="_blank" rel="noopener">Looped Model Architecture Enables Fast Multi-Token Prediction Without Full Model Retraining</a></h2>
-        <p class="summary">Research on 'looped' transformer models shows they can predict multiple tokens per forward pass significantly faster than standard autoregressive decoding, with competitive quality. This is a potentially practical inference efficiency technique, not just a theoretical result.</p>
-        <p class="why"><b>Why it matters:</b> For founders running inference-heavy AI features, multi-token prediction techniques that reduce per-token cost represent a direct input cost lever worth tracking as they mature.</p>
+        <h2><a href="https://blog.cloudflare.com/open-clairic/" target="_blank" rel="noopener">Cloudflare's Clairic System One Extraction Models Are Now Open-Weight</a></h2>
+        <p class="summary">Cloudflare has released open weights for its Clairic System One extraction models, which are designed to pull structured data from unstructured web content at scale — a task central to building AI pipelines that ingest real-world data. Open-weighting these models means teams can run extraction locally without API costs or data-leaving-premises concerns.</p>
+        <p class="why"><b>Why it matters:</b> Structured data extraction from web content is a foundational step in nearly every AI pipeline; having a capable open-weight model removes a key vendor dependency and cost center for small technical teams.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50694426" target="_blank" rel="noopener">Hacker News · 102 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·65</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate" target="_blank" rel="noopener">Amateur Astronomer Uses Claude as a Research Partner to Identify Dwarf Planet Candidate</a></h2>
-        <p class="summary">A non-professional astronomer collaborated with Claude over an extended session to analyze orbital data and identify a credible dwarf planet candidate, documenting the methodology. This is a concrete, verified example of AI as a genuine scientific research partner rather than a writing assistant.</p>
-        <p class="why"><b>Why it matters:</b> The practical demonstration that Claude can contribute meaningfully to domain-specific analysis tasks is evidence founders should factor into how they think about AI-augmented workflows in their own technical domains.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50693649" target="_blank" rel="noopener">Hacker News · 371 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50710269" target="_blank" rel="noopener">Hacker News · 160 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -313,47 +329,15 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·80</div>
+        <div class="score">S·75</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://bannedfromgoogle.com/" target="_blank" rel="noopener">Getting Banned from Google: What Happens and What It Costs</a></h2>
-        <p class="summary">A high-engagement thread (578 points, 295 comments) examining how Google account and service bans happen, the near-impossibility of appeal, and how deep dependency on Google services creates existential risk for small businesses. Includes specific examples of businesses disrupted by account closures.</p>
-        <p class="why"><b>Why it matters:</b> Founders running e-commerce or software businesses that depend on Google Ads, Workspace, or Play Store need to understand the concentration risk and what mitigation actually looks like.</p>
+        <h2><a href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/" target="_blank" rel="noopener">Stratechery: Agentic Commerce Means Agents Build Carts, Not Just Click Buy</a></h2>
+        <p class="summary">Ben Thompson argues that the dominant mental model for agentic commerce — agents autonomously completing purchases — misses the real value, which is agents that understand your problem context and construct the optimal purchase bundle on your behalf. He frames this as Meta's structural advantage given its social graph and conversational surface area.</p>
+        <p class="why"><b>Why it matters:</b> If you run an e-commerce brand or build shopping infrastructure, this framework reframes where agent integration creates durable defensibility versus commodity automation.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50693315" target="_blank" rel="noopener">Hacker News · 578 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·78</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://www.expressvpn.com/research/2billion-credentials-exposed" target="_blank" rel="noopener">1.9 Billion Credentials Found in Publicly Accessible Database — Scope and Source Matter</a></h2>
-        <p class="summary">A massive credential database was discovered openly accessible, representing one of the larger credential exposure events on record. The HN discussion digs into provenance, whether this is aggregated from prior breaches, and what it means for credential-stuffing attack surfaces.</p>
-        <p class="why"><b>Why it matters:</b> E-commerce and SaaS founders need to assess whether their users' credentials are in circulation and whether their authentication systems (rate limiting, MFA prompts, anomaly detection) are calibrated for the elevated threat environment.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50690043" target="_blank" rel="noopener">Hacker News · 244 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·68</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4" target="_blank" rel="noopener">Nvidia Cuts Gaming GPU Supply Another 20–30% for Q4 — Hardware Scarcity Extends</a></h2>
-        <p class="summary">Nvidia is reportedly constraining gaming GPU supply further in Q4, which signals continued prioritization of data center / AI chip production over consumer hardware. This affects GPU availability and pricing for anyone needing affordable compute for local AI workloads.</p>
-        <p class="why"><b>Why it matters:</b> Small technical teams planning on-premise AI inference or gaming-adjacent hardware businesses should factor sustained GPU scarcity into procurement and product timelines.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50694304" target="_blank" rel="noopener">Hacker News · 193 pts</a>
+          <a class="chip" href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/" target="_blank" rel="noopener">Stratechery</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -364,15 +348,32 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·74</div>
+        <div class="score">S·78</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://kudmitry.com/articles/self-hosted-software-development-factory/" target="_blank" rel="noopener">Self-Hosted Software Development Factory: One Team's Architecture for AI-Assisted Code Production</a></h2>
-        <p class="summary">A writeup describing a self-hosted pipeline that orchestrates multiple AI coding agents, code review, and deployment steps into a factory-style workflow a small team can run on their own infrastructure. Covers tooling choices, failure modes, and practical throughput.</p>
-        <p class="why"><b>Why it matters:</b> A small technical team looking to multiply output with AI coding agents can use this as a concrete reference architecture rather than starting from scratch.</p>
+        <h2><a href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">Clean-Room Open-Source Rust Nvidia GPU Driver for Linux Hits 886 Stars in Hours</a></h2>
+        <p class="summary">A from-scratch Nvidia GPU kernel driver written entirely in Rust has appeared on GitHub Trending, aiming to provide an open-source alternative to Nvidia's proprietary Linux driver without GPL-entanglement concerns. While early-stage, it signals a serious engineering effort to break the proprietary driver dependency that complicates embedded, cloud, and AI inference deployments.</p>
+        <p class="why"><b>Why it matters:</b> Proprietary Nvidia driver lock-in is a real operational pain point for teams running custom Linux environments, edge inference, or containerized GPU workloads — a viable open alternative would change deployment calculus significantly.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50693617" target="_blank" rel="noopener">Hacker News · 189 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50698903" target="_blank" rel="noopener">Hacker News · 886 pts</a>
+          <a class="chip" href="https://github.com/QuixiAI/nvdriver" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">TEXT · 2 SOURCES</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·72</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/Th0rgal/satmux" target="_blank" rel="noopener">Satmux Gets 3.6x Faster Inflight Wi-Fi Using BBR TCP Multiplexing</a></h2>
+        <p class="summary">Satmux is a technique that multiplexes TCP connections over satellite links using Google's BBR congestion control algorithm, achieving 3.6x throughput improvement on the high-latency, lossy links typical of inflight and satellite internet. The implementation is open and the approach is generalizable to any high-latency last-mile connection.</p>
+        <p class="why"><b>Why it matters:</b> For teams building products that need to function over degraded or high-latency networks — remote work tools, field operations software, IoT — this is a concrete, implementable technique rather than a research abstraction.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50686422" target="_blank" rel="noopener">Hacker News · 117 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -380,31 +381,15 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·60</div>
+        <div class="score">S·62</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">OpenGame: Multi-Agent AI Game Development Framework Targeting $100K Revenue Threshold</a></h2>
-        <p class="summary">An open-source TypeScript framework integrating 20+ AI coding agents (Claude, Codex, DeepSeek) with Unity and Unreal for rapid game development, with 100+ viral game templates to remix and built-in publishing. The targeting of a specific revenue goal and multi-agent orchestration approach is notable.</p>
-        <p class="why"><b>Why it matters:</b> Founders exploring AI-assisted game development or studying how multi-agent coding frameworks get structured for a specific vertical will find this a live reference implementation.</p>
+        <h2><a href="https://www.hetzner.com/ai/inference-api/" target="_blank" rel="noopener">Hetzner Launches Inference API — Cheap European GPU Compute for LLM Workloads</a></h2>
+        <p class="summary">Hetzner, known for aggressively priced European dedicated servers and cloud, has launched an inference API that provides access to popular open models at prices significantly below US hyperscalers. For teams with GDPR obligations or cost sensitivity, this adds a credible inference provider outside the AWS/GCP/Azure ecosystem.</p>
+        <p class="why"><b>Why it matters:</b> European data residency requirements make Hetzner's inference API immediately relevant for any team serving EU customers who cannot use US-based model APIs for compliance reasons.</p>
         <div class="srcrow">
-          <a class="chip" href="https://github.com/nexu-io/opengame" target="_blank" rel="noopener">GitHub Trending</a>
-          <span class="meta mono">REPO · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·58</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/" target="_blank" rel="noopener">Rust's Custom Allocator API Is Now Stable — What Changed and What It Unlocks</a></h2>
-        <p class="summary">After years in nightly, Rust's allocator API has stabilized, meaning crates can now implement and use custom memory allocators in stable Rust without workarounds. This unblocks a range of embedded, high-performance, and WASM use cases that previously required nightly toolchains.</p>
-        <p class="why"><b>Why it matters:</b> Teams building performance-sensitive Rust services or targeting constrained environments (edge, embedded, WASM) can now use custom allocators in production without toolchain risk.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50676130" target="_blank" rel="noopener">Hacker News · 96 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50712416" target="_blank" rel="noopener">Hacker News · 105 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -415,17 +400,46 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·72</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do" target="_blank" rel="noopener">Simon Willison on What 'Coding Is Solved' Actually Means for Working Engineers in 2026</a></h2>
-        <p class="summary">A 74-minute conversation with Simon Willison (creator of Django, Datasette) on what AI coding tools have actually changed about software engineering workflows, what remains hard, and what it feels like to build at this inflection point. Willison is a reliable primary-source practitioner voice.</p>
-        <p class="why"><b>Why it matters:</b> A technical founder trying to calibrate how much to trust AI-generated code and how to restructure a small engineering team's workflow will get concrete, practitioner-grounded perspective rather than pundit speculation.</p>
+        <h2><a href="" target="_blank" rel="noopener">Andrew Wilkinson on Which Business Categories Survive the Next 10 Years of AI</a></h2>
+        <p class="summary">Andrew Wilkinson, serial acquirer and operator, lays out his current acquisition and investment thesis: certification businesses, niche communities, physical infrastructure, and 'AI toll roads' are his targets while pure-software businesses face commoditization. The framing of 'software is like aluminum' — once scarce, now a commodity — is a useful mental model for anyone evaluating software business acquisitions.</p>
+        <p class="why"><b>Why it matters:</b> If you evaluate small-business acquisitions or are deciding where to allocate capital across software versus physical businesses, Wilkinson's current thinking is a high-signal data point from someone actively deploying capital.</p>
+        <div class="mediacard">
+          <a class="playbtn" href="https://pdst.fm/e/traffic.megaphone.fm/HS8718393285.mp3" aria-label="Play episode">▶</a>
+          <div class="mediainfo">
+            <span class="mediatitle">Listen — opens episode</span>
+            <span class="mediadur mono">PODCAST</span>
+          </div>
+        </div>
         <div class="srcrow">
-          <a class="chip" href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Simon Willison</a>
-          <a class="chip" href="https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do" target="_blank" rel="noopener">Lenny's Newsletter</a>
-          <span class="meta mono">TEXT · 2 SOURCES</span>
+          <a class="chip" href="" target="_blank" rel="noopener">My First Million</a>
+          <span class="meta mono">PODCAST · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.youtube.com/watch?v=B73FE9Pypt0" target="_blank" rel="noopener">Supabase Co-Founder on Building an Open-Source Business That Competes With Firebase</a></h2>
+        <p class="summary">Y Combinator's 'How To Build The Future' series interviews the Supabase team on their architecture decisions, open-source go-to-market, and how they've grown to serve hundreds of thousands of developers without closed-source lock-in. Useful for founders thinking about developer-tool GTM and open-source monetization.</p>
+        <p class="why"><b>Why it matters:</b> Supabase's trajectory from YC company to infrastructure default for a generation of builders is one of the best recent case studies in developer-led open-source growth.</p>
+        <div class="mediacard video">
+          <a class="playbtn" href="https://www.youtube.com/watch?v=B73FE9Pypt0" aria-label="Watch video">▶</a>
+          <div class="mediainfo">
+            <span class="mediatitle">Watch on YouTube</span>
+            <span class="mediadur mono">VIDEO</span>
+          </div>
+        </div>
+        <div class="srcrow">
+          <a class="chip" href="https://www.youtube.com/watch?v=B73FE9Pypt0" target="_blank" rel="noopener">Y Combinator (YouTube)</a>
+          <span class="meta mono">VIDEO · 1 SOURCE</span>
         </div>
       </div>
     </article>
@@ -433,12 +447,12 @@
 </main>
 <footer>
   <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
-    <span>The Forefront — we read 33 things so you don't have to.</span>
+    <span>The Forefront — we read 42 things so you don't have to.</span>
     <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
   </div>
 </footer>
 <script>(function(){
-  var KEY = 'forefront:activity:2026-11-30';
+  var KEY = 'forefront:activity:2026-12-01';
   // localStorage with in-memory fallback (some embedded previews block storage)
   var store;
   try {
