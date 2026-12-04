@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 4, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Friday</span><span class="dot"></span><span>Dec 4, 2026</span></div>
+    <h1>14 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>44</b></span>
+      <span class="kept">Kept <b>14</b></span>
+      <span>Total read <b>~17 min</b></span>
+      <span>Filtered out <b>68%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">Top Signal</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·96</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/" target="_blank" rel="noopener">NSA, Frontier Labs, and Hyperscalers Issue Urgent Alert: Move to Post-Quantum Cryptography Now</a></h2>
+        <p class="summary">Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle joined the NSA in issuing an urgent advisory to transition encrypted systems to post-quantum cryptography, triggered by disclosures from Private AI. Cloudflare CEO Matthew Prince separately confirmed they were briefed on something significant, calling it 'urgent' and framing it as 'post-AI' rather than just post-quantum.</p>
+        <p class="why"><b>Why it matters:</b> If this advisory is credible, any product handling sensitive data or long-lived secrets needs a cryptography audit and migration plan now — not in 2027.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·94</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2026/Dec/3/matthew-prince/" target="_blank" rel="noopener">Cloudflare CEO: 'Do Not Ignore This' — Post-Quantum Transition Is Urgent Following Classified Briefing</a></h2>
+        <p class="summary">Matthew Prince publicly stated that Cloudflare received a classified briefing about something significant, and that moving to post-quantum (which he now calls 'post-AI') cryptography is urgent. He stopped short of revealing details but the public statement from a major infrastructure CEO is itself a signal worth taking seriously.</p>
+        <p class="why"><b>Why it matters:</b> A credible infrastructure CEO making a public urgent warning after a classified briefing is as strong a secondary confirmation as you will get — your encryption choices made today have a shelf life shorter than you assumed.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://simonwillison.net/2026/Dec/3/matthew-prince/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·90</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener">Cloudflare Commits to Full Post-Quantum Encryption Across Its Network by 2027</a></h2>
+        <p class="summary">Cloudflare announced a concrete timeline to make its entire network post-quantum by 2027, covering TLS, internal infrastructure, and customer-facing services. This is a primary source commitment from a major infrastructure provider, not a vague roadmap.</p>
+        <p class="why"><b>Why it matters:</b> If the largest CDN/security layer commits to PQC by 2027, customers and competitors will face expectations pressure on the same timeline — plan your own stack accordingly.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50744609" target="_blank" rel="noopener">Hacker News · 852 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·80</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://tailscale.com/blog/pqc-key-exchange" target="_blank" rel="noopener">Tailscale v1.106 Ships Post-Quantum Key Exchange for All VPN Connections</a></h2>
+        <p class="summary">Tailscale added post-quantum key exchange (ML-KEM) to its WireGuard-based VPN in version 1.106, making it the first widely-used consumer/SMB VPN product to default to PQC. All connections between updated nodes automatically use the new key exchange without configuration.</p>
+        <p class="why"><b>Why it matters:</b> If you use Tailscale for your team's internal network (many small tech teams do), you get PQC protection automatically — and this sets the expectation bar for every other networking tool you evaluate.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50750276" target="_blank" rel="noopener">Hacker News · 436 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>NSA, Frontier Labs, and Hyperscalers Issue Urgent Alert: Move to Post-Quantum Cryptography Now</h3>
+    <p>Security consulting, automated PQC migration tooling, and audit services for SMBs and mid-market SaaS companies represent an immediate and growing demand. A small technical team that builds a 'PQC readiness scanner' or migration-as-a-service could capture early enterprise spend.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html" target="_blank" rel="noopener">Detailed Analysis: How Far Open-Weight Models Actually Trail Closed Frontier Models in 2025</a></h2>
+        <p class="summary">A heavily upvoted HN thread (674 points, 530 comments) digs into the real capability gap between open-weight models like Llama and Qwen versus closed models like GPT-4o and Claude — with specific benchmarks and practical task comparisons. The discussion surfaces which task categories the gap is closing fastest and which remain stubbornly wide.</p>
+        <p class="why"><b>Why it matters:</b> Knowing where open-weight models are genuinely competitive versus where you still need a closed API determines your build-vs-buy decision for every AI feature you ship.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50748168" target="_blank" rel="noopener">Hacker News · 674 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·87</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B" target="_blank" rel="noopener">Qwen4-35B-A3B: A 35B-Parameter MoE Model That Activates Only 3B Parameters Per Token</a></h2>
+        <p class="summary">Alibaba released Qwen4-35B-A3B, a mixture-of-experts model with 35 billion total parameters but only 3 billion active per inference step, dramatically reducing compute cost while maintaining strong benchmark performance. This makes it one of the most efficient open-weight models available for self-hosted deployment on consumer-grade hardware.</p>
+        <p class="why"><b>Why it matters:</b> A model with frontier-adjacent quality that runs cheaply on modest hardware changes the economics of building AI-native products without depending on expensive API providers.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50755448" target="_blank" rel="noopener">Hacker News · 702 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·86</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://openeurollm.eu/blog/prelude-announcement" target="_blank" rel="noopener">Prelude 9B: Open European Language Model With Strong Multilingual and Instruction-Following Performance</a></h2>
+        <p class="summary">Prelude 9B is a new open-weight European model that topped HN trending (897 points) with strong scores on multilingual benchmarks, particularly for European languages underserved by US-centric models. It is fully open-weight, instruction-tuned, and designed with EU AI Act compliance considerations in mind.</p>
+        <p class="why"><b>Why it matters:</b> For founders building products for European markets, a compliant open-weight model with strong EU language support removes both legal risk and API dependency in a single move.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50749376" target="_blank" rel="noopener">Hacker News · 897 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·84</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener">MiniMax-M4: Open-Weight Natively Multimodal MoE Model With Long-Context Vision</a></h2>
+        <p class="summary">MiniMax released M4, an open-weight mixture-of-experts model that handles text, images, and video natively — not via bolted-on adapters — with a reportedly long context window. It ranked 502 points on HN, with discussion focused on its benchmark performance against GPT-4V-class models.</p>
+        <p class="why"><b>Why it matters:</b> A genuinely multimodal open-weight model closes the last major capability gap that forced founders to stay on closed APIs for vision tasks.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50747624" target="_blank" rel="noopener">Hacker News · 502 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090" target="_blank" rel="noopener">DeepSeek-V3-0324 748B Runs Unquantized on a Single RTX 4090 via New Inference Trick</a></h2>
+        <p class="summary">A researcher demonstrated running the full unmodified 748B DeepSeek model on a single consumer RTX 4090 GPU using a novel offloading and scheduling approach, achieving usable (if slow) inference speeds. This pushes the boundary of what's possible without a multi-GPU server or cloud inference.</p>
+        <p class="why"><b>Why it matters:</b> If a 748B-parameter model can run on a $1,500 GPU, the cost floor for running frontier-class open-weight models locally just dropped by an order of magnitude.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50751970" target="_blank" rel="noopener">Hacker News · 334 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Business &amp; Markets</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/" target="_blank" rel="noopener">Cognition (Devin) Valued at $78B, Baseten at $30B as AI Agent Infrastructure Attracts Record Capital</a></h2>
+        <p class="summary">Cognition, the company behind the Devin AI coding agent, is reportedly raising at a $78 billion valuation, while inference provider Baseten is valued at $30 billion — representing some of the largest AI infrastructure bets outside the frontier labs themselves. The numbers signal that investors see the agent layer and inference infrastructure as the next platform capture moment.</p>
+        <p class="why"><b>Why it matters:</b> Valuations at this level either indicate a genuine platform shift worth positioning around, or a bubble top worth hedging against — either way, it changes how you should price AI-native products and acquisitions.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·70</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/" target="_blank" rel="noopener">Intellectual Debt After Generative AI: When You Ship Code You Don't Understand</a></h2>
+        <p class="summary">A widely-discussed HN post (148 points, 129 comments) argues that AI-generated code creates a new form of 'intellectual debt' — systems in production that no human on the team fully understands, with no equivalent of a 'TODO' comment to flag the gap. The piece draws on the concept from AI research and applies it to software engineering practice.</p>
+        <p class="why"><b>Why it matters:</b> If your team is shipping AI-generated code at speed, you may be accumulating hidden fragility that surfaces badly at the worst possible moment — this framework helps you name and audit it.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50757517" target="_blank" rel="noopener">Hacker News · 148 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/" target="_blank" rel="noopener">Amazon's Six-Pager Culture Is Collapsing as Documents Are Written and Read by AI</a></h2>
+        <p class="summary">A former Amazon engineer observes that the company's signature 'six-pager' decision documents are increasingly being written by AI and read by AI, with humans largely skipping the actual reading — undermining the deliberate thinking the format was designed to enforce. The Pragmatic Engineer treats this as an early signal of a broader organizational failure mode as AI becomes the default writing layer inside large companies.</p>
+        <p class="why"><b>Why it matters:</b> If your team uses structured documents for decisions, strategy, or customer communication, this is a timely warning that AI-mediated writing can hollow out the thinking without anyone noticing.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/" target="_blank" rel="noopener">The Pragmatic Engineer</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.superlogical.com/updates/rex-available-to-everyone" target="_blank" rel="noopener">Rex Agent Framework Now Available to Everyone: Browser-Based AI Agent With Tool Use</a></h2>
+        <p class="summary">Rex, an AI agent product that led HN trending with 875 points and 299 comments, has opened general access after a waitlist period. Discussion centers on its approach to browser automation, tool use, and task completion relative to competitors like Operator and Claude Computer Use.</p>
+        <p class="why"><b>Why it matters:</b> With general availability, you can now benchmark Rex against your own automation use cases and evaluate whether it replaces custom agent pipelines you are currently building.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50749139" target="_blank" rel="noopener">Hacker News · 875 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·73</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">Forma: 1.2MB Pure-Rust Headless 3D Modeling Engine With MCP Server for AI Agents</a></h2>
+        <p class="summary">Forma is a Rust-based B-rep 3D modeling engine weighing just 1.2MB, designed as a headless alternative to Blender for AI agent pipelines, with a built-in MCP server for agent tool use. It exposes 3D modeling operations as callable tools, making it possible to build agents that generate or manipulate 3D geometry without a GUI.</p>
+        <p class="why"><b>Why it matters:</b> An MCP-native 3D modeling engine opens the door to AI agents that can design physical products, generate manufacturing files, or build 3D assets — a capability gap that previously required expensive proprietary software.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 44 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-04';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
