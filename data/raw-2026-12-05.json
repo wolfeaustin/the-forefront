@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-05",
+  "fetchedAt": "2026-12-05T10:08:50.091Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "publishedAt": "2026-12-05T06:44:19.000Z",
+      "snippet": "178 points · 42 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50770970",
+      "hnPoints": 178
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "snippet": "592 points · 274 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50768834",
+      "hnPoints": 592
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "publishedAt": "2026-12-05T04:52:49.000Z",
+      "snippet": "105 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50770393",
+      "hnPoints": 105
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "publishedAt": "2026-12-05T04:34:53.000Z",
+      "snippet": "109 points · 43 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50770294",
+      "hnPoints": 109
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "snippet": "894 points · 614 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50762585",
+      "hnPoints": 894
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "publishedAt": "2026-12-05T01:02:50.000Z",
+      "snippet": "121 points · 84 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50769052",
+      "hnPoints": 121
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "publishedAt": "2026-12-04T22:28:51.000Z",
+      "snippet": "261 points · 103 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50767789",
+      "hnPoints": 261
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "publishedAt": "2026-12-05T01:56:13.000Z",
+      "snippet": "197 points · 117 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50769342",
+      "hnPoints": 197
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "publishedAt": "2026-12-04T15:44:29.000Z",
+      "snippet": "517 points · 177 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50762368",
+      "hnPoints": 517
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "publishedAt": "2026-12-04T22:01:24.000Z",
+      "snippet": "190 points · 32 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50767519",
+      "hnPoints": 190
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "url": "https://blesswrong.com",
+      "publishedAt": "2026-12-04T17:48:54.000Z",
+      "snippet": "485 points · 355 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50764235",
+      "hnPoints": 485
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Tinybrowser: A browser running directly in the browser",
+      "url": "https://tinybrowser.ericc.ch/",
+      "publishedAt": "2026-12-05T01:48:41.000Z",
+      "snippet": "119 points · 46 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50769304",
+      "hnPoints": 119
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claude still falls for old jailbreak exploits",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "publishedAt": "2026-12-04T18:03:19.000Z",
+      "snippet": "365 points · 213 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50764475",
+      "hnPoints": 365
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "snippet": "583 points · 395 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50757517",
+      "hnPoints": 583
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "publishedAt": "2026-12-04T17:56:12.000Z",
+      "snippet": "251 points · 73 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50764364",
+      "hnPoints": 251
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "publishedAt": "2026-12-04T09:34:13.000Z",
+      "snippet": "335 points · 149 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50758542",
+      "hnPoints": 335
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Our next chapter: Thunderbird Technologies Corporation",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "publishedAt": "2026-12-04T18:12:51.000Z",
+      "snippet": "222 points · 144 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50764602",
+      "hnPoints": 222
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The spectrum between coding and vibe coding",
+      "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+      "publishedAt": "2026-12-04T16:33:53.000Z",
+      "snippet": "200 points · 114 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50763084",
+      "hnPoints": 200
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "url": "https://github.com/weavon/weavon",
+      "publishedAt": "2026-12-04T16:03:19.000Z",
+      "snippet": "295 points · 135 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50762625",
+      "hnPoints": 295
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I just heard from a reliable source that ECC P-256 was broken",
+      "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "publishedAt": "2026-12-04T21:25:29.000Z",
+      "snippet": "431 points · 189 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50767100",
+      "hnPoints": 431
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Open Source Volumetric Capture",
+      "url": "https://ritmps.github.io/chumps/",
+      "publishedAt": "2026-12-04T18:01:59.000Z",
+      "snippet": "160 points · 2 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50764457",
+      "hnPoints": 160
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "wrong-nebula/forma — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
+      "publishedAt": "2026-12-02T18:09:07Z",
+      "snippet": "8396 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "mxhm11cr/WSM — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "publishedAt": "2026-12-02T08:36:55Z",
+      "snippet": "3439 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "url": "https://github.com/luka0x12/Lyra",
+      "publishedAt": "2026-12-02T20:52:39Z",
+      "snippet": "1535 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "paipiange/uncensored-nsfw-ai-zh — 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "publishedAt": "2026-12-01T11:45:03Z",
+      "snippet": "1237 stars · HTML"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Wangdev0/ebti — Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "url": "https://github.com/Wangdev0/ebti",
+      "publishedAt": "2026-11-30T16:12:36Z",
+      "snippet": "1163 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "EchoStretch/kstuff-ng — no description",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "publishedAt": "2026-11-30T01:52:39Z",
+      "snippet": "1131 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Futureppo/fuck_baidunetdisk — 去你妈的限速，百度网盘不限速下载！",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "publishedAt": "2026-11-30T11:52:19Z",
+      "snippet": "1010 stars · Go"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "MiniMax-AI/MiniMax-M4 — no description",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "publishedAt": "2026-12-03T07:05:26Z",
+      "snippet": "968 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "wespreadjam/openaeo — no description",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "publishedAt": "2026-11-29T19:24:32Z",
+      "snippet": "927 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "antfu/img-auto-parallax — An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "publishedAt": "2026-11-30T07:59:14Z",
+      "snippet": "904 stars · TypeScript"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "snippet": " <blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p> <p>So why don’t ordinary people g",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "publishedAt": "2026-12-04T23:54:46.000Z",
+      "snippet": " <p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p> I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Py",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "publishedAt": "2026-12-04T23:34:10.000Z",
+      "snippet": " <p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p> Datasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p> <p>Also features data from the <a href=\"https://201",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "publishedAt": "2026-12-04T18:48:52.000Z",
+      "snippet": " <p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p> <ul> <li>LLM inflection points at AIE Code Summit</li> <li>Engineering impact of LLMs on Lenny's Podcast</li> <li>My month of Claude Fable 5.2</li> <li>External sandboxing for coding agents</li> <l",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "2026.49: Agent Questions",
+      "url": "https://stratechery.com/2026/agent-questions/",
+      "publishedAt": "2026-12-04T18:00:00.000Z",
+      "snippet": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+      "publishedAt": "2026-12-04T11:34:51.000Z",
+      "snippet": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "publishedAt": "2026-12-05T02:53:58.000Z",
+      "snippet": "December 4, 2026 — Is this loss?",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "publishedAt": "2026-12-04T19:48:56.000Z",
+      "snippet": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2427a-14b8-7bf8-96c1-70391f3d6d84/01a2427a-1638-709f-b2d6-7d45009fe106.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "publishedAt": "2026-12-04T18:24:42.000Z",
+      "snippet": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2423f-00a7-7042-b956-6713ad184f55/01a2423f-05b8-7308-935e-96da0562ee6c.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "publishedAt": "2026-12-04T04:47:10.000Z",
+      "snippet": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "publishedAt": "2026-12-04T04:16:07.000Z",
+      "snippet": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a23f3d-c179-7886-a294-334b61bfce00/01a23f43-3817-70bb-b3fd-bd5fb7d75aeb.mp3"
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "The untold stories of Warren Buffett (told by his student) ft. Mohnish Pabrai",
+      "publishedAt": "2026-12-04T11:00:00.000Z",
+      "snippet": "Get the Buffett artifacts Shaan has collected over the years: https://clickhubspot.com/krfd Episode 889: Shaan Puri ( https://x.com/ShaanVP ) talks to Mohnish Pabrai about the life and long runway of Warren Buffett. — Show Notes: 00:00 Remembering Warren Buffett 00:53 Warren Buffett's one wish 03:25 Offering to work for Buffett for free 07:35 Two mind-blowing Buffett statistics 10:06 Bill Gates vs. Larry Ellison 12:00 Financial escape velocity 13:20 How to be 98% wrong and still win 16:58 Charli",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS8031010004.mp3"
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "Building Rockets to Industrialize Space",
+      "url": "https://www.youtube.com/shorts/FZcj_5EorEU",
+      "publishedAt": "2026-12-04T23:50:36.000Z",
+      "snippet": "",
+      "enclosure": null
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "Inside The Startup Connecting Bluetooth To Space",
+      "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
+      "publishedAt": "2026-12-04T15:00:29.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}
