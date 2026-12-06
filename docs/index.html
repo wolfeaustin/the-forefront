@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Forefront — Dec 5, 2026</title>
+<title>The Forefront — Dec 6, 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -175,13 +175,13 @@
 </header>
 <main class="wrap">
   <div class="dayhead">
-    <div class="datemeta mono"><span>Saturday</span><span class="dot"></span><span>Dec 5, 2026</span></div>
-    <h1>14 things worth your attention today.</h1>
+    <div class="datemeta mono"><span>Sunday</span><span class="dot"></span><span>Dec 6, 2026</span></div>
+    <h1>13 things worth your attention today.</h1>
     <div class="filterstat">
-      <span>Scanned <b>45</b></span>
-      <span class="kept">Kept <b>14</b></span>
-      <span>Total read <b>~17 min</b></span>
-      <span>Filtered out <b>69%</b></span>
+      <span>Scanned <b>34</b></span>
+      <span class="kept">Kept <b>13</b></span>
+      <span>Total read <b>~16 min</b></span>
+      <span>Filtered out <b>62%</b></span>
     </div>
   </div>
   <section class="section">
@@ -189,15 +189,15 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·94</div>
+        <div class="score">S·96</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
       </div>
       <div>
-        <h2><a href="https://an.dywa.ng/ecc.html" target="_blank" rel="noopener">AI appears to have independently rediscovered a cryptographic attack the NSA classified in 2015</a></h2>
-        <p class="summary">An AI system reportedly derived a known-but-secret cryptographic vulnerability, suggesting that capabilities once gatekept by intelligence agencies can now emerge from open research pipelines. The NSA's prior knowledge, only recently surfaced, raises serious questions about which 'secret' weaknesses in deployed cryptography AI might rediscover next.</p>
-        <p class="why"><b>Why it matters:</b> If AI can close the gap between classified and public cryptographic knowledge, the security assumptions underlying every HTTPS connection, payment system, and authentication layer need re-examination now.</p>
+        <h2><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">OpenAI and Anthropic jointly disclose AI-discovered weaknesses in widely deployed cryptography</a></h2>
+        <p class="summary">Researchers at both labs independently found mathematical weaknesses in cryptographic primitives that underpin internet security while testing unreleased models — a first-of-its-kind disclosure from frontier AI labs. The statement emphasizes these don't affect NIST post-quantum standards but signals that AI is now capable of doing novel cryptanalysis at scale.</p>
+        <p class="why"><b>Why it matters:</b> If AI can find latent weaknesses in deployed cryptography, every product handling sensitive data needs a migration roadmap to post-quantum primitives sooner than most founders have planned for.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50762585" target="_blank" rel="noopener">Hacker News · 894 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50775641" target="_blank" rel="noopener">Hacker News · 1106 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -205,28 +205,19 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·90</div>
+        <div class="score">S·93</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
       </div>
       <div>
-        <h2><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html" target="_blank" rel="noopener">Credible reports circulating that ECC P-256 has been broken</a></h2>
-        <p class="summary">A 'reliable source' claim that the widely-deployed P-256 elliptic curve is compromised is spreading through technical circles, triggering serious discussion about timeline and scope. Even if unconfirmed, the conversation is surfacing concrete migration checklists and the realistic cost of a forced cryptographic transition.</p>
-        <p class="why"><b>Why it matters:</b> P-256 underpins TLS, JWT signing, payment systems, and SSH — a confirmed break would require emergency migration across virtually every production stack, and founders should know the exposure now.</p>
+        <h2><a href="https://www.int08h.com/post/how-cooked-are-your-keys/" target="_blank" rel="noopener">P-256 elliptic curve cryptography likely broken — what founders need to know now</a></h2>
+        <p class="summary">A widely-read technical post argues that P-256, one of the most deployed elliptic curves in TLS, JWT signing, and HTTPS everywhere, is probably compromised based on the OpenAI/Anthropic disclosures and surrounding evidence. The post walks through the mathematical basis and practical implications for systems relying on ECDSA P-256 today.</p>
+        <p class="why"><b>Why it matters:</b> P-256 is the default signing curve in a staggering amount of web infrastructure, JWT libraries, and payment systems — if this holds, teams need to audit and rotate immediately.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50767100" target="_blank" rel="noopener">Hacker News · 431 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50775795" target="_blank" rel="noopener">Hacker News · 325 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
     </article>
-  </section>
-  <aside class="opp">
-    <div class="eyebrow">Opportunity Hidden in Today's News</div>
-    <h3>AI appears to have independently rediscovered a cryptographic attack the NSA classified in 2015</h3>
-    <p>Security audit tooling that runs AI-assisted cryptanalysis against a client's deployed stack — identifying protocol weaknesses before adversaries do — is a credible SaaS wedge for small technical teams.</p>
-    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
-  </aside>
-  <section class="section">
-    <div class="eyebrow">AI &amp; Research</div>
 
     <article class="story">
       <div class="rail">
@@ -234,27 +225,11 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noopener">OpenAI's o-series model disproves the smooth 4D Poincaré conjecture, a problem open for 70 years</a></h2>
-        <p class="summary">OpenAI researchers used an AI model to construct a counterexample to the smooth four-dimensional Poincaré conjecture, one of the longest-standing open problems in topology. This is a primary research result — an AI contributing a genuinely new mathematical discovery, not just assisting human intuition.</p>
-        <p class="why"><b>Why it matters:</b> AI-assisted mathematical discovery at this level signals that frontier models are moving from code generation into original scientific contribution, which reshapes how R&amp;D-heavy teams should think about their research budget.</p>
+        <h2><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/" target="_blank" rel="noopener">Cryptography rumors solidifying: specific curves and key sizes reportedly affected</a></h2>
+        <p class="summary">Community analysis thread aggregating increasingly specific leaked details about which cryptographic algorithms are compromised, with named curves, key sizes, and attack vectors being discussed by credible practitioners. This provides a more granular picture than the official joint statement.</p>
+        <p class="why"><b>Why it matters:</b> The specificity here is actionable — if the named curves and key sizes hold up, engineering teams can prioritize exactly which systems to rotate first rather than doing a broad, expensive audit.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50769342" target="_blank" rel="noopener">Hacker News · 197 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·86</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/" target="_blank" rel="noopener">OpenAI's matrix multiplication paper solved a harder algorithmic problem than initially reported</a></h2>
-        <p class="summary">Analysis of OpenAI's recent matrix multiplication result shows the AI didn't just match known bounds — it solved a strictly more general formulation that human researchers hadn't cracked, with implications for numeric computing at scale. The underlying technique may generalize to other combinatorial optimization problems.</p>
-        <p class="why"><b>Why it matters:</b> Faster matrix multiplication compounds through every ML training run and numerical simulation; if this result holds and is adopted, it's a free performance multiplier for every team training models.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50767519" target="_blank" rel="noopener">Hacker News · 190 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50777765" target="_blank" rel="noopener">Hacker News · 202 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -266,43 +241,11 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/" target="_blank" rel="noopener">Anthropic joins OpenAI and Microsoft in publicly sharing pretraining loss curves</a></h2>
-        <p class="summary">Anthropic has released pretraining curve data, joining a small group of labs making scaling dynamics more transparent. The Latent Space AINews digest covers what the curves reveal about where each lab sits on the scaling frontier and what the convergence of these disclosures implies for the competitive landscape.</p>
-        <p class="why"><b>Why it matters:</b> Understanding where labs are on their scaling curves helps founders anticipate capability jumps and time product bets on frontier model features.</p>
+        <h2><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" target="_blank" rel="noopener">OpenSSH adds post-quantum composite ML-DSA 87 / ECDSA P-384 key support</a></h2>
+        <p class="summary">OpenSSH has merged support for a composite signature scheme that combines the new NIST post-quantum standard ML-DSA 87 with classical ECDSA P-384, providing hybrid protection during the transition period. This is the upstream project moving directly in response to the emerging cryptographic threat landscape.</p>
+        <p class="why"><b>Why it matters:</b> If you run any infrastructure that relies on SSH key authentication — which is essentially every technical team — this is the migration path you'll be following within the next 12–18 months.</p>
         <div class="srcrow">
-          <a class="chip" href="https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/" target="_blank" rel="noopener">Latent Space</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·82</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://echo.ls/dots-cwc/" target="_blank" rel="noopener">OpenAI's 'Dot' assistant initiated a research discovery autonomously, without user prompting</a></h2>
-        <p class="summary">A user reports that their OpenAI Dot (voice/ambient assistant) surfaced a novel connection or finding on its own, without being asked — a step toward genuinely proactive AI agents rather than reactive tools. The HN thread has 274 comments debating what 'discovery' means here and what this implies for ambient computing.</p>
-        <p class="why"><b>Why it matters:</b> Proactive, unsolicited AI insight is the threshold that separates assistants from agents — founders building on top of AI APIs should understand what this new behavior class looks like in practice.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50768834" target="_blank" rel="noopener">Hacker News · 592 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·80</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://www.noemamag.com/intellectual-debt-after-generative-ai/" target="_blank" rel="noopener">Intellectual debt from generative AI: when you can't explain the systems you ship</a></h2>
-        <p class="summary">This essay extends the 'intellectual debt' concept — borrowing outcomes without understanding mechanisms — to generative AI, arguing that teams are accruing hidden liability every time they ship AI-generated code or decisions they can't audit. The piece offers a framework for identifying and pricing that debt before it compounds.</p>
-        <p class="why"><b>Why it matters:</b> Technical founders shipping AI-assisted products need a mental model for the maintenance and liability risk they're taking on when they can't explain why their system behaves as it does.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50757517" target="_blank" rel="noopener">Hacker News · 583 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50781297" target="_blank" rel="noopener">Hacker News · 160 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -314,30 +257,36 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://andonlabs.com/evals/mmm-bench" target="_blank" rel="noopener">Make Me a Million-Bench: a benchmark where AI models attempt to build real companies</a></h2>
-        <p class="summary">This benchmark moves AI evaluation out of synthetic tasks and into real-world company-building actions — registering entities, acquiring users, generating revenue — with measurable outcomes. It's an early but concrete attempt to score AI on entrepreneurial capability rather than reasoning proxies.</p>
-        <p class="why"><b>Why it matters:</b> Benchmarks define what labs optimize for; a benchmark that scores on real business outcomes will shape which AI capabilities get prioritized over the next 12-24 months.</p>
+        <h2><a href="https://dreamstation.systems/personal/dkimdebian.html" target="_blank" rel="noopener">DKIM's 20-year-old Debian key-generation bug resurfaces — a cautionary tale for crypto infrastructure</a></h2>
+        <p class="summary">A retrospective on CVE-2008-0166, the Debian OpenSSL RNG flaw that made years of generated keys predictable, examining how DKIM's deployment timing meant millions of email signing keys were silently compromised. Given the current cryptography disclosure moment, this historical case study is newly relevant.</p>
+        <p class="why"><b>Why it matters:</b> With active cryptographic weaknesses being disclosed right now, understanding the anatomy of past quiet-compromise events helps founders assess whether their own key material needs rotation even if no one has told them yet.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50769052" target="_blank" rel="noopener">Hacker News · 121 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50776787" target="_blank" rel="noopener">Hacker News · 212 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
     </article>
   </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>OpenAI and Anthropic jointly disclose AI-discovered weaknesses in widely deployed cryptography</h3>
+    <p>Security tooling that audits codebases and infrastructure for vulnerable cryptographic primitives and auto-generates migration plans to post-quantum alternatives is now an urgent, concrete product need — not a theoretical one.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
   <section class="section">
-    <div class="eyebrow">Business &amp; Markets</div>
+    <div class="eyebrow">AI &amp; Research</div>
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·78</div>
+        <div class="score">S·82</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/" target="_blank" rel="noopener">Cognition (Devin's maker) hits $78B valuation on bot-driven revenue; Baseten reaches $30B</a></h2>
-        <p class="summary">Cognition's valuation has surged to $78B, reportedly driven by autonomous bot activity generating real revenue, while inference provider Baseten has reached a $30B valuation. Both numbers signal that the market is now pricing agent-generated economic output, not just developer tool adoption.</p>
-        <p class="why"><b>Why it matters:</b> These valuations set the ceiling for what acquirers and investors will pay for agent infrastructure plays, which matters if you're building in that stack or considering acquisitions in it.</p>
+        <h2><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">The bitter lesson applied to agent memory: scale beats clever retrieval architectures</a></h2>
+        <p class="summary">An analysis drawing on Sutton's 'bitter lesson' argues that the dominant approaches to agent memory — vector stores, hierarchical summarization, structured retrieval — will likely be displaced by simply giving agents more context via longer windows and better models. The post provides a framework for thinking about where to invest engineering effort in agent architectures.</p>
+        <p class="why"><b>Why it matters:</b> Before building a sophisticated RAG-and-memory stack for your agent product, this framing helps you evaluate whether that complexity will survive the next 12 months of model capability improvements.</p>
         <div class="srcrow">
-          <a class="chip" href="https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/" target="_blank" rel="noopener">Latent Space</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50779419" target="_blank" rel="noopener">Hacker News · 329 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -345,50 +294,15 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·75</div>
+        <div class="score">S·80</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank" rel="noopener">Anthropic bets $1.5B on Ode, an AI services firm keeping teams intentionally small</a></h2>
-        <p class="summary">Eddie Siegel and Hugh Wimberly of Ode discuss how Anthropic's $1.5B services bet is structured around small teams and project selectivity rather than headcount scaling, with pricing models adjusted for a world where code is cheap. The interview reveals their actual workflow for picking and pricing projects.</p>
-        <p class="why"><b>Why it matters:</b> The 'small team + AI leverage' service firm model is directly replicable by technical founders, and Ode's pricing and project-selection logic is a free playbook.</p>
+        <h2><a href="https://mistral.ai/products/vibe/" target="_blank" rel="noopener">Mistral launches Vibe, a coding agent targeting large existing codebases</a></h2>
+        <p class="summary">Mistral's new coding agent is specifically designed for 'chonky codebases' — large, messy, real-world repositories rather than greenfield projects — differentiating it from Cursor and Copilot which struggle with context at scale. High HN engagement (420 points) and 145 comments suggests practitioners are taking it seriously.</p>
+        <p class="why"><b>Why it matters:</b> For founders running software products with accumulated technical debt, an agent that actually understands large codebases could meaningfully change refactoring and onboarding economics.</p>
         <div class="srcrow">
-          <a class="chip" href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank" rel="noopener">Latent Space</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·68</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems" target="_blank" rel="noopener">Google Play Integrity API now blocks apps from running on alternative Android operating systems</a></h2>
-        <p class="summary">Google's Play Integrity API has been tightened to flag devices running non-stock Android OSes, effectively breaking banking apps, payment apps, and other integrity-gated software on GrapheneOS and similar distributions. This creates a meaningful platform risk for anyone building Android apps that call Play Integrity, and signals Google tightening its hardware-software moat.</p>
-        <p class="why"><b>Why it matters:</b> If your Android app uses Play Integrity or depends on apps that do, your user base on alternative OSes just shrank to zero — worth auditing before customers notice.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50770970" target="_blank" rel="noopener">Hacker News · 178 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-  </section>
-  <section class="section">
-    <div class="eyebrow">Tools &amp; Repos</div>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·74</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://github.com/weavon/weavon" target="_blank" rel="noopener">Weavon: 99% Pandoc-compatible document converter in 9.3MB of Rust, 15-50x faster, generates PDF without TeX</a></h2>
-        <p class="summary">Weavon is a Rust rewrite of the Pandoc document conversion pipeline that eliminates the TeX dependency for PDF output, runs 15-50x faster, and fits in a 9.3MB binary. For teams embedding document processing in products or CI pipelines, this removes a notoriously painful dependency chain.</p>
-        <p class="why"><b>Why it matters:</b> Eliminating TeX from your PDF generation path is a real engineering win — fewer build failures, smaller containers, and faster pipelines for any product that generates documents.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50762625" target="_blank" rel="noopener">Hacker News · 295 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50774578" target="_blank" rel="noopener">Hacker News · 420 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -400,9 +314,60 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">Forma: 1.2MB pure-Rust headless 3D modeling engine with MCP server, built for AI agents</a></h2>
-        <p class="summary">Forma is a compact B-rep 3D modeling engine written in Rust that exposes a CLI and an MCP server, designed explicitly to give AI agents programmatic control over 3D geometry. At 1.2MB it's embeddable in contexts where Blender or FreeCAD would be prohibitive.</p>
-        <p class="why"><b>Why it matters:</b> As AI agents move into physical product design and manufacturing workflows, a lightweight, agent-controllable 3D engine is infrastructure that doesn't yet have an obvious winner.</p>
+        <h2><a href="https://oleksgorpynich.com/blog/claude-drone" target="_blank" rel="noopener">Claude autonomously pilots a $100 drone: a concrete agentic AI demo with real hardware</a></h2>
+        <p class="summary">A developer gave Claude a cheap consumer drone and natural language instructions, with Claude controlling it autonomously via tool calls — the post documents what worked, what failed, and the specific architecture used. This is a practical report on the current capability ceiling of LLM-driven physical agents.</p>
+        <p class="why"><b>Why it matters:</b> Physical agent integration is coming fast; understanding where the sharp edges are today informs whether to build, wait, or partner in adjacent hardware-automation product areas.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50778976" target="_blank" rel="noopener">Hacker News · 198 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener">Microsoft's MAI Transcribe 2.5 challenges Whisper on speech recognition benchmarks</a></h2>
+        <p class="summary">Microsoft's MAI Transcribe 2.5 is claiming frontier-level speech recognition accuracy, apparently competitive with or exceeding OpenAI Whisper on key benchmarks. For teams building voice products, this introduces a new credible option in what has been a relatively stable competitive landscape.</p>
+        <p class="why"><b>Why it matters:</b> If you're paying for transcription infrastructure or building voice-first products, a new strong competitor to Whisper is worth benchmarking against your specific audio conditions and language mix.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50780836" target="_blank" rel="noopener">Hacker News · 221 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·60</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/" target="_blank" rel="noopener">Top 100 AI papers of 2026 preview: NeurIPS selections with practitioner commentary</a></h2>
+        <p class="summary">The Latent Space podcast team assembled five practitioners to surface the most important AI research papers of the year, with multiple contributors independently converging on 'Recursive Language Models' as the top pick. The full index of 100 papers is browsable.</p>
+        <p class="why"><b>Why it matters:</b> For founders who need to track where AI capabilities are heading without reading hundreds of papers, this curated index with practitioner annotations is a high-signal shortcut to the research frontier.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">Forma: 1.2 MB pure-Rust headless Blender replacement with MCP server for AI agents</a></h2>
+        <p class="summary">Forma is a full 3D B-rep modeling engine rewritten in Rust at 1.2 MB — a fraction of Blender's footprint — with a CLI and built-in MCP server designed explicitly for AI agent control of 3D modeling workflows. At 10,500 GitHub stars it's getting serious attention from the AI tooling community.</p>
+        <p class="why"><b>Why it matters:</b> If you're building e-commerce infrastructure, product visualization tools, or AI pipelines that touch 3D assets, this gives you a programmatically controllable, lightweight 3D engine that agents can drive via MCP.</p>
         <div class="srcrow">
           <a class="chip" href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">GitHub Trending</a>
           <span class="meta mono">REPO · 1 SOURCE</span>
@@ -412,15 +377,34 @@
 
     <article class="story">
       <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">OpenAI releases mcpfs: official MCP filesystem tools in Rust</a></h2>
+        <p class="summary">OpenAI has open-sourced a Rust-based MCP server providing filesystem tools, adding a credible reference implementation to the growing MCP ecosystem. The 2,100-star count in a short window suggests strong developer interest in standardized file access for agents.</p>
+        <p class="why"><b>Why it matters:</b> An official OpenAI MCP filesystem implementation both validates MCP as the standard for agent tool use and gives small teams a production-ready, auditable component for file-access in agent pipelines.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Listen &amp; Watch</div>
+
+    <article class="story">
+      <div class="rail">
         <div class="score">S·62</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://dmitryfrank.com/articles/ai_for_coding_in_2026" target="_blank" rel="noopener">The spectrum between coding and vibe coding: a framework for when each approach is appropriate</a></h2>
-        <p class="summary">This piece maps out the continuum between fully intentional code authorship and pure 'vibe coding' (accepting AI output without deep review), arguing that the right point on the spectrum depends on the risk profile and reversibility of what's being built. It offers practical heuristics rather than a binary recommendation.</p>
-        <p class="why"><b>Why it matters:</b> Technical founders managing mixed teams of engineers and AI-assisted contributors need a shared vocabulary for when rigor is non-negotiable versus when speed should win.</p>
+        <h2><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">Datasette Agent demo: AI assistant for analyzing SQLite databases with chart generation</a></h2>
+        <p class="summary">Simon Willison demos Datasette Agent, an AI assistant that answers natural language questions against SQLite databases and can generate charts via Datasette Charts integration. This is a working, deployable tool — not a prototype — built on the LLM library.</p>
+        <p class="why"><b>Why it matters:</b> For founders who maintain operational SQLite databases or sell data-adjacent products, this is a concrete, low-infrastructure path to adding AI-powered analytics without building from scratch.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50763084" target="_blank" rel="noopener">Hacker News · 200 pts</a>
+          <a class="chip" href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">Simon Willison</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -429,12 +413,12 @@
 </main>
 <footer>
   <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
-    <span>The Forefront — we read 45 things so you don't have to.</span>
+    <span>The Forefront — we read 34 things so you don't have to.</span>
     <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
   </div>
 </footer>
 <script>(function(){
-  var KEY = 'forefront:activity:2026-12-05';
+  var KEY = 'forefront:activity:2026-12-06';
   // localStorage with in-memory fallback (some embedded previews block storage)
   var store;
   try {

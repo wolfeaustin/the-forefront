@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 6, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Sunday</span><span class="dot"></span><span>Dec 6, 2026</span></div>
+    <h1>13 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>34</b></span>
+      <span class="kept">Kept <b>13</b></span>
+      <span>Total read <b>~16 min</b></span>
+      <span>Filtered out <b>62%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">Top Signal</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·96</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">OpenAI and Anthropic jointly disclose AI-discovered weaknesses in widely deployed cryptography</a></h2>
+        <p class="summary">Researchers at both labs independently found mathematical weaknesses in cryptographic primitives that underpin internet security while testing unreleased models — a first-of-its-kind disclosure from frontier AI labs. The statement emphasizes these don't affect NIST post-quantum standards but signals that AI is now capable of doing novel cryptanalysis at scale.</p>
+        <p class="why"><b>Why it matters:</b> If AI can find latent weaknesses in deployed cryptography, every product handling sensitive data needs a migration roadmap to post-quantum primitives sooner than most founders have planned for.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50775641" target="_blank" rel="noopener">Hacker News · 1106 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·93</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.int08h.com/post/how-cooked-are-your-keys/" target="_blank" rel="noopener">P-256 elliptic curve cryptography likely broken — what founders need to know now</a></h2>
+        <p class="summary">A widely-read technical post argues that P-256, one of the most deployed elliptic curves in TLS, JWT signing, and HTTPS everywhere, is probably compromised based on the OpenAI/Anthropic disclosures and surrounding evidence. The post walks through the mathematical basis and practical implications for systems relying on ECDSA P-256 today.</p>
+        <p class="why"><b>Why it matters:</b> P-256 is the default signing curve in a staggering amount of web infrastructure, JWT libraries, and payment systems — if this holds, teams need to audit and rotate immediately.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50775795" target="_blank" rel="noopener">Hacker News · 325 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/" target="_blank" rel="noopener">Cryptography rumors solidifying: specific curves and key sizes reportedly affected</a></h2>
+        <p class="summary">Community analysis thread aggregating increasingly specific leaked details about which cryptographic algorithms are compromised, with named curves, key sizes, and attack vectors being discussed by credible practitioners. This provides a more granular picture than the official joint statement.</p>
+        <p class="why"><b>Why it matters:</b> The specificity here is actionable — if the named curves and key sizes hold up, engineering teams can prioritize exactly which systems to rotate first rather than doing a broad, expensive audit.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50777765" target="_blank" rel="noopener">Hacker News · 202 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·84</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" target="_blank" rel="noopener">OpenSSH adds post-quantum composite ML-DSA 87 / ECDSA P-384 key support</a></h2>
+        <p class="summary">OpenSSH has merged support for a composite signature scheme that combines the new NIST post-quantum standard ML-DSA 87 with classical ECDSA P-384, providing hybrid protection during the transition period. This is the upstream project moving directly in response to the emerging cryptographic threat landscape.</p>
+        <p class="why"><b>Why it matters:</b> If you run any infrastructure that relies on SSH key authentication — which is essentially every technical team — this is the migration path you'll be following within the next 12–18 months.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50781297" target="_blank" rel="noopener">Hacker News · 160 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://dreamstation.systems/personal/dkimdebian.html" target="_blank" rel="noopener">DKIM's 20-year-old Debian key-generation bug resurfaces — a cautionary tale for crypto infrastructure</a></h2>
+        <p class="summary">A retrospective on CVE-2008-0166, the Debian OpenSSL RNG flaw that made years of generated keys predictable, examining how DKIM's deployment timing meant millions of email signing keys were silently compromised. Given the current cryptography disclosure moment, this historical case study is newly relevant.</p>
+        <p class="why"><b>Why it matters:</b> With active cryptographic weaknesses being disclosed right now, understanding the anatomy of past quiet-compromise events helps founders assess whether their own key material needs rotation even if no one has told them yet.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50776787" target="_blank" rel="noopener">Hacker News · 212 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>OpenAI and Anthropic jointly disclose AI-discovered weaknesses in widely deployed cryptography</h3>
+    <p>Security tooling that audits codebases and infrastructure for vulnerable cryptographic primitives and auto-generates migration plans to post-quantum alternatives is now an urgent, concrete product need — not a theoretical one.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">The bitter lesson applied to agent memory: scale beats clever retrieval architectures</a></h2>
+        <p class="summary">An analysis drawing on Sutton's 'bitter lesson' argues that the dominant approaches to agent memory — vector stores, hierarchical summarization, structured retrieval — will likely be displaced by simply giving agents more context via longer windows and better models. The post provides a framework for thinking about where to invest engineering effort in agent architectures.</p>
+        <p class="why"><b>Why it matters:</b> Before building a sophisticated RAG-and-memory stack for your agent product, this framing helps you evaluate whether that complexity will survive the next 12 months of model capability improvements.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50779419" target="_blank" rel="noopener">Hacker News · 329 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·80</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://mistral.ai/products/vibe/" target="_blank" rel="noopener">Mistral launches Vibe, a coding agent targeting large existing codebases</a></h2>
+        <p class="summary">Mistral's new coding agent is specifically designed for 'chonky codebases' — large, messy, real-world repositories rather than greenfield projects — differentiating it from Cursor and Copilot which struggle with context at scale. High HN engagement (420 points) and 145 comments suggests practitioners are taking it seriously.</p>
+        <p class="why"><b>Why it matters:</b> For founders running software products with accumulated technical debt, an agent that actually understands large codebases could meaningfully change refactoring and onboarding economics.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50774578" target="_blank" rel="noopener">Hacker News · 420 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·72</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://oleksgorpynich.com/blog/claude-drone" target="_blank" rel="noopener">Claude autonomously pilots a $100 drone: a concrete agentic AI demo with real hardware</a></h2>
+        <p class="summary">A developer gave Claude a cheap consumer drone and natural language instructions, with Claude controlling it autonomously via tool calls — the post documents what worked, what failed, and the specific architecture used. This is a practical report on the current capability ceiling of LLM-driven physical agents.</p>
+        <p class="why"><b>Why it matters:</b> Physical agent integration is coming fast; understanding where the sharp edges are today informs whether to build, wait, or partner in adjacent hardware-automation product areas.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50778976" target="_blank" rel="noopener">Hacker News · 198 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener">Microsoft's MAI Transcribe 2.5 challenges Whisper on speech recognition benchmarks</a></h2>
+        <p class="summary">Microsoft's MAI Transcribe 2.5 is claiming frontier-level speech recognition accuracy, apparently competitive with or exceeding OpenAI Whisper on key benchmarks. For teams building voice products, this introduces a new credible option in what has been a relatively stable competitive landscape.</p>
+        <p class="why"><b>Why it matters:</b> If you're paying for transcription infrastructure or building voice-first products, a new strong competitor to Whisper is worth benchmarking against your specific audio conditions and language mix.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50780836" target="_blank" rel="noopener">Hacker News · 221 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·60</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/" target="_blank" rel="noopener">Top 100 AI papers of 2026 preview: NeurIPS selections with practitioner commentary</a></h2>
+        <p class="summary">The Latent Space podcast team assembled five practitioners to surface the most important AI research papers of the year, with multiple contributors independently converging on 'Recursive Language Models' as the top pick. The full index of 100 papers is browsable.</p>
+        <p class="why"><b>Why it matters:</b> For founders who need to track where AI capabilities are heading without reading hundreds of papers, this curated index with practitioner annotations is a high-signal shortcut to the research frontier.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">Forma: 1.2 MB pure-Rust headless Blender replacement with MCP server for AI agents</a></h2>
+        <p class="summary">Forma is a full 3D B-rep modeling engine rewritten in Rust at 1.2 MB — a fraction of Blender's footprint — with a CLI and built-in MCP server designed explicitly for AI agent control of 3D modeling workflows. At 10,500 GitHub stars it's getting serious attention from the AI tooling community.</p>
+        <p class="why"><b>Why it matters:</b> If you're building e-commerce infrastructure, product visualization tools, or AI pipelines that touch 3D assets, this gives you a programmatically controllable, lightweight 3D engine that agents can drive via MCP.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">OpenAI releases mcpfs: official MCP filesystem tools in Rust</a></h2>
+        <p class="summary">OpenAI has open-sourced a Rust-based MCP server providing filesystem tools, adding a credible reference implementation to the growing MCP ecosystem. The 2,100-star count in a short window suggests strong developer interest in standardized file access for agents.</p>
+        <p class="why"><b>Why it matters:</b> An official OpenAI MCP filesystem implementation both validates MCP as the standard for agent tool use and gives small teams a production-ready, auditable component for file-access in agent pipelines.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Listen &amp; Watch</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·62</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">Datasette Agent demo: AI assistant for analyzing SQLite databases with chart generation</a></h2>
+        <p class="summary">Simon Willison demos Datasette Agent, an AI assistant that answers natural language questions against SQLite databases and can generate charts via Datasette Charts integration. This is a working, deployable tool — not a prototype — built on the LLM library.</p>
+        <p class="why"><b>Why it matters:</b> For founders who maintain operational SQLite databases or sell data-adjacent products, this is a concrete, low-infrastructure path to adding AI-powered analytics without building from scratch.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 34 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-06';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

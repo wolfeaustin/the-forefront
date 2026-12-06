@@ -1,0 +1,338 @@
+{
+  "date": "2026-12-06",
+  "fetchedAt": "2026-12-06T10:08:18.915Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "snippet": "160 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50781297",
+      "hnPoints": 160
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "snippet": "221 points · 62 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50780836",
+      "hnPoints": 221
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publishedAt": "2026-12-05T17:22:31.000Z",
+      "snippet": "1106 points · 740 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50775641",
+      "hnPoints": 1106
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "snippet": "329 points · 110 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50779419",
+      "hnPoints": 329
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "publishedAt": "2026-12-06T02:14:12.000Z",
+      "snippet": "167 points · 67 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50780204",
+      "hnPoints": 167
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "publishedAt": "2026-12-01T22:32:34.000Z",
+      "snippet": "106 points · 22 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50722008",
+      "hnPoints": 106
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "publishedAt": "2026-12-06T02:03:12.000Z",
+      "snippet": "164 points · 28 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50780145",
+      "hnPoints": 164
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "snippet": "198 points · 67 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50778976",
+      "hnPoints": 198
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "publishedAt": "2026-12-05T21:31:51.000Z",
+      "snippet": "317 points · 65 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50778049",
+      "hnPoints": 317
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "publishedAt": "2026-12-05T19:30:07.000Z",
+      "snippet": "279 points · 195 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50776982",
+      "hnPoints": 279
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "publishedAt": "2026-12-06T00:37:45.000Z",
+      "snippet": "132 points · 37 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50779630",
+      "hnPoints": 132
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
+      "snippet": "420 points · 145 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50774578",
+      "hnPoints": 420
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "publishedAt": "2026-12-01T16:59:41.000Z",
+      "snippet": "82 points · 2 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50717499",
+      "hnPoints": 82
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "publishedAt": "2026-12-05T19:12:56.000Z",
+      "snippet": "212 points · 35 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50776787",
+      "hnPoints": 212
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "publishedAt": "2026-12-05T17:37:21.000Z",
+      "snippet": "325 points · 172 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50775795",
+      "hnPoints": 325
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Owls in Towels",
+      "url": "https://owlsintowels.org/",
+      "publishedAt": "2026-12-04T14:55:21.000Z",
+      "snippet": "474 points · 47 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50761662",
+      "hnPoints": 474
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "publishedAt": "2026-12-05T20:59:58.000Z",
+      "snippet": "202 points · 134 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50777765",
+      "hnPoints": 202
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Science fiction for people who hate science fiction",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "publishedAt": "2026-12-05T21:10:19.000Z",
+      "snippet": "118 points · 191 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50777858",
+      "hnPoints": 118
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "wrong-nebula/forma — A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/forma",
+      "publishedAt": "2026-12-02T18:09:07Z",
+      "snippet": "10520 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "mxhm11cr/WSM — Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "publishedAt": "2026-12-02T08:36:55Z",
+      "snippet": "3953 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "gamingwithhomie/larp — larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "publishedAt": "2026-12-05T11:09:19Z",
+      "snippet": "3502 stars · HLSL"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "openai/mcpfs — MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "publishedAt": "2026-12-01T22:52:12Z",
+      "snippet": "2118 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "luka0x12/Lyra — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "url": "https://github.com/luka0x12/Lyra",
+      "publishedAt": "2026-12-02T20:52:39Z",
+      "snippet": "1668 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "rinbayconra1977/mit-institute-free-ai-api — Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "publishedAt": "2026-12-04T15:01:52Z",
+      "snippet": "1278 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "paipiange/uncensored-nsfw-ai-zh — 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "publishedAt": "2026-12-01T11:45:03Z",
+      "snippet": "1275 stars · HTML"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "okimesem1983/blender-ai-mcp-addon — AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "publishedAt": "2026-12-04T15:18:15Z",
+      "snippet": "1260 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Futureppo/fuck_baidunetdisk — 去你妈的限速，百度网盘不限速下载！",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "publishedAt": "2026-11-30T11:52:19Z",
+      "snippet": "1221 stars · Go"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "EchoStretch/kstuff-ng — no description",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "publishedAt": "2026-11-30T01:52:39Z",
+      "snippet": "1193 stars · C"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "snippet": " <p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agen",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "publishedAt": "2026-12-05T23:12:52.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p> <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p> <",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "publishedAt": "2026-12-05T18:13:53.000Z",
+      "snippet": " <blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p> <p>We strongly support the <a href=\"https",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "snippet": " <blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p> <p>So why don’t ordinary people g",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kids, partnering with PMs as a finance specialist, and more",
+      "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
+      "publishedAt": "2026-12-05T17:02:08.000Z",
+      "snippet": "Community Wisdom 308",
+      "enclosure": "https://substackcdn.com/image/fetch/$s_!KxHU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa1ca8352-9571-4b81-b041-52374176f4fc_2912x1456.png"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "snippet": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a248d3-1efc-74ce-a997-6bbad7e2a971/01a249cb-2464-7519-85e7-c01d2d0abf66.mp3"
+    }
+  ]
+}
