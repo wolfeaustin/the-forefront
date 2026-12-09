@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Forefront — Dec 6, 2026</title>
+<title>The Forefront — Dec 9, 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -175,13 +175,13 @@
 </header>
 <main class="wrap">
   <div class="dayhead">
-    <div class="datemeta mono"><span>Sunday</span><span class="dot"></span><span>Dec 6, 2026</span></div>
-    <h1>13 things worth your attention today.</h1>
+    <div class="datemeta mono"><span>Wednesday</span><span class="dot"></span><span>Dec 9, 2026</span></div>
+    <h1>14 things worth your attention today.</h1>
     <div class="filterstat">
-      <span>Scanned <b>34</b></span>
-      <span class="kept">Kept <b>13</b></span>
-      <span>Total read <b>~16 min</b></span>
-      <span>Filtered out <b>62%</b></span>
+      <span>Scanned <b>32</b></span>
+      <span class="kept">Kept <b>14</b></span>
+      <span>Total read <b>~17 min</b></span>
+      <span>Filtered out <b>56%</b></span>
     </div>
   </div>
   <section class="section">
@@ -189,104 +189,15 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·96</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-      </div>
-      <div>
-        <h2><a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">OpenAI and Anthropic jointly disclose AI-discovered weaknesses in widely deployed cryptography</a></h2>
-        <p class="summary">Researchers at both labs independently found mathematical weaknesses in cryptographic primitives that underpin internet security while testing unreleased models — a first-of-its-kind disclosure from frontier AI labs. The statement emphasizes these don't affect NIST post-quantum standards but signals that AI is now capable of doing novel cryptanalysis at scale.</p>
-        <p class="why"><b>Why it matters:</b> If AI can find latent weaknesses in deployed cryptography, every product handling sensitive data needs a migration roadmap to post-quantum primitives sooner than most founders have planned for.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50775641" target="_blank" rel="noopener">Hacker News · 1106 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·93</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-      </div>
-      <div>
-        <h2><a href="https://www.int08h.com/post/how-cooked-are-your-keys/" target="_blank" rel="noopener">P-256 elliptic curve cryptography likely broken — what founders need to know now</a></h2>
-        <p class="summary">A widely-read technical post argues that P-256, one of the most deployed elliptic curves in TLS, JWT signing, and HTTPS everywhere, is probably compromised based on the OpenAI/Anthropic disclosures and surrounding evidence. The post walks through the mathematical basis and practical implications for systems relying on ECDSA P-256 today.</p>
-        <p class="why"><b>Why it matters:</b> P-256 is the default signing curve in a staggering amount of web infrastructure, JWT libraries, and payment systems — if this holds, teams need to audit and rotate immediately.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50775795" target="_blank" rel="noopener">Hacker News · 325 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
         <div class="score">S·88</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://www.johndcook.com/blog/2026/12/05/dlp-attack/" target="_blank" rel="noopener">Cryptography rumors solidifying: specific curves and key sizes reportedly affected</a></h2>
-        <p class="summary">Community analysis thread aggregating increasingly specific leaked details about which cryptographic algorithms are compromised, with named curves, key sizes, and attack vectors being discussed by credible practitioners. This provides a more granular picture than the official joint statement.</p>
-        <p class="why"><b>Why it matters:</b> The specificity here is actionable — if the named curves and key sizes hold up, engineering teams can prioritize exactly which systems to rotate first rather than doing a broad, expensive audit.</p>
+        <h2><a href="https://openrouter.ai/state-of-ai/2026" target="_blank" rel="noopener">State of AI 2026: A Structured Assessment of Where the Technology Actually Stands</a></h2>
+        <p class="summary">A substantive annual review mapping the current capabilities, limitations, and trajectory of AI systems heading into 2026, with enough specificity to inform real product and investment decisions. Unlike typical year-end hype pieces, this appears to draw on primary research and benchmark data to frame what has and hasn't changed.</p>
+        <p class="why"><b>Why it matters:</b> A technical founder making bets on AI tooling, automation, or agent-based products needs an honest map of the terrain, not vendor marketing.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50777765" target="_blank" rel="noopener">Hacker News · 202 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·84</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" target="_blank" rel="noopener">OpenSSH adds post-quantum composite ML-DSA 87 / ECDSA P-384 key support</a></h2>
-        <p class="summary">OpenSSH has merged support for a composite signature scheme that combines the new NIST post-quantum standard ML-DSA 87 with classical ECDSA P-384, providing hybrid protection during the transition period. This is the upstream project moving directly in response to the emerging cryptographic threat landscape.</p>
-        <p class="why"><b>Why it matters:</b> If you run any infrastructure that relies on SSH key authentication — which is essentially every technical team — this is the migration path you'll be following within the next 12–18 months.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50781297" target="_blank" rel="noopener">Hacker News · 160 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·65</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://dreamstation.systems/personal/dkimdebian.html" target="_blank" rel="noopener">DKIM's 20-year-old Debian key-generation bug resurfaces — a cautionary tale for crypto infrastructure</a></h2>
-        <p class="summary">A retrospective on CVE-2008-0166, the Debian OpenSSL RNG flaw that made years of generated keys predictable, examining how DKIM's deployment timing meant millions of email signing keys were silently compromised. Given the current cryptography disclosure moment, this historical case study is newly relevant.</p>
-        <p class="why"><b>Why it matters:</b> With active cryptographic weaknesses being disclosed right now, understanding the anatomy of past quiet-compromise events helps founders assess whether their own key material needs rotation even if no one has told them yet.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50776787" target="_blank" rel="noopener">Hacker News · 212 pts</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-  </section>
-  <aside class="opp">
-    <div class="eyebrow">Opportunity Hidden in Today's News</div>
-    <h3>OpenAI and Anthropic jointly disclose AI-discovered weaknesses in widely deployed cryptography</h3>
-    <p>Security tooling that audits codebases and infrastructure for vulnerable cryptographic primitives and auto-generates migration plans to post-quantum alternatives is now an urgent, concrete product need — not a theoretical one.</p>
-    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
-  </aside>
-  <section class="section">
-    <div class="eyebrow">AI &amp; Research</div>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·82</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory" target="_blank" rel="noopener">The bitter lesson applied to agent memory: scale beats clever retrieval architectures</a></h2>
-        <p class="summary">An analysis drawing on Sutton's 'bitter lesson' argues that the dominant approaches to agent memory — vector stores, hierarchical summarization, structured retrieval — will likely be displaced by simply giving agents more context via longer windows and better models. The post provides a framework for thinking about where to invest engineering effort in agent architectures.</p>
-        <p class="why"><b>Why it matters:</b> Before building a sophisticated RAG-and-memory stack for your agent product, this framing helps you evaluate whether that complexity will survive the next 12 months of model capability improvements.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50779419" target="_blank" rel="noopener">Hacker News · 329 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50810899" target="_blank" rel="noopener">Hacker News · 470 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -298,11 +209,11 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://mistral.ai/products/vibe/" target="_blank" rel="noopener">Mistral launches Vibe, a coding agent targeting large existing codebases</a></h2>
-        <p class="summary">Mistral's new coding agent is specifically designed for 'chonky codebases' — large, messy, real-world repositories rather than greenfield projects — differentiating it from Cursor and Copilot which struggle with context at scale. High HN engagement (420 points) and 145 comments suggests practitioners are taking it seriously.</p>
-        <p class="why"><b>Why it matters:</b> For founders running software products with accumulated technical debt, an agent that actually understands large codebases could meaningfully change refactoring and onboarding economics.</p>
+        <h2><a href="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844" target="_blank" rel="noopener">HashiCorp CI System Breach: What the Security Incident Reveals About Supply Chain Risk</a></h2>
+        <p class="summary">HashiCorp disclosed a security incident affecting its CI systems, which is significant given HashiCorp tooling (Terraform, Vault, Consul) is deeply embedded in infrastructure stacks across thousands of companies. The 785-point HN score and 336 comments indicate broad practitioner concern about downstream exposure.</p>
+        <p class="why"><b>Why it matters:</b> Any team using HashiCorp tooling in their build or deployment pipeline needs to assess whether artifacts they rely on were potentially compromised during the incident window.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50774578" target="_blank" rel="noopener">Hacker News · 420 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50807594" target="_blank" rel="noopener">Hacker News · 785 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -310,19 +221,127 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·72</div>
+        <div class="score">S·74</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://oleksgorpynich.com/blog/claude-drone" target="_blank" rel="noopener">Claude autonomously pilots a $100 drone: a concrete agentic AI demo with real hardware</a></h2>
-        <p class="summary">A developer gave Claude a cheap consumer drone and natural language instructions, with Claude controlling it autonomously via tool calls — the post documents what worked, what failed, and the specific architecture used. This is a practical report on the current capability ceiling of LLM-driven physical agents.</p>
-        <p class="why"><b>Why it matters:</b> Physical agent integration is coming fast; understanding where the sharp edges are today informs whether to build, wait, or partner in adjacent hardware-automation product areas.</p>
+        <h2><a href="https://twitter.com/paulmillr/status/2129049156719427881" target="_blank" rel="noopener">Chrome Adopts Hybrid Post-Quantum Signing (MLDSA + P-256) for Config Infrastructure</a></h2>
+        <p class="summary">Google has migrated Chrome's configuration signing from P-256 alone to a hybrid scheme combining MLDSA (a NIST-standardized post-quantum algorithm) with P-256, providing protection against both classical and quantum adversaries. This is a production deployment of post-quantum cryptography in one of the world's most widely distributed software systems.</p>
+        <p class="why"><b>Why it matters:</b> Post-quantum cryptography is moving from standards documents to production deployments at massive scale; teams building anything that depends on long-lived cryptographic guarantees need to track this migration.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50778976" target="_blank" rel="noopener">Hacker News · 198 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50771154" target="_blank" rel="noopener">Hacker News · 138 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
     </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>State of AI 2026: A Structured Assessment of Where the Technology Actually Stands</h3>
+    <p>Gaps identified in the report between current AI capability and production readiness are historically where the most durable infrastructure and tooling companies get built.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·85</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/" target="_blank" rel="noopener">NeurIPS 2026 Field Report: Top 100 Papers and What Actually Mattered</a></h2>
+        <p class="summary">AINews distills the top 100 papers of 2026 and provides on-the-ground NeurIPS coverage, surfacing the research threads most likely to reach production systems within 12–24 months. This is a primary-source-adjacent digest that cuts through conference noise to flag what practitioners should track.</p>
+        <p class="why"><b>Why it matters:</b> Knowing which research is gaining traction at the world's top ML conference is the earliest signal available for where AI capabilities will shift next year.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·84</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/apify/" target="_blank" rel="noopener">Agentic Commerce Is Emerging: Agents That Buy API Calls and Scrape Data Autonomously</a></h2>
+        <p class="summary">Apify's CEO describes a nascent but real pattern: AI agents that autonomously discover, purchase, and consume data APIs mid-task, creating a new layer of machine-to-machine commerce. This isn't speculative — Apify already operates this infrastructure at scale for scraping and automation workflows.</p>
+        <p class="why"><b>Why it matters:</b> The first wave of agentic commerce is happening in data marketplaces; founders building automation products need to understand how agents will source and pay for capabilities.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/apify/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/" target="_blank" rel="noopener">Local LLM Development Is Reaching Practical Viability for Small Teams</a></h2>
+        <p class="summary">A widely-discussed thread examines whether local LLM development has crossed the threshold from hobbyist experiment to genuinely useful for production software development workflows. The 333-comment discussion suggests real practitioners are finding concrete answers, not just benchmarks.</p>
+        <p class="why"><b>Why it matters:</b> If local LLMs are production-viable, small technical teams can eliminate API costs and latency for a significant class of tasks, changing the economics of AI-native products.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50806994" target="_blank" rel="noopener">Hacker News · 372 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·77</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis" target="_blank" rel="noopener">Anthropic Updates Usage Policy to Ban Claude from Cryptanalysis Research</a></h2>
+        <p class="summary">Anthropic has added explicit prohibitions against using Claude to develop novel cryptographic attack methods or solve the underlying mathematical problems that secure modern encryption. The policy change is paired with new 'cyber safeguards' and is generating significant debate about where AI safety restrictions impede legitimate research.</p>
+        <p class="why"><b>Why it matters:</b> Policy restrictions on frontier AI models directly affect what builders can and cannot use them for, and this one touches cryptography infrastructure that underpins e-commerce, SaaS, and financial tooling.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50811208" target="_blank" rel="noopener">Hacker News · 175 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://web.eecs.umich.edu/~paulgrub/essay.html" target="_blank" rel="noopener">Restricting LLMs for Cryptography Research Creates More Risk Than It Prevents</a></h2>
+        <p class="summary">A researcher argues that Anthropic's new cryptanalysis restrictions are counterproductive: they hamper defensive security research while doing little to stop bad actors who have alternative access to the same knowledge. The piece is a substantive technical argument, not venting, and pairs directly with item [17].</p>
+        <p class="why"><b>Why it matters:</b> Understanding the actual tradeoffs in AI usage policy restrictions matters for founders building security tooling or any product that relies on AI for sensitive technical domains.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50813672" target="_blank" rel="noopener">Hacker News · 349 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·70</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/time-travel/" target="_blank" rel="noopener">Web Time Travel: How AI Labs Train Forecasting Agents Using Historical Internet Snapshots</a></h2>
+        <p class="summary">A new technique uses archived web snapshots to simulate what information was available at a past point in time, enabling training of AI agents on forecasting tasks without data leakage from future knowledge. This is a meaningful methodological advance for building AI systems that reason well about uncertain futures.</p>
+        <p class="why"><b>Why it matters:</b> Founders building AI products for forecasting, planning, or decision support should understand this technique because it explains both how to train better models and how to benchmark them honestly.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/time-travel/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Business &amp; Markets</div>
 
     <article class="story">
       <div class="rail">
@@ -330,11 +349,46 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://microsoft.ai/news/mai-transcribe-2-5/" target="_blank" rel="noopener">Microsoft's MAI Transcribe 2.5 challenges Whisper on speech recognition benchmarks</a></h2>
-        <p class="summary">Microsoft's MAI Transcribe 2.5 is claiming frontier-level speech recognition accuracy, apparently competitive with or exceeding OpenAI Whisper on key benchmarks. For teams building voice products, this introduces a new credible option in what has been a relatively stable competitive landscape.</p>
-        <p class="why"><b>Why it matters:</b> If you're paying for transcription infrastructure or building voice-first products, a new strong competitor to Whisper is worth benchmarking against your specific audio conditions and language mix.</p>
+        <h2><a href="https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/" target="_blank" rel="noopener">NYT Acquires Letterboxd; Stratechery on Nvidia-Mellanox Trade-offs and Strategic Bundling</a></h2>
+        <p class="summary">Ben Thompson covers the New York Times' acquisition of Letterboxd as a smart content-network play, and uses the Nvidia-Mellanox saga to argue that critics of vertical integration systematically underestimate the value of hardware-software trade-offs. Both pieces are frameworks, not just news.</p>
+        <p class="why"><b>Why it matters:</b> The bundling and vertical integration logic Thompson applies to Nvidia and NYT is directly relevant to any founder deciding whether to build, buy, or partner for a critical capability.</p>
         <div class="srcrow">
-          <a class="chip" href="https://news.ycombinator.com/item?id=50780836" target="_blank" rel="noopener">Hacker News · 221 pts</a>
+          <a class="chip" href="https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/" target="_blank" rel="noopener">Stratechery</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·71</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/google/anneal" target="_blank" rel="noopener">Anneal: Formal Verification for Rust Programs Using Lean 4</a></h2>
+        <p class="summary">Anneal is a new tool that brings Lean 4's formal verification capabilities to Rust codebases, allowing developers to write and check mathematical proofs about their program's correctness. For teams writing Rust for safety-critical or high-assurance systems, this bridges a significant gap between Rust's type safety and full formal verification.</p>
+        <p class="why"><b>Why it matters:</b> Formal verification is moving from academic curiosity to practical tool for Rust teams building in domains where correctness guarantees matter — smart contracts, embedded systems, financial logic.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50818064" target="_blank" rel="noopener">Hacker News · 325 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/" target="_blank" rel="noopener">Cloudflare CLI 1.0 Goes GA: Full Platform Control From the Terminal</a></h2>
+        <p class="summary">Cloudflare's official CLI tool has reached 1.0 general availability, providing a stable, fully-supported interface for managing Workers, Pages, R2, D1, and the rest of the Cloudflare platform from the command line. For teams already building on Cloudflare's edge infrastructure, this meaningfully improves CI/CD and automation workflows.</p>
+        <p class="why"><b>Why it matters:</b> A stable CLI from Cloudflare reduces friction for teams automating deployments and infrastructure management on a platform that has become a serious alternative to AWS for edge-first architectures.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50814250" target="_blank" rel="noopener">Hacker News · 189 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
         </div>
       </div>
@@ -346,47 +400,12 @@
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/" target="_blank" rel="noopener">Top 100 AI papers of 2026 preview: NeurIPS selections with practitioner commentary</a></h2>
-        <p class="summary">The Latent Space podcast team assembled five practitioners to surface the most important AI research papers of the year, with multiple contributors independently converging on 'Recursive Language Models' as the top pick. The full index of 100 papers is browsable.</p>
-        <p class="why"><b>Why it matters:</b> For founders who need to track where AI capabilities are heading without reading hundreds of papers, this curated index with practitioner annotations is a high-signal shortcut to the research frontier.</p>
+        <h2><a href="https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/" target="_blank" rel="noopener">1 Billion Concurrent Connections on a Laptop: Engineering Notes on Extreme Concurrency</a></h2>
+        <p class="summary">A developer documents their approach to solving the C1B (1 billion concurrent connections) problem on commodity hardware, detailing the kernel, networking, and memory management techniques required to reach this scale. The value is less in the specific benchmark and more in the systems-level reasoning about connection state at extreme scale.</p>
+        <p class="why"><b>Why it matters:</b> The techniques for managing connection state at extreme concurrency are increasingly relevant for teams building real-time infrastructure, multiplayer systems, or agent orchestration layers.</p>
         <div class="srcrow">
-          <a class="chip" href="https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/" target="_blank" rel="noopener">Latent Space</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50745221" target="_blank" rel="noopener">Hacker News · 172 pts</a>
           <span class="meta mono">TEXT · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-  </section>
-  <section class="section">
-    <div class="eyebrow">Tools &amp; Repos</div>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·78</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">Forma: 1.2 MB pure-Rust headless Blender replacement with MCP server for AI agents</a></h2>
-        <p class="summary">Forma is a full 3D B-rep modeling engine rewritten in Rust at 1.2 MB — a fraction of Blender's footprint — with a CLI and built-in MCP server designed explicitly for AI agent control of 3D modeling workflows. At 10,500 GitHub stars it's getting serious attention from the AI tooling community.</p>
-        <p class="why"><b>Why it matters:</b> If you're building e-commerce infrastructure, product visualization tools, or AI pipelines that touch 3D assets, this gives you a programmatically controllable, lightweight 3D engine that agents can drive via MCP.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">GitHub Trending</a>
-          <span class="meta mono">REPO · 1 SOURCE</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="story">
-      <div class="rail">
-        <div class="score">S·75</div>
-        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
-      </div>
-      <div>
-        <h2><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">OpenAI releases mcpfs: official MCP filesystem tools in Rust</a></h2>
-        <p class="summary">OpenAI has open-sourced a Rust-based MCP server providing filesystem tools, adding a credible reference implementation to the growing MCP ecosystem. The 2,100-star count in a short window suggests strong developer interest in standardized file access for agents.</p>
-        <p class="why"><b>Why it matters:</b> An official OpenAI MCP filesystem implementation both validates MCP as the standard for agent tool use and gives small teams a production-ready, auditable component for file-access in agent pipelines.</p>
-        <div class="srcrow">
-          <a class="chip" href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">GitHub Trending</a>
-          <span class="meta mono">REPO · 1 SOURCE</span>
         </div>
       </div>
     </article>
@@ -396,16 +415,23 @@
 
     <article class="story">
       <div class="rail">
-        <div class="score">S·62</div>
+        <div class="score">S·63</div>
         <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
       </div>
       <div>
-        <h2><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">Datasette Agent demo: AI assistant for analyzing SQLite databases with chart generation</a></h2>
-        <p class="summary">Simon Willison demos Datasette Agent, an AI assistant that answers natural language questions against SQLite databases and can generate charts via Datasette Charts integration. This is a working, deployable tool — not a prototype — built on the LLM library.</p>
-        <p class="why"><b>Why it matters:</b> For founders who maintain operational SQLite databases or sell data-adjacent products, this is a concrete, low-infrastructure path to adding AI-powered analytics without building from scratch.</p>
+        <h2><a href="https://www.youtube.com/watch?v=kVrbqGu1NQM" target="_blank" rel="noopener">How Ollama Serves 10 Million Developers While Staying a Small Team</a></h2>
+        <p class="summary">A YC interview with the Ollama team on their engineering and product decisions that allowed a lean team to build and scale the dominant local LLM runtime to 10 million developers. Covers the architecture choices, distribution strategy, and what 'staying lean' actually required in practice.</p>
+        <p class="why"><b>Why it matters:</b> Ollama's growth trajectory is a case study in developer tool distribution; the operational lessons apply directly to any small team building infrastructure with viral developer adoption as the goal.</p>
+        <div class="mediacard video">
+          <a class="playbtn" href="https://www.youtube.com/watch?v=kVrbqGu1NQM" aria-label="Watch video">▶</a>
+          <div class="mediainfo">
+            <span class="mediatitle">Watch on YouTube</span>
+            <span class="mediadur mono">VIDEO</span>
+          </div>
+        </div>
         <div class="srcrow">
-          <a class="chip" href="https://simonwillison.net/2026/Dec/5/datasette-agent/" target="_blank" rel="noopener">Simon Willison</a>
-          <span class="meta mono">TEXT · 1 SOURCE</span>
+          <a class="chip" href="https://www.youtube.com/watch?v=kVrbqGu1NQM" target="_blank" rel="noopener">Y Combinator (YouTube)</a>
+          <span class="meta mono">VIDEO · 1 SOURCE</span>
         </div>
       </div>
     </article>
@@ -413,12 +439,12 @@
 </main>
 <footer>
   <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
-    <span>The Forefront — we read 34 things so you don't have to.</span>
+    <span>The Forefront — we read 32 things so you don't have to.</span>
     <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
   </div>
 </footer>
 <script>(function(){
-  var KEY = 'forefront:activity:2026-12-06';
+  var KEY = 'forefront:activity:2026-12-09';
   // localStorage with in-memory fallback (some embedded previews block storage)
   var store;
   try {

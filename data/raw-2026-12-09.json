@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-09",
+  "fetchedAt": "2026-12-09T10:11:00.613Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "publishedAt": "2026-12-09T03:30:24.000Z",
+      "snippet": "325 points · 106 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50818064",
+      "hnPoints": 325
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "publishedAt": "2026-12-09T05:08:06.000Z",
+      "snippet": "120 points · 50 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50818663",
+      "hnPoints": 120
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publishedAt": "2026-12-08T17:03:55.000Z",
+      "snippet": "1072 points · 506 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50810966",
+      "hnPoints": 1072
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "publishedAt": "2026-12-08T14:48:53.000Z",
+      "snippet": "881 points · 576 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50809071",
+      "hnPoints": 881
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "snippet": "349 points · 141 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50813672",
+      "hnPoints": 349
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "publishedAt": "2026-12-05T07:26:42.000Z",
+      "snippet": "138 points · 26 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50771154",
+      "hnPoints": 138
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "publishedAt": "2026-12-08T19:19:10.000Z",
+      "snippet": "412 points · 95 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50813095",
+      "hnPoints": 412
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "snippet": "470 points · 160 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50810899",
+      "hnPoints": 470
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "publishedAt": "2026-12-05T13:10:58.000Z",
+      "snippet": "178 points · 155 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50773150",
+      "hnPoints": 178
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "snippet": "372 points · 333 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50806994",
+      "hnPoints": 372
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "publishedAt": "2026-12-08T20:39:37.000Z",
+      "snippet": "189 points · 53 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50814250",
+      "hnPoints": 189
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "publishedAt": "2026-12-08T14:25:02.000Z",
+      "snippet": "893 points · 485 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50808749",
+      "hnPoints": 893
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "publishedAt": "2026-12-08T18:25:27.000Z",
+      "snippet": "156 points · 341 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50812260",
+      "hnPoints": 156
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The New Autodidacts",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "publishedAt": "2026-12-08T05:33:10.000Z",
+      "snippet": "174 points · 67 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50804628",
+      "hnPoints": 174
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Plasma physics progress towards fusion energy",
+      "url": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "publishedAt": "2026-12-08T16:04:57.000Z",
+      "snippet": "157 points · 125 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50810109",
+      "hnPoints": 157
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "publishedAt": "2026-12-08T16:36:12.000Z",
+      "snippet": "272 points · 95 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50810573",
+      "hnPoints": 272
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The War Thunder Forum Closure",
+      "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
+      "publishedAt": "2026-12-07T21:11:10.000Z",
+      "snippet": "166 points · 255 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50800730",
+      "hnPoints": 166
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "publishedAt": "2026-12-08T17:19:39.000Z",
+      "snippet": "175 points · 167 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50811208",
+      "hnPoints": 175
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "publishedAt": "2026-12-08T16:59:41.000Z",
+      "snippet": "890 points · 340 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50810882",
+      "hnPoints": 890
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "publishedAt": "2026-12-03T13:21:09.000Z",
+      "snippet": "172 points · 25 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50745221",
+      "hnPoints": 172
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "publishedAt": "2026-12-08T12:57:15.000Z",
+      "snippet": "785 points · 336 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50807594",
+      "hnPoints": 785
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "publishedAt": "2026-12-09T05:52:48.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p> <p>Another substantial feature release for the Datasette alpha series:</p> <ul> <li>A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo <a href=\"https://github.com/simonw/datasette/pull/3174\">in the PR</a>.</li> <li>A much improved UI for creating restricted API tokens. I <a href=\"https://www.youtube.com/",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "publishedAt": "2026-12-09T04:01:29.000Z",
+      "snippet": " <p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. <strong>dbshare.town</strong> uses this to st",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "publishedAt": "2026-12-08T23:58:28.000Z",
+      "snippet": " <p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p> A video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Datasette 1.0 alpha JSON API</a>, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.</p> <p><lite-youtube vide",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "publishedAt": "2026-12-08T22:38:00.000Z",
+      "snippet": " <p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p> I <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p> <p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href=\"https://h",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "publishedAt": "2026-12-08T19:17:25.000Z",
+      "snippet": " <blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">Anthropic</a>, Updates to our Usage Policy and cyber safeguard",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+      "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "snippet": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "The management training you never got",
+      "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+      "publishedAt": "2026-12-08T14:31:17.000Z",
+      "snippet": "Introducing the Management Prism: nine sentences that assess the skills, strategies, and outlook you need to be a great manager",
+      "enclosure": "https://substackcdn.com/image/fetch/$s_!xBda!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "publishedAt": "2026-12-08T16:00:00.000Z",
+      "snippet": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2562a-96b4-76ce-93df-64ceb905e2a6/01a2562a-9a42-77a8-996b-1751b57d7569.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "publishedAt": "2026-12-08T15:00:00.000Z",
+      "snippet": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Top 100 Papers of 2026 and  NeurIPS 2026 field report",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "publishedAt": "2026-12-08T04:26:52.000Z",
+      "snippet": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "enclosure": null
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "How Ollama Stays Lean While Serving 10 Million Developers",
+      "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
+      "publishedAt": "2026-12-08T23:00:12.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}
