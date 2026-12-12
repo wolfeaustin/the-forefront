@@ -1,0 +1,442 @@
+{
+  "date": "2026-12-12",
+  "fetchedAt": "2026-12-12T10:09:42.486Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publishedAt": "2026-12-11T18:57:48.000Z",
+      "snippet": "1442 points · 792 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50857431",
+      "hnPoints": 1442
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "publishedAt": "2026-12-12T05:16:54.000Z",
+      "snippet": "115 points · 34 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50862859",
+      "hnPoints": 115
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "snippet": "95 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50863065",
+      "hnPoints": 95
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "publishedAt": "2026-12-11T23:10:41.000Z",
+      "snippet": "284 points · 67 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50860580",
+      "hnPoints": 284
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "publishedAt": "2026-12-10T14:04:33.000Z",
+      "snippet": "252 points · 61 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50838363",
+      "hnPoints": 252
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "publishedAt": "2026-12-12T01:09:04.000Z",
+      "snippet": "241 points · 61 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50861500",
+      "hnPoints": 241
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "publishedAt": "2026-12-11T21:32:56.000Z",
+      "snippet": "404 points · 175 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50859578",
+      "hnPoints": 404
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "publishedAt": "2026-12-11T21:40:53.000Z",
+      "snippet": "323 points · 65 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50859662",
+      "hnPoints": 323
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "publishedAt": "2026-12-11T18:53:40.000Z",
+      "snippet": "378 points · 69 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50857365",
+      "hnPoints": 378
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "publishedAt": "2026-12-09T17:17:53.000Z",
+      "snippet": "110 points · 105 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50825488",
+      "hnPoints": 110
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "publishedAt": "2026-12-11T23:26:07.000Z",
+      "snippet": "128 points · 28 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50860741",
+      "hnPoints": 128
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Humans Have Rights. Machines Do Not",
+      "url": "https://spectrum.ieee.org/human-vs-machine-rights",
+      "publishedAt": "2026-12-12T07:46:51.000Z",
+      "snippet": "130 points · 100 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50863491",
+      "hnPoints": 130
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "publishedAt": "2026-12-11T13:13:34.000Z",
+      "snippet": "446 points · 131 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50852427",
+      "hnPoints": 446
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "publishedAt": "2026-12-11T21:23:24.000Z",
+      "snippet": "197 points · 50 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50859459",
+      "hnPoints": 197
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "publishedAt": "2026-12-06T22:56:38.000Z",
+      "snippet": "213 points · 229 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50788801",
+      "hnPoints": 213
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "publishedAt": "2026-12-11T15:57:15.000Z",
+      "snippet": "223 points · 105 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50854831",
+      "hnPoints": 223
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "publishedAt": "2026-12-11T14:57:28.000Z",
+      "snippet": "293 points · 202 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50853931",
+      "hnPoints": 293
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "publishedAt": "2026-12-11T18:05:42.000Z",
+      "snippet": "237 points · 139 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50856699",
+      "hnPoints": 237
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "publishedAt": "2026-12-11T21:12:51.000Z",
+      "snippet": "414 points · 184 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50859326",
+      "hnPoints": 414
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "publishedAt": "2026-12-11T17:42:32.000Z",
+      "snippet": "215 points · 61 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50856392",
+      "hnPoints": 215
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Don McLean has died",
+      "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+      "publishedAt": "2026-12-11T09:42:28.000Z",
+      "snippet": "271 points · 172 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50850750",
+      "hnPoints": 271
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "publishedAt": "2026-12-11T17:12:56.000Z",
+      "snippet": "207 points · 39 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50855968",
+      "hnPoints": 207
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "publishedAt": "2026-12-11T18:09:45.000Z",
+      "snippet": "582 points · 344 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50856761",
+      "hnPoints": 582
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "publishedAt": "2026-12-11T12:28:05.000Z",
+      "snippet": "1986 points · 959 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50852005",
+      "hnPoints": 1986
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "tiann/iDroid — Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid",
+      "publishedAt": "2026-12-09T12:52:57Z",
+      "snippet": "8969 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "HKUDS/Game-Anything — Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "publishedAt": "2026-12-06T05:12:35Z",
+      "snippet": "6335 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "publishedAt": "2026-12-10T16:25:28Z",
+      "snippet": "5387 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "RitOnchain/awesome-claude-trading — Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "publishedAt": "2026-12-08T10:52:45Z",
+      "snippet": "4386 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "skuza-oss/vodka — VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "url": "https://github.com/skuza-oss/vodka",
+      "publishedAt": "2026-12-06T21:12:44Z",
+      "snippet": "4237 stars · HLSL"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "publishedAt": "2026-12-09T22:03:13Z",
+      "snippet": "3568 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Misakago/langcore-live2d-studio — Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "publishedAt": "2026-12-09T12:17:22Z",
+      "snippet": "2774 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "QwenLM/Qwen-SVG — no description",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "publishedAt": "2026-12-08T14:10:15Z",
+      "snippet": "2758 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "sai2fast/zword — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "url": "https://github.com/sai2fast/zword",
+      "publishedAt": "2026-12-07T06:58:03Z",
+      "snippet": "2575 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anshpay/simbox — Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "url": "https://github.com/anshpay/simbox",
+      "publishedAt": "2026-12-08T11:49:20Z",
+      "snippet": "2445 stars · Python"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "snippet": " <p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p> The <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p> <p>The <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">latest release</a> of that plugin adds support for ",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "snippet": " <p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p> Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p> <p>OpenAI's self-reported benchmarks are strong:</p> <blockquote> <p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.</p> </blockquote> <p>Artificial Analysis still <a href=\"https://x.com/ArtificialAnlys/status/213146",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "publishedAt": "2026-12-11T21:16:05.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">datasette-graphql 3.2a0</a></p> <blockquote> <ul> <li>Optional integration with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href=\"https://github.com/simonw/datasette-graphql/pull/110\">#110</a></li> </ul> </blockquote> <p>Demonstrated in <a hr",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "publishedAt": "2026-12-11T08:30:19.000Z",
+      "snippet": " <p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. </p> <p>If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to ",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "2026.50: Apple, Apps, and AI",
+      "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+      "publishedAt": "2026-12-11T18:00:00.000Z",
+      "snippet": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "snippet": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+      "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+      "publishedAt": "2026-12-11T19:15:38.000Z",
+      "snippet": "Watch now (34 mins) | 🎙️ My hands-on GPT-6.3 Astra review: Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made entirely with code, and why OpenAI won me back.",
+      "enclosure": "https://api.substack.com/feed/podcast/228765430/502949ea158f6a73df8afb3d8329efc7.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "publishedAt": "2026-12-12T04:30:34.000Z",
+      "snippet": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "publishedAt": "2026-12-12T01:57:00.000Z",
+      "snippet": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "enclosure": null
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "Is AI coming for me and the boys?",
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "snippet": "50+ AI App Ideas Making Millions: https://clickhubspot.com/hwgv Episode 891: Shaan Puri ( https://x.com/ShaanVP ) and Sam Parr ( https://x.com/theSamParr ) talk about what happens when AI learns how to make money. — Show Notes: 00:00 Heyyyy 04:18 Andon Labs 06:54 SSA (self-sustaining agents) 08:53 Make Me a Million 10:07 Slowly, slowly, then all at once 10:09 Sam built an app 12:48 The real world is the ultimate eval 14:22 The best Replit ad we’ve ever seen 15:52 Idea: Flimsy apps! 21:08 The bus",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS2117220021.mp3"
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "Building a Cargo Plane With No Pilot",
+      "url": "https://www.youtube.com/shorts/_3gYwLZ-9Ms",
+      "publishedAt": "2026-12-11T17:16:51.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}
