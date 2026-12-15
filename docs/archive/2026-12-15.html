@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 15, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Tuesday</span><span class="dot"></span><span>Dec 15, 2026</span></div>
+    <h1>14 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>38</b></span>
+      <span class="kept">Kept <b>14</b></span>
+      <span>Total read <b>~17 min</b></span>
+      <span>Filtered out <b>63%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">Top Signal</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·92</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/" target="_blank" rel="noopener">OpenAI Skydive: 10–26x Faster Real-Time Computer Use Puts AI and Human on the Same Machine Simultaneously</a></h2>
+        <p class="summary">OpenAI's Skydive capability enables a model and a human to share control of a Mac in real time, with latency improvements of 10–26x over prior computer-use approaches. This changes the interaction model from 'AI takes over' to genuine collaborative co-piloting of a desktop environment.</p>
+        <p class="why"><b>Why it matters:</b> If computer-use agents get this fast and fluid, every workflow-automation and SaaS-integration product needs to rethink its architecture before the window closes.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·84</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://stratechery.com/2026/ai-computers/" target="_blank" rel="noopener">Stratechery: The Next Paradigm Is One AI, Many Devices — Not One Device, Many Apps</a></h2>
+        <p class="summary">Ben Thompson argues the organizing principle of personal computing is inverting: instead of a single powerful device running many apps, a single AI identity will coordinate across many devices and surfaces. This has deep implications for where value accrues in the software stack going forward.</p>
+        <p class="why"><b>Why it matters:</b> If the AI layer becomes the persistent identity and interface, then app-layer businesses face the same aggregation threat that Google posed to websites — founders should think hard about where they sit relative to that layer.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://stratechery.com/2026/ai-computers/" target="_blank" rel="noopener">Stratechery</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>OpenAI Skydive: 10–26x Faster Real-Time Computer Use Puts AI and Human on the Same Machine Simultaneously</h3>
+    <p>Teams building RPA, QA automation, or agent-assisted customer support tools should prototype on Skydive now — the latency drop may make previously impractical real-time co-pilot products viable and create a first-mover window before the category gets crowded.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·90</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://api-docs.deepseek.com/zh-cn/updates/" target="_blank" rel="noopener">DeepSeek v4.1-Flash-1214 Drops: Another High-Capability Open-Weight Model Resets the Price-Performance Floor</a></h2>
+        <p class="summary">DeepSeek's latest flash-tier release is generating outsized HN engagement (2,000+ points, 900+ comments), suggesting a meaningful capability jump relative to its weight class and cost. Open-weight releases at this level continue to compress the moat of closed-API providers and change build-vs-buy calculus for inference-heavy products.</p>
+        <p class="why"><b>Why it matters:</b> Every new DeepSeek release is a forcing function to re-evaluate whether you're overpaying for inference or locked into a capability tier you no longer need to pay premium prices for.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50889013" target="_blank" rel="noopener">Hacker News · 2162 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·86</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://gemini.google/overview/agent/" target="_blank" rel="noopener">Google Launches Gemini Agent: A Persistent, Long-Context AI Agent Competing Directly with ChatGPT and Claude</a></h2>
+        <p class="summary">Google's Gemini Agent product is now in the market with high HN traction (535 points, 261 comments), signaling a serious push into the agentic assistant category beyond raw API access. The product competes head-on with OpenAI's operator-level products and Anthropic's Claude agents, raising the stakes for independent agent-layer startups.</p>
+        <p class="why"><b>Why it matters:</b> When all three frontier labs have polished agent surfaces, the defensible layer for startups shifts from 'we have an agent' to 'we have proprietary data, workflows, or integrations the labs can't replicate.'</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50893169" target="_blank" rel="noopener">Hacker News · 535 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI 'Skydive' Project: What It Actually Is and Why It Matters for Computer-Use Agents</a></h2>
+        <p class="summary">This HN thread (1,400+ points) is the primary community discussion around OpenAI's Skydive, which appears to be a major capability release for real-time, low-latency AI computer use. The discussion likely surfaces implementation details, limitations, and early developer reactions that the official announcement omits.</p>
+        <p class="why"><b>Why it matters:</b> Primary community analysis of a major computer-use capability release is more signal-dense than press coverage and surfaces edge cases and failure modes faster.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50895017" target="_blank" rel="noopener">Hacker News · 1424 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·60</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">Meta Research Open-Sources a Single Foundation Model for Five Brain Imaging Modalities (EEG, MEG, fMRI, and More)</a></h2>
+        <p class="summary">Facebook Research's 'Universal Brain' model (1,651 GitHub stars, Jupyter) is a single foundation model trained across EEG, MEG, iEEG, fMRI, and fNIRS — the first publicly available model that unifies these previously siloed neuroimaging data types. This is a significant infrastructure-level advance for brain-computer interface and neuroscience research.</p>
+        <p class="why"><b>Why it matters:</b> Foundation models that generalize across measurement modalities compress years of domain-specific fine-tuning work and create a credible starting point for BCI and neurofeedback products that previously required massive proprietary datasets.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/facebookresearch/universal-brain" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/" target="_blank" rel="noopener">AI Is Eliminating the Friction That Kept Teams Away from WebAssembly — the Math Has Changed</a></h2>
+        <p class="summary">Sarah Drasner's argument, quoted by Simon Willison, is that AI tooling has absorbed the FFI and binding complexity that made WASM impractical for most teams, while simultaneously creating massive new demand for fast portable sandboxes for agent-generated code. The implication is that WASM is now a realistic choice for plugin systems, edge compute, and agent sandboxing without a platform team.</p>
+        <p class="why"><b>Why it matters:</b> If you're building a product that needs to sandbox untrusted or AI-generated code — a growing category — WASM is now the practical default, not an aspirational one.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://simonwillison.net/2026/Dec/14/sarah-drasner/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·74</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://rfd.shared.oxide.computer/rfd/0801" target="_blank" rel="noopener">How Oxide Computer Runs Technical Reviews: A Documented Engineering Decision Process Worth Stealing</a></h2>
+        <p class="summary">Oxide has published their internal technical review process, describing how a small, high-trust engineering team makes and documents significant technical decisions. With 369 HN points and 112 comments, this is resonating as a practical process artifact, not just culture content.</p>
+        <p class="why"><b>Why it matters:</b> Small technical teams waste enormous time on undocumented decisions that get relitigated — a concrete, proven review format from a respected engineering org is directly adoptable.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50895419" target="_blank" rel="noopener">Hacker News · 369 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·72</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/anomalyco/tear" target="_blank" rel="noopener">'Tear': Deterministic Simulation and Model-Based Testing Framework for TypeScript</a></h2>
+        <p class="summary">Anomalyco's 'tear' repo (1,853 GitHub stars, TypeScript) brings deterministic simulation and model-based testing to the TypeScript ecosystem — a testing methodology that has proven highly effective at catching distributed systems bugs at companies like AWS and FoundationDB. This is a category of testing that most small teams skip because the tooling has been inaccessible.</p>
+        <p class="why"><b>Why it matters:</b> Model-based and simulation testing finds entire classes of bugs that unit and integration tests miss, and having a TypeScript-native tool removes the main adoption barrier for the majority of web and agent backend teams.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/anomalyco/tear" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·70</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">'Blood': A New Systems Language with Zero Unsafe Code, Typed Effects, and a Self-Hosting Compiler</a></h2>
+        <p class="summary">Anomalyco's 'blood' language (1,953 GitHub stars) positions itself as a safe systems programming language that eliminates the 'unsafe' escape hatch present in Rust, adds typed effects for explicit side-effect tracking, and already has a self-hosting compiler. This is an early but serious attempt to advance beyond Rust's safety model.</p>
+        <p class="why"><b>Why it matters:</b> Typed effects and enforced safety without escape hatches could matter significantly for AI agent runtimes and sandboxed execution environments where correctness guarantees need to be verifiable, not just probable.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/anomalyco/blood" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">ACE Music V1 Flash: Run Text-to-Full-Song Generation Locally, Faster Than Real-Time</a></h2>
+        <p class="summary">ACE Music's open model (2,543 stars) generates complete songs with vocals from text prompts locally on your own hardware using MLX or PyTorch/vLLM, streaming output faster than playback speed. It uses a looped 2B LM combined with a DiT and audio decoder — a compact architecture designed for practical local deployment.</p>
+        <p class="why"><b>Why it matters:</b> Locally-runnable, faster-than-realtime song generation removes the API cost and latency barriers that have kept generative music out of most products — this is now a feature any small team can embed.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/" target="_blank" rel="noopener">How One Developer Cut GTA Online Loading Times by 70% Through Reverse Engineering (Evergreen Deep Dive)</a></h2>
+        <p class="summary">This 2021 piece on reverse-engineering GTA Online's load path to find a catastrophic O(n²) JSON parsing bug is recirculating with 355 points, suggesting ongoing relevance as a performance debugging case study. The methodology — profiling, hypothesis testing, reverse engineering a black box — is a template applicable to any performance regression investigation.</p>
+        <p class="why"><b>Why it matters:</b> The debugging methodology demonstrated here (profile first, instrument the black box, fix the actual bottleneck) is a directly transferable skill that most teams apply too rarely and too late.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50893962" target="_blank" rel="noopener">Hacker News · 355 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·63</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/RitOnchain/awesome-free-ai-apis" target="_blank" rel="noopener">Curated List of 89 Free AI APIs with 458 Models and Up to 200K Free Requests/Month</a></h2>
+        <p class="summary">The 'awesome-free-ai-apis' repo (2,895 stars) catalogs verified free tiers across 89 AI API providers, covering 458 models and free request quotas up to 200,000/month. For prototyping, cost benchmarking, or fallback routing, this is a practical reference that removes research overhead.</p>
+        <p class="why"><b>Why it matters:</b> Before committing to a paid inference provider, any technical founder should know what's available free — this list materially changes the cost structure of an early-stage AI product.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/RitOnchain/awesome-free-ai-apis" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·58</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener">Open-Source Library of 50 Quant Trading Formulas and 148 Tested Python Functions, With Interview Prep</a></h2>
+        <p class="summary">The 'quant-trading-math' repo (3,935 stars) documents 10 levels of quantitative trading mathematics, implements 148 tested Python functions, and includes interview-style questions — a structured curriculum for anyone building algorithmic trading systems. It covers the mathematical foundations that underlie most systematic trading strategies.</p>
+        <p class="why"><b>Why it matters:</b> For a founder evaluating small-business or asset acquisitions who wants to systematize deal screening or position sizing, this is a faster on-ramp to the underlying math than any textbook.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/51bodila/quant-trading-math" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 38 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-15';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

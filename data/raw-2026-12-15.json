@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-15",
+  "fetchedAt": "2026-12-15T10:11:12.109Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "publishedAt": "2026-12-15T00:41:50.000Z",
+      "snippet": "614 points · 278 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50899404",
+      "hnPoints": 614
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/",
+      "publishedAt": "2026-12-14T19:02:44.000Z",
+      "snippet": "1424 points · 1206 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50895017",
+      "hnPoints": 1424
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "publishedAt": "2026-12-14T12:40:17.000Z",
+      "snippet": "2162 points · 907 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50889013",
+      "hnPoints": 2162
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "publishedAt": "2026-12-11T15:14:40.000Z",
+      "snippet": "150 points · 57 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50854178",
+      "hnPoints": 150
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "publishedAt": "2026-12-14T19:25:33.000Z",
+      "snippet": "369 points · 112 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50895419",
+      "hnPoints": 369
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "publishedAt": "2026-12-14T20:43:21.000Z",
+      "snippet": "330 points · 97 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50896804",
+      "hnPoints": 330
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "publishedAt": "2026-12-14T21:12:33.000Z",
+      "snippet": "235 points · 57 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50897197",
+      "hnPoints": 235
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "publishedAt": "2026-12-14T17:12:31.000Z",
+      "snippet": "535 points · 261 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50893169",
+      "hnPoints": 535
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "publishedAt": "2026-12-15T01:44:10.000Z",
+      "snippet": "105 points · 42 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50899866",
+      "hnPoints": 105
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/",
+      "publishedAt": "2026-12-14T18:15:13.000Z",
+      "snippet": "450 points · 160 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50894248",
+      "hnPoints": 450
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com",
+      "publishedAt": "2026-12-14T12:58:59.000Z",
+      "snippet": "640 points · 396 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50889233",
+      "hnPoints": 640
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "publishedAt": "2026-12-14T19:14:50.000Z",
+      "snippet": "309 points · 117 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50895210",
+      "hnPoints": 309
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+      "publishedAt": "2026-12-14T18:00:33.000Z",
+      "snippet": "355 points · 144 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50893962",
+      "hnPoints": 355
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "publishedAt": "2026-12-14T18:28:49.000Z",
+      "snippet": "804 points · 92 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50894458",
+      "hnPoints": 804
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "publishedAt": "2026-12-14T18:25:33.000Z",
+      "snippet": "196 points · 255 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50894420",
+      "hnPoints": 196
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "publishedAt": "2026-12-15T00:05:28.000Z",
+      "snippet": "106 points · 82 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50899093",
+      "hnPoints": 106
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "publishedAt": "2026-12-15T01:41:33.000Z",
+      "snippet": "81 points · 34 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50899849",
+      "hnPoints": 81
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "publishedAt": "2026-12-14T17:30:31.000Z",
+      "snippet": "256 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50893491",
+      "hnPoints": 256
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/#2026-12-14",
+      "publishedAt": "2026-12-14T15:21:29.000Z",
+      "snippet": "297 points · 122 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50891222",
+      "hnPoints": 297
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "publishedAt": "2026-12-14T16:01:18.000Z",
+      "snippet": "120 points · 19 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50891904",
+      "hnPoints": 120
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "publishedAt": "2026-12-14T16:41:25.000Z",
+      "snippet": "187 points · 137 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50892557",
+      "hnPoints": 187
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "publishedAt": "2026-12-14T18:45:56.000Z",
+      "snippet": "216 points · 30 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50894740",
+      "hnPoints": 216
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "tiann/iDroid — Open an app. You're in iOS.",
+      "url": "https://github.com/tiann/iDroid",
+      "publishedAt": "2026-12-09T12:52:57Z",
+      "snippet": "13496 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "publishedAt": "2026-12-10T16:25:28Z",
+      "snippet": "6816 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/quant-trading-math — The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "publishedAt": "2026-12-09T22:03:13Z",
+      "snippet": "3935 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Misakago/langcore-live2d-studio — LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "publishedAt": "2026-12-09T12:17:22Z",
+      "snippet": "3383 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "RitOnchain/awesome-free-ai-apis — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "publishedAt": "2026-12-10T15:21:20Z",
+      "snippet": "2895 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLL",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "publishedAt": "2026-12-11T04:21:45Z",
+      "snippet": "2543 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "url": "https://github.com/anomalyco/blood",
+      "publishedAt": "2026-12-12T01:26:58Z",
+      "snippet": "1953 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/tear — Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear",
+      "publishedAt": "2026-12-10T17:27:35Z",
+      "snippet": "1853 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "publishedAt": "2026-12-11T16:31:45Z",
+      "snippet": "1830 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "facebookresearch/universal-brain — Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "publishedAt": "2026-12-09T09:17:43Z",
+      "snippet": "1651 stars · Jupyter Notebook"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "publishedAt": "2026-12-14T23:52:55.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-14-extract-columns\">Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></strong></p> Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (<a href=\"https://github.com/simonw/datasette/pull/3225\">PR here</a>), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship t",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "publishedAt": "2026-12-14T23:01:10.000Z",
+      "snippet": " <blockquote cite=\"https://sarah.dev/blog/recalculating-how-we-use-webassembly/\"><p><strong>AI has changed things</strong>: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p> <p>You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has c",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "publishedAt": "2026-12-14T22:41:58.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.4\">sqlite-utils 4.4</a></p> <blockquote> <p><code>table.transform()</code> and <code>table.extract()</code> now accept a <code>before_swap=</code> callback. You can use this to <a href=\"https://sqlite-utils.datasette.io/en/latest/python-api.html#python-api-before-swap\">inspect or modify the replacement table</a> after the rows have been copied but before it takes the place of the original. (<a href=\"http",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "AI Computers",
+      "url": "https://stratechery.com/2026/ai-computers/",
+      "publishedAt": "2026-12-14T11:45:43.000Z",
+      "snippet": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+      "enclosure": "https://videos.files.wordpress.com/4cLTLvfD/demo-wrong-plate-quad-v1-1080.mp4"
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+      "publishedAt": "2026-12-14T16:01:57.000Z",
+      "snippet": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "enclosure": "https://substack-post-media.s3.amazonaws.com/public/images/7d986adc-d264-4a30-a918-6586b9b77c82_1456x1048.png"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "publishedAt": "2026-12-15T07:03:53.000Z",
+      "snippet": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "enclosure": null
+    }
+  ]
+}
