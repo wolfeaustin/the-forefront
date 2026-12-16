@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-16",
+  "fetchedAt": "2026-12-16T10:08:40.645Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "publishedAt": "2026-12-16T00:26:59.000Z",
+      "snippet": "682 points · 171 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50912948",
+      "hnPoints": 682
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "publishedAt": "2026-12-15T16:03:32.000Z",
+      "snippet": "2191 points · 1089 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50906571",
+      "hnPoints": 2191
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "snippet": "224 points · 144 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50914441",
+      "hnPoints": 224
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "snippet": "873 points · 312 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50909348",
+      "hnPoints": 873
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "publishedAt": "2026-12-15T20:48:44.000Z",
+      "snippet": "372 points · 106 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50910525",
+      "hnPoints": 372
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "snippet": "426 points · 122 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50911482",
+      "hnPoints": 426
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "publishedAt": "2026-12-16T03:48:24.000Z",
+      "snippet": "106 points · 31 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50914594",
+      "hnPoints": 106
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "publishedAt": "2026-12-16T04:54:00.000Z",
+      "snippet": "340 points · 247 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50915069",
+      "hnPoints": 340
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "publishedAt": "2026-12-16T01:42:12.000Z",
+      "snippet": "136 points · 66 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50913660",
+      "hnPoints": 136
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+      "publishedAt": "2026-12-16T00:03:43.000Z",
+      "snippet": "126 points · 79 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50912733",
+      "hnPoints": 126
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
+      "snippet": "805 points · 274 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50913048",
+      "hnPoints": 805
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "publishedAt": "2026-12-15T14:53:47.000Z",
+      "snippet": "439 points · 153 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50905666",
+      "hnPoints": 439
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "publishedAt": "2026-12-15T21:57:34.000Z",
+      "snippet": "250 points · 283 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50911359",
+      "hnPoints": 250
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "publishedAt": "2026-12-15T16:19:24.000Z",
+      "snippet": "220 points · 116 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50906767",
+      "hnPoints": 220
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "publishedAt": "2026-12-15T15:31:05.000Z",
+      "snippet": "259 points · 43 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50906148",
+      "hnPoints": 259
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "publishedAt": "2026-12-15T18:02:09.000Z",
+      "snippet": "352 points · 284 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50908326",
+      "hnPoints": 352
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "publishedAt": "2026-12-15T15:10:39.000Z",
+      "snippet": "124 points · 55 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50905886",
+      "hnPoints": 124
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "publishedAt": "2026-12-15T18:36:08.000Z",
+      "snippet": "116 points · 106 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50908817",
+      "hnPoints": 116
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "publishedAt": "2026-12-15T17:26:23.000Z",
+      "snippet": "174 points · 51 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50907779",
+      "hnPoints": 174
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Statement on Blacklight Findings",
+      "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+      "publishedAt": "2026-12-15T21:21:36.000Z",
+      "snippet": "108 points · 32 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50910904",
+      "hnPoints": 108
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "snippet": "12174 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/all-uncensored-ai — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "publishedAt": "2026-12-10T16:25:28Z",
+      "snippet": "7068 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "RitOnchain/awesome-free-ai-apis — Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "publishedAt": "2026-12-10T15:21:20Z",
+      "snippet": "3018 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "ACE-Music/ACE-Music-V1-Flash — ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLL",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "publishedAt": "2026-12-11T04:21:45Z",
+      "snippet": "2813 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "url": "https://github.com/anomalyco/blood",
+      "publishedAt": "2026-12-12T01:26:58Z",
+      "snippet": "2151 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "petergpt/cpp-3d-styles — Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "publishedAt": "2026-12-11T16:31:45Z",
+      "snippet": "2033 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/tear — Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear",
+      "publishedAt": "2026-12-10T17:27:35Z",
+      "snippet": "1925 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "saadkamal/opensky — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
+      "url": "https://github.com/saadkamal/opensky",
+      "publishedAt": "2026-12-14T22:23:08Z",
+      "snippet": "1511 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "lostfnm/hotd0g — no description",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "publishedAt": "2026-12-11T20:58:48Z",
+      "snippet": "1505 stars · Objective-C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/awesome-chatgpt-trading — Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astr",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "publishedAt": "2026-12-11T21:31:11Z",
+      "snippet": "1138 stars · Python"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a49\">datasette 1.0a49</a></p> <p>I covered the biggest feature in this release in <a href=\"https://simonwillison.net/2026/Dec/14/refactoring-tables/\">this advent video</a> a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key.</p> <p>The release also features a new API explorer - <a href=\"https://lat",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "publishedAt": "2026-12-15T23:54:07.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p> <a href=\"https://fly.io/\">Fly.io</a> released <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a> today - the upgraded version of their Sprites sandboxing product, which I first wrote about <a href=\"https://simonwillison.net/2026/Jan/9/sprites-dev/\">back in January</a>.</p> <p>I've been looking for ways to add s",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "publishedAt": "2026-12-15T22:58:14.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p> <p>A new plugin for <a href=\"https://agent.datasette.io/\">Datasette Agent</a> that lets your agent sessions execute code in a sandbox powered by Fly's new <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a>. See <a href=\"https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/\">today's video demo</a> for details.</p> ",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0\">datasette-agent-sandbox 0.1a0</a></p> <p>An underlying abstraction that currently powers just <a href=\"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/\">datasette-agent-sandbox-sprites</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-agent\">datasette-agent</a>, <a href=\"https://simonwillison.net/tags/sandboxing\">sandboxing</a>, <a href=\"https://",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-secrets 0.3a1",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "publishedAt": "2026-12-15T22:27:05.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p> <p>This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your <code>internal.db</code> database.</p> <p>The new release fixes one minor bug and upgrades the UI.</p> <p><img alt=\"Not set (3) - then notes about adding SPRITES_API_KEY (for the Sprites 2 sandbox backend) and OPENAI_",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "publishedAt": "2026-12-15T15:58:40.000Z",
+      "snippet": " <p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curious.</p> <p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p> <p>In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "The Lakers RSN Deal, The MLB Lockout",
+      "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+      "publishedAt": "2026-12-15T11:00:00.000Z",
+      "snippet": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "I want your feedback",
+      "url": "https://www.lennysnewsletter.com/p/we-want-your-feedback",
+      "publishedAt": "2026-12-15T20:02:30.000Z",
+      "snippet": "Take the 2026 readers’ survey—fabulous prizes await!",
+      "enclosure": "https://substackcdn.com/image/fetch/$s_!cGA0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F56b78806-7f1c-4400-bd18-2d3b6240750a_976x640.png"
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "Google is cooking: Inside DeepMind’s non-stop push to win the frontier",
+      "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+      "publishedAt": "2026-12-15T13:31:52.000Z",
+      "snippet": "Listen now | How Google went from “cooked” to releasing the model of the year with Neon",
+      "enclosure": "https://api.substack.com/feed/podcast/228761237/ae286bf70b2f013d99628537ec07d99f.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+      "publishedAt": "2026-12-16T05:10:37.000Z",
+      "snippet": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://latent.space/p/harbor/",
+      "publishedAt": "2026-12-15T21:51:03.000Z",
+      "snippet": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a27bac-5d03-7344-8dac-17249e984ae7/01a27bac-5e91-70a5-bd42-d000ccc2c313.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "publishedAt": "2026-12-15T07:03:53.000Z",
+      "snippet": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "enclosure": null
+    },
+    {
+      "source": "Invest Like the Best",
+      "media": "podcast",
+      "title": "Todd Combs on Learning From Buffett, Backing Anthropic, and Rebuilding What America Outsourced - [Invest Like the Best, EP.505]",
+      "url": "https://colossus.com/episode/the-price-of-certainty/",
+      "publishedAt": "2026-12-15T13:00:00.000Z",
+      "snippet": "My guest today is Todd Combs, who spent 15 years investing alongside Warren Buffett at Berkshire Hathaway and now runs JPMorgan’s Strategic Investment Group. In 2018, I joined Todd for one of Warren’s famous six-hour dinners. Someone asked Warren how long he'd spent going through the loan book of a company he was buying. I’ll never forget his answer: “Price is my diligence.” We discuss what he meant by that and how an exercise Warren and Todd used to do before lunch helped them find Apple. The q",
+      "enclosure": "https://traffic.megaphone.fm/CLS2951061670.mp3"
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "The Best Startup Ideas Pick You",
+      "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
+      "publishedAt": "2026-12-15T22:13:03.000Z",
+      "snippet": "",
+      "enclosure": null
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "How DoorDash Is Building For The Agentic Era",
+      "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
+      "publishedAt": "2026-12-15T15:00:13.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}

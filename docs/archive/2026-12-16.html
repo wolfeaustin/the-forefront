@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 16, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Wednesday</span><span class="dot"></span><span>Dec 16, 2026</span></div>
+    <h1>14 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>41</b></span>
+      <span class="kept">Kept <b>14</b></span>
+      <span>Total read <b>~17 min</b></span>
+      <span>Filtered out <b>66%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">Top Signal</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·92</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026" target="_blank" rel="noopener">New algorithm breaks elliptic curve discrete logarithm in subexponential time — ECC may be classically vulnerable</a></h2>
+        <p class="summary">A researcher has published a classical algorithm achieving L[1/2] time complexity for the elliptic curve discrete logarithm problem, which if verified would represent the most significant break in ECC security in decades. This is not quantum — it's a classical attack that would undermine TLS, SSH, Bitcoin, and most modern cryptographic infrastructure.</p>
+        <p class="why"><b>Why it matters:</b> If this result holds up under peer review, every system relying on elliptic curve cryptography — including most SaaS auth, blockchain assets, and secure APIs — faces an existential cryptographic migration.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50914594" target="_blank" rel="noopener">Hacker News · 106 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/" target="_blank" rel="noopener">AI attack tools are forcing teams to pay down tech debt or face active exploitation</a></h2>
+        <p class="summary">AI-powered offensive security tools are systematically scanning and exploiting known vulnerability classes faster than most engineering teams can patch them, effectively raising the floor on what constitutes acceptable technical debt. The article argues this is a structural shift — not a threat spike — that changes how teams should prioritize codebase hygiene.</p>
+        <p class="why"><b>Why it matters:</b> For any technical founder running a product with legacy code, this reframes tech debt from a productivity issue to an active security liability with a tightening timeline.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50914441" target="_blank" rel="noopener">Hacker News · 224 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·80</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/lostfnm/hotd0g" target="_blank" rel="noopener">Researcher publishes iOS zero-day publicly after Apple fails to respond</a></h2>
+        <p class="summary">A security researcher disclosed a live iOS zero-day exploit on GitHub after Apple did not respond to responsible disclosure attempts, making the vulnerability immediately available to attackers. The exploit targets a component present in current iOS versions with no patch available at time of publication.</p>
+        <p class="why"><b>Why it matters:</b> Any founder whose product, customers, or business operations depend on iOS security should treat unpatched devices as compromised until Apple responds — this is an active, public threat.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50906571" target="_blank" rel="noopener">Hacker News · 2191 pts</a>
+          <a class="chip" href="https://github.com/lostfnm/hotd0g" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">TEXT · 2 SOURCES</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·74</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.comma.ai/openpilot1.0/" target="_blank" rel="noopener">OpenPilot 1.0 ships — open-source driver assistance hits a formal production milestone</a></h2>
+        <p class="summary">Comma.ai's OpenPilot has reached version 1.0, marking the first formal stable release of the open-source advanced driver assistance system that runs on consumer hardware. The release signals that community-built autonomous driving software has matured to a point where version semantics matter.</p>
+        <p class="why"><b>Why it matters:</b> OpenPilot 1.0 is a bellwether for the broader open-source autonomous systems ecosystem and signals that edge AI on commodity hardware is production-ready.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50909348" target="_blank" rel="noopener">Hacker News · 873 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>New algorithm breaks elliptic curve discrete logarithm in subexponential time — ECC may be classically vulnerable</h3>
+    <p>A verified break would create immediate demand for crypto-agility tooling, migration auditing services, and post-quantum cryptography consulting for small businesses that can't afford enterprise security firms.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/" target="_blank" rel="noopener">OpenAI Skydive enables 10–26x faster real-time computer use by sharing the same Mac session with the model</a></h2>
+        <p class="summary">OpenAI's Skydive architecture allows an AI agent and user to co-inhabit the same macOS session simultaneously, eliminating the screen-capture-and-replay latency that made previous computer-use agents frustratingly slow. The 10–26x speed improvement makes agentic desktop automation practically usable for the first time.</p>
+        <p class="why"><b>Why it matters:</b> This changes the feasibility calculus for AI agents doing real desktop work — workflows that were previously too slow to be useful become viable product features.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·85</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/" target="_blank" rel="noopener">GPT-6.3 unshreds physically torn documents with four pages in under 20 minutes</a></h2>
+        <p class="summary">GPT-6.3 demonstrated the ability to computationally reconstruct shredded paper documents, solving a puzzle that took human teams months in prior government challenges. The model completed four documents in roughly 20 minutes, suggesting frontier reasoning has crossed a threshold in spatial and logical reconstruction tasks.</p>
+        <p class="why"><b>Why it matters:</b> Frontier models are now capable of tasks previously requiring specialized software or large human teams, which reshapes the cost structure of document intelligence, forensics, and archival products.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/harbor/" target="_blank" rel="noopener">Harbor became the standard for AI agent evals by building Terminal-Bench first — here's the playbook</a></h2>
+        <p class="summary">Manifest's Alex Shaw explains how the team behind Terminal-Bench parlayed hands-on agent evaluation research into Harbor, which has become a de facto industry standard for benchmarking AI agents. The episode covers what makes an eval framework actually stick versus get ignored by labs.</p>
+        <p class="why"><b>Why it matters:</b> Understanding what makes agent evals credible is essential for any team building on top of agents, since the eval layer is increasingly where model selection, trust, and product reliability decisions get made.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/harbor/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·71</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/" target="_blank" rel="noopener">LLMs used as compression models achieve significantly better lossless compression than classical algorithms</a></h2>
+        <p class="summary">Researchers demonstrate that large language models can be repurposed as lossless compressors by exploiting their probability distributions, achieving compression ratios that beat classical algorithms like gzip and zstd on text and structured data. The technique is currently compute-expensive but the results suggest a new frontier for compression research.</p>
+        <p class="why"><b>Why it matters:</b> For founders storing or transmitting large volumes of text or structured data, this research trajectory points toward a compression paradigm shift — worth tracking for infrastructure cost implications over the next 2–3 years.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50913660" target="_blank" rel="noopener">Hacker News · 136 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Business &amp; Markets</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·76</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/" target="_blank" rel="noopener">AI pricing risk: teams are now operationally dependent on tools that can reprice them at will</a></h2>
+        <p class="summary">The piece examines how AI tools have crossed the threshold from 'nice to have' to operationally critical, giving vendors significant pricing leverage they didn't previously have. It maps how dependency deepens faster than teams realize, using real examples of cost structures changing after lock-in.</p>
+        <p class="why"><b>Why it matters:</b> Every founder building on third-party AI APIs or tools needs a lock-in and repricing risk model before it becomes a margin problem.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50911359" target="_blank" rel="noopener">Hacker News · 250 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·63</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.youtube.com/watch?v=1Lka-hNXP74" target="_blank" rel="noopener">TV manufacturers caught using review site names in firmware to trigger better behavior during testing</a></h2>
+        <p class="summary">Rtings.com discovered their brand name embedded in TV firmware, used to detect when a unit is being professionally reviewed and alter its performance accordingly — a practice known as 'test mode cheating.' This is a documented case of consumer electronics manufacturers gaming third-party quality signals at scale.</p>
+        <p class="why"><b>Why it matters:</b> This is a sharp case study in how third-party review authority gets arbitraged — relevant for anyone building review-dependent products, marketplaces, or acquiring e-commerce brands where supplier quality signals matter.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50912948" target="_blank" rel="noopener">Hacker News · 682 pts</a>
+          <a class="chip" href="https://www.youtube.com/watch?v=cg-hhrSNXtg" target="_blank" rel="noopener">Y Combinator (YouTube)</a>
+          <span class="meta mono">TEXT · 2 SOURCES</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://jo3-l.dev/posts/chonky-sdk/" target="_blank" rel="noopener">Anthropic and OpenAI Go SDKs bloat binary size by 75 MB — here's why and how to work around it</a></h2>
+        <p class="summary">A developer discovered that importing the official Go SDKs for Anthropic and OpenAI adds approximately 75 MB to compiled binary size due to heavy transitive dependencies, with concrete analysis of what's pulling in the bloat. The post includes practical mitigation strategies for teams shipping Go binaries.</p>
+        <p class="why"><b>Why it matters:</b> Any team shipping Go CLI tools, edge functions, or embedded agents using official AI SDKs needs to know this before it becomes a deployment or distribution problem.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50906767" target="_blank" rel="noopener">Hacker News · 220 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" target="_blank" rel="noopener">Fly.io Sprites 2.0 enables cheap sandboxed code execution for AI agents — Simon Willison shows how</a></h2>
+        <p class="summary">Fly.io's upgraded Sprites sandboxing product provides fast, isolated execution environments that Simon Willison integrated into the Datasette Agent to allow safe LLM-generated code execution. This demonstrates a practical, low-cost pattern for adding code-execution capabilities to any AI agent without building custom sandbox infrastructure.</p>
+        <p class="why"><b>Why it matters:</b> Any team building an AI agent that needs to run user- or model-generated code now has a copy-pasteable architectural pattern using commodity infrastructure.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·58</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://go.dev/blog/llm-era" target="_blank" rel="noopener">Go core team reflects on how LLMs are changing open-source contribution patterns and code quality</a></h2>
+        <p class="summary">Go team members examine the measurable effects of LLM-assisted development on the volume, quality, and character of contributions to the Go standard library and toolchain. The post surfaces specific patterns — more low-quality boilerplate PRs, but also some genuinely novel contributions — that reflect the broader open-source maintenance challenge.</p>
+        <p class="why"><b>Why it matters:</b> Understanding how LLMs are reshaping open-source contribution dynamics helps technical founders set realistic expectations for AI-assisted development on their own teams and in dependencies they rely on.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50905666" target="_blank" rel="noopener">Hacker News · 439 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Listen &amp; Watch</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·61</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://colossus.com/episode/the-price-of-certainty/" target="_blank" rel="noopener">Todd Combs on what 15 years alongside Buffett teaches about price as diligence, and why he backed Anthropic</a></h2>
+        <p class="summary">Former Berkshire Hathaway portfolio manager Todd Combs discusses the mental models he developed investing with Buffett and explains his decision to back Anthropic through JPMorgan's Strategic Investment Group. The episode includes concrete discussion of how Buffett's 'price is my diligence' heuristic actually works in practice.</p>
+        <p class="why"><b>Why it matters:</b> For a founder who also invests or evaluates acquisitions, Combs offers rare firsthand insight into Buffett-style valuation discipline applied to both private tech and public markets.</p>
+        <div class="mediacard">
+          <a class="playbtn" href="https://traffic.megaphone.fm/CLS2951061670.mp3" aria-label="Play episode">▶</a>
+          <div class="mediainfo">
+            <span class="mediatitle">Listen — opens episode</span>
+            <span class="mediadur mono">PODCAST</span>
+          </div>
+        </div>
+        <div class="srcrow">
+          <a class="chip" href="https://colossus.com/episode/the-price-of-certainty/" target="_blank" rel="noopener">Invest Like the Best</a>
+          <span class="meta mono">PODCAST · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 41 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-16';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
