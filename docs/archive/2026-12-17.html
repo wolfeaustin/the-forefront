@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 17, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Thursday</span><span class="dot"></span><span>Dec 17, 2026</span></div>
+    <h1>14 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>43</b></span>
+      <span class="kept">Kept <b>14</b></span>
+      <span>Total read <b>~17 min</b></span>
+      <span>Filtered out <b>67%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" target="_blank" rel="noopener">Google's Gemini Titanium autonomously found 140 unknown Chromium vulnerabilities</a></h2>
+        <p class="summary">Google's Gemini Titanium model, described in reporting from Latent Space, performed frontier blue/red-team cybersecurity work and independently discovered 140 previously unknown vulnerabilities in Chromium. Access is currently limited to approved research partners, suggesting this is a controlled rollout of a genuinely powerful offensive security capability.</p>
+        <p class="why"><b>Why it matters:</b> Autonomous vulnerability discovery at this scale signals that AI-assisted security research is crossing from augmentation into replacement territory — founders building security tooling or running software with meaningful attack surfaces need to understand this shift now.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50921547" target="_blank" rel="noopener">Hacker News · 709 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/" target="_blank" rel="noopener">Gemini Titanium: frontier AI red-teaming finds 140 new Chromium zero-days</a></h2>
+        <p class="summary">Google's Gemini Titanium reportedly identified 140 previously unknown vulnerabilities in Chromium through autonomous security research, with access gated to approved partners. This is the most concrete public evidence yet of a frontier model performing genuine novel security research rather than rehashing known CVEs.</p>
+        <p class="why"><b>Why it matters:</b> If AI can autonomously generate novel CVEs at scale, the entire defensive security stack — from patch cycles to insurance underwriting — needs to reprice risk faster than current processes allow.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.fast.ai/posts/2026-12-09-problem-finding/" target="_blank" rel="noopener">AI assistance correlated with degraded problem-solving skills in new research</a></h2>
+        <p class="summary">New research suggests that AI tool use is undermining the development of effective problem-solving strategies that decades of cognitive science research identified as critical — users offload the hard thinking and don't build the underlying skills. The 515-point HN score indicates strong practitioner resonance with this finding.</p>
+        <p class="why"><b>Why it matters:</b> For founders building AI-assisted developer or knowledge-worker tools, this is a design constraint: products that short-circuit struggle may create dependency and skill atrophy in users, which will eventually become a product liability.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50921804" target="_blank" rel="noopener">Hacker News · 515 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·74</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/" target="_blank" rel="noopener">Google releases Gemini Live 1 and Gemini Live Duplex 1 — real-time conversational AI models</a></h2>
+        <p class="summary">Google has shipped two new models specifically designed for real-time, low-latency conversational interaction: Gemini Live 1 and Gemini Live Duplex 1. Duplex 1 appears aimed at turn-based natural conversation, extending Google's earlier Duplex work with a frontier model backbone.</p>
+        <p class="why"><b>Why it matters:</b> Real-time conversational AI models are the infrastructure layer for voice agents, customer service automation, and phone-based commerce — knowing which models are production-ready matters for teams building in this space.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50925298" target="_blank" rel="noopener">Hacker News · 315 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/" target="_blank" rel="noopener">Stratechery: Claude Widgets is strategically more significant than OpenAI Skydive — and embarrassing for Apple</a></h2>
+        <p class="summary">Ben Thompson argues that while Skydive is visually impressive, Anthropic's Claude Widgets represents the more important strategic move by embedding AI capabilities into third-party apps in a way that could disintermediate Apple's own intelligence layer. The Apple framing is particularly pointed for anyone thinking about platform risk.</p>
+        <p class="why"><b>Why it matters:</b> If Claude Widgets becomes a standard integration layer, it shifts negotiating power between AI labs and device platforms — founders building on Apple's ecosystem or integrating AI into apps should read the strategic argument.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/" target="_blank" rel="noopener">Stratechery</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>Google's Gemini Titanium autonomously found 140 unknown Chromium vulnerabilities</h3>
+    <p>Security audit tooling that wraps frontier models for SMB and mid-market software teams could command real pricing; the gap between 'approved partner' access and the long tail of teams who need this is a viable wedge.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">Business &amp; Markets</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·85</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.allstate.com/serviceupdate" target="_blank" rel="noopener">Allstate reports near-continuous AI-driven attacks on its systems — a preview of the new threat baseline</a></h2>
+        <p class="summary">Allstate disclosed that AI-powered tools have been attacking its infrastructure almost continuously, representing a qualitative shift from periodic human-driven intrusion attempts to relentless automated probing. The story has 368 HN comments, suggesting significant practitioner signal about real-world AI attack patterns.</p>
+        <p class="why"><b>Why it matters:</b> Any founder running e-commerce or SaaS infrastructure should treat this as a leading indicator: AI-automated attacks are becoming the default threat model, not an edge case, and defenses built for human-paced adversaries are now structurally underbuilt.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50921788" target="_blank" rel="noopener">Hacker News · 502 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener">Redis confirms breach: 8.4 MB of backup data from 26 customer databases exfiltrated</a></h2>
+        <p class="summary">Redis disclosed that attackers exfiltrated 8.4 MB of backup data covering 26 customer databases in a confirmed breach. The scale is modest but the incident is notable because Redis is infrastructure-layer software used by virtually every serious technical stack.</p>
+        <p class="why"><b>Why it matters:</b> If you use Redis Cloud or rely on managed Redis, this is a direct vendor risk event requiring you to audit what data you have stored there and whether backups contain sensitive material.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50923985" target="_blank" rel="noopener">Hacker News · 365 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://seclists.org/oss-sec/2026/q4/1214" target="_blank" rel="noopener">Linux privilege escalation vulnerability affects every kernel since v4.20 — patch now</a></h2>
+        <p class="summary">A privilege escalation flaw covering Linux kernels from v4.20 onward has been disclosed, meaning essentially every production Linux system running modern software is potentially affected. This is a broad, high-severity vulnerability with a wide blast radius for cloud and self-hosted infrastructure.</p>
+        <p class="why"><b>Why it matters:</b> If you run Linux-based servers — cloud, VPS, or on-prem — this affects you directly and requires immediate patching attention before exploits are widely weaponized.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50928210" target="_blank" rel="noopener">Hacker News · 428 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·80</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x" target="_blank" rel="noopener">PgBouncer 1.26.2 patches 10 CVEs including authentication bypass via literal password 'MD5'</a></h2>
+        <p class="summary">PgBouncer released version 1.26.2 fixing 10 CVEs, including a critical authentication bypass where entering 'MD5' as a literal password could grant access. PgBouncer sits in front of most high-traffic PostgreSQL deployments, making this a high-priority patch for any team using it as a connection pooler.</p>
+        <p class="why"><b>Why it matters:</b> PgBouncer is in the critical path of a huge share of production Postgres deployments; the 'MD5' password bypass alone is severe enough to warrant treating this as an emergency upgrade.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50928992" target="_blank" rel="noopener">Hacker News · 193 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.php.net/archive/2026.php" target="_blank" rel="noopener">Critical PHP security release incoming — upgrade path details available now</a></h2>
+        <p class="summary">The PHP project has pre-announced an upcoming critical security release, giving operators a heads-up to prepare upgrade procedures before the patch drops. With PHP still powering a large share of e-commerce and CMS infrastructure (WooCommerce, Magento, WordPress), this advance notice is actionable.</p>
+        <p class="why"><b>Why it matters:</b> Pre-announced critical releases give you a window to stage your upgrade environment and reduce downtime risk — founders running PHP-based e-commerce stacks should be ready to deploy on release day.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50925121" target="_blank" rel="noopener">Hacker News · 279 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·72</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">DeskDive: 17 MB Rust screen agent with &lt;6 ms capture, MCP support, and multi-model backend</a></h2>
+        <p class="summary">DeskDive is an open-source, cross-platform (Linux/Windows/macOS) screen and voice agent written in Rust, weighing in at ~17 MB with sub-6ms screen capture latency. It supports DeepSeek, Gemini Live, Ollama, and any model via stdio MCP, positioning it as a lightweight self-hostable alternative to OpenAI's Skydive.</p>
+        <p class="why"><b>Why it matters:</b> For teams building desktop automation, accessibility tooling, or on-device AI agents, a Rust-native, MCP-compatible screen agent with multi-model support is a serious production-grade component worth evaluating.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·70</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">Freefall: open-source voice + screen macOS agent that works with any model</a></h2>
+        <p class="summary">Freefall is a Python-based open-source macOS agent that combines voice input and screen understanding to execute click-and-navigate tasks, marketed as a free alternative to OpenAI's Skydive. With 22k stars it has traction, though the Python implementation may limit performance versus the Rust alternatives.</p>
+        <p class="why"><b>Why it matters:</b> Voice-driven screen agents are becoming a real product category; having a permissively licensed baseline to study, fork, or build on top of compresses the time-to-prototype for teams exploring desktop AI agents.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·62</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">ACE Music V1 Flash generates full songs from text, streamed faster than playback, runs locally</a></h2>
+        <p class="summary">ACE Music V1 Flash is a locally runnable text-to-full-song model using a 2B language model, a DiT, and an audio decoder targeting MLX and PyTorch/vLLM. It streams audio faster than real-time, making it practically usable for generative music applications without cloud API costs.</p>
+        <p class="why"><b>Why it matters:</b> On-device, real-time music generation that runs on consumer hardware opens up product categories — game audio, personalized content soundtracks, creator tools — that were previously blocked by latency and licensing costs.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Listen &amp; Watch</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·58</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/dyno/" target="_blank" rel="noopener">Dyno Therapeutics cofounders on using AI to save biology experiments — a 'GPU for biology' framing</a></h2>
+        <p class="summary">Sam Sinai and Adrian Veres of Dyno Therapeutics discuss how their AI models are designed around a specific value metric: saving biologists from running physical experiments. The 'GPU for biology' framing offers a generalizable template for how to position AI in any domain with high experiment costs.</p>
+        <p class="why"><b>Why it matters:</b> The mental model — AI value equals experiments saved, not accuracy achieved — is transferable to any technical domain and worth internalizing for founders pitching AI products to skeptical domain experts.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/dyno/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 43 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-17';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
