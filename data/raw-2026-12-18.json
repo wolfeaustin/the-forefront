@@ -1,0 +1,443 @@
+{
+  "date": "2026-12-18",
+  "fetchedAt": "2026-12-18T10:07:53.267Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "publishedAt": "2026-12-18T04:55:30.000Z",
+      "snippet": "363 points · 106 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50947153",
+      "hnPoints": 363
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "publishedAt": "2026-12-18T05:40:48.000Z",
+      "snippet": "222 points · 63 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50947421",
+      "hnPoints": 222
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "snippet": "1368 points · 342 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+      "hnPoints": 1368
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "publishedAt": "2026-12-17T14:24:52.000Z",
+      "snippet": "1493 points · 419 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50936183",
+      "hnPoints": 1493
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "publishedAt": "2026-12-18T05:30:04.000Z",
+      "snippet": "106 points · 52 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50947359",
+      "hnPoints": 106
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "publishedAt": "2026-12-17T06:42:36.000Z",
+      "snippet": "306 points · 134 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50931799",
+      "hnPoints": 306
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338/",
+      "publishedAt": "2026-12-16T18:53:47.000Z",
+      "snippet": "2847 points · 586 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50924121",
+      "hnPoints": 2847
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "snippet": "929 points · 542 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50936753",
+      "hnPoints": 929
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "publishedAt": "2026-12-17T20:44:55.000Z",
+      "snippet": "377 points · 112 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50942394",
+      "hnPoints": 377
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "publishedAt": "2026-12-18T02:53:49.000Z",
+      "snippet": "95 points · 25 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50946331",
+      "hnPoints": 95
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "snippet": "476 points · 235 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50939439",
+      "hnPoints": 476
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "publishedAt": "2026-12-17T20:30:57.000Z",
+      "snippet": "353 points · 46 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50942178",
+      "hnPoints": 353
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "publishedAt": "2026-12-17T04:44:07.000Z",
+      "snippet": "676 points · 243 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50930817",
+      "hnPoints": 676
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "publishedAt": "2026-12-18T03:26:32.000Z",
+      "snippet": "81 points · 27 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50946561",
+      "hnPoints": 81
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "publishedAt": "2026-12-17T22:46:08.000Z",
+      "snippet": "224 points · 166 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50944080",
+      "hnPoints": 224
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "publishedAt": "2026-12-17T17:05:34.000Z",
+      "snippet": "594 points · 352 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50938868",
+      "hnPoints": 594
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "publishedAt": "2026-12-17T12:12:01.000Z",
+      "snippet": "375 points · 422 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50934614",
+      "hnPoints": 375
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "publishedAt": "2026-12-16T19:58:25.000Z",
+      "snippet": "1825 points · 518 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50925154",
+      "hnPoints": 1825
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "url": "https://www.pi.website/blog/pi1",
+      "publishedAt": "2026-12-18T00:32:18.000Z",
+      "snippet": "112 points · 39 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50945268",
+      "hnPoints": 112
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Mathocalypse Tracker",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "publishedAt": "2026-12-18T00:33:39.000Z",
+      "snippet": "155 points · 117 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50945279",
+      "hnPoints": 155
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "BX3D Engine for NES",
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "publishedAt": "2026-12-17T14:05:39.000Z",
+      "snippet": "192 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50935913",
+      "hnPoints": 192
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "publishedAt": "2026-12-17T14:24:41.000Z",
+      "snippet": "713 points · 285 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50936177",
+      "hnPoints": 713
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Google Search now forcing login after 30 results",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "publishedAt": "2026-12-17T00:17:40.000Z",
+      "snippet": "496 points · 285 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50928360",
+      "hnPoints": 496
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "publishedAt": "2026-12-16T21:03:11.000Z",
+      "snippet": "243 points · 62 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50926093",
+      "hnPoints": 243
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "snippet": "28038 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "saadkamal/opensky — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
+      "url": "https://github.com/saadkamal/opensky",
+      "publishedAt": "2026-12-14T22:23:08Z",
+      "snippet": "5239 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "lymvista/DeskDive — Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "url": "https://github.com/lymvista/DeskDive",
+      "publishedAt": "2026-12-15T09:45:49Z",
+      "snippet": "2583 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/blood — A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "url": "https://github.com/anomalyco/blood",
+      "publishedAt": "2026-12-12T01:26:58Z",
+      "snippet": "2422 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "SirilLM/siri-llm — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "publishedAt": "2026-12-16T14:01:50Z",
+      "snippet": "1873 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "url": "https://github.com/azakhary/humanoit",
+      "publishedAt": "2026-12-15T16:09:30Z",
+      "snippet": "1859 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "huami1314/Facet — iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "url": "https://github.com/huami1314/Facet",
+      "publishedAt": "2026-12-12T11:38:12Z",
+      "snippet": "1302 stars · Swift"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "nexu-io/opentv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, D",
+      "url": "https://github.com/nexu-io/opentv",
+      "publishedAt": "2026-12-14T16:35:31Z",
+      "snippet": "1286 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "cayden970207/nb3-pixel-character-craft — Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down ",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "publishedAt": "2026-12-13T03:00:55Z",
+      "snippet": "1127 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "zhenbai123/GPT-code-video-skills — GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "publishedAt": "2026-12-12T08:03:30Z",
+      "snippet": "1103 stars · Python"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "publishedAt": "2026-12-18T08:03:51.000Z",
+      "snippet": " <blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p> <p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a si",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p> <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a></p> ",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "snippet": " <blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "publishedAt": "2026-12-17T22:32:19.000Z",
+      "snippet": " <p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href=\"https://en.wikipedia.org/wiki/Brecon_Beacons\">Brecon Beacons</a> in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.</p> <p>Thanks to GPT-6.3 Astra and <a href=\"htt",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "publishedAt": "2026-12-17T21:14:21.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p> Today's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a guest presenter: frequent collaborator <a href=\"https://alexgarcia.xyz\">Alex Garcia</a> demonstrates his collaborative document editing plugin for Datasette, <a href=\"https://github.com/datasette/datasette-paper\">Datasette ",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "snippet": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+      "enclosure": null
+    },
+    {
+      "source": "The Pragmatic Engineer",
+      "media": "text",
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/",
+      "publishedAt": "2026-12-17T18:28:36.000Z",
+      "snippet": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. An important first bill, TRACE, has been drafted in the US.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "publishedAt": "2026-12-18T03:39:31.000Z",
+      "snippet": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "Top 5 AI Software Development Trends of 2026",
+      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+      "publishedAt": "2026-12-17T15:00:00.000Z",
+      "snippet": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents/",
+      "publishedAt": "2026-12-17T14:07:52.000Z",
+      "snippet": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2835b-59cc-7dc2-a1a2-5f6ea259a626/01a2835b-5bda-7f20-a395-11e0ba440259.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "publishedAt": "2026-12-17T08:45:17.000Z",
+      "snippet": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "enclosure": null
+    }
+  ]
+}
