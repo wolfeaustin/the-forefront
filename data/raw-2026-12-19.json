@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-19",
+  "fetchedAt": "2026-12-19T10:07:21.753Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "publishedAt": "2026-12-18T18:06:01.000Z",
+      "snippet": "1151 points · 314 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50955002",
+      "hnPoints": 1151
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "publishedAt": "2026-12-18T21:24:54.000Z",
+      "snippet": "538 points · 167 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957517",
+      "hnPoints": 538
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "snippet": "235 points · 131 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50960211",
+      "hnPoints": 235
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publishedAt": "2026-12-18T16:33:12.000Z",
+      "snippet": "697 points · 575 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50953587",
+      "hnPoints": 697
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "publishedAt": "2026-12-18T21:47:17.000Z",
+      "snippet": "422 points · 382 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957790",
+      "hnPoints": 422
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "publishedAt": "2026-12-19T03:07:18.000Z",
+      "snippet": "236 points · 75 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50960937",
+      "hnPoints": 236
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "publishedAt": "2026-12-18T20:56:56.000Z",
+      "snippet": "274 points · 104 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957204",
+      "hnPoints": 274
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "publishedAt": "2026-12-18T20:50:26.000Z",
+      "snippet": "356 points · 215 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50957123",
+      "hnPoints": 356
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "publishedAt": "2026-12-18T19:57:18.000Z",
+      "snippet": "304 points · 93 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50956530",
+      "hnPoints": 304
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "publishedAt": "2026-12-18T16:15:01.000Z",
+      "snippet": "665 points · 381 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50953345",
+      "hnPoints": 665
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "snippet": "520 points · 545 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50960304",
+      "hnPoints": 520
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "publishedAt": "2026-12-19T05:17:10.000Z",
+      "snippet": "264 points · 131 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50961743",
+      "hnPoints": 264
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "publishedAt": "2026-12-18T23:17:24.000Z",
+      "snippet": "470 points · 113 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50958822",
+      "hnPoints": 470
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "publishedAt": "2026-12-18T20:06:49.000Z",
+      "snippet": "287 points · 48 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50956647",
+      "hnPoints": 287
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "publishedAt": "2026-12-18T18:04:36.000Z",
+      "snippet": "296 points · 22 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50954980",
+      "hnPoints": 296
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "publishedAt": "2026-12-18T16:04:39.000Z",
+      "snippet": "441 points · 201 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50953208",
+      "hnPoints": 441
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "publishedAt": "2026-12-18T14:57:47.000Z",
+      "snippet": "213 points · 42 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50952346",
+      "hnPoints": 213
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "publishedAt": "2026-12-18T22:32:29.000Z",
+      "snippet": "86 points · 8 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50958326",
+      "hnPoints": 86
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Future of Libjpeg-Turbo",
+      "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "publishedAt": "2026-12-18T14:18:32.000Z",
+      "snippet": "293 points · 127 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50951802",
+      "hnPoints": 293
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "publishedAt": "2026-12-18T16:48:29.000Z",
+      "snippet": "137 points · 104 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50953837",
+      "hnPoints": 137
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "publishedAt": "2026-12-15T00:03:35Z",
+      "snippet": "31961 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anthropics/rattle — no description",
+      "url": "https://github.com/anthropics/rattle",
+      "publishedAt": "2026-12-17T15:10:54Z",
+      "snippet": "14422 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "saadkamal/opensky — The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and W",
+      "url": "https://github.com/saadkamal/opensky",
+      "publishedAt": "2026-12-14T22:23:08Z",
+      "snippet": "5913 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "lymvista/DeskDive — Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "url": "https://github.com/lymvista/DeskDive",
+      "publishedAt": "2026-12-15T09:45:49Z",
+      "snippet": "3677 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only ce",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "publishedAt": "2026-12-17T08:51:46Z",
+      "snippet": "3428 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "azakhary/humanoit — Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "url": "https://github.com/azakhary/humanoit",
+      "publishedAt": "2026-12-15T16:09:30Z",
+      "snippet": "3088 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "SirilLM/siri-llm — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "publishedAt": "2026-12-16T14:01:50Z",
+      "snippet": "2151 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "nexu-io/opentv — 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, D",
+      "url": "https://github.com/nexu-io/opentv",
+      "publishedAt": "2026-12-14T16:35:31Z",
+      "snippet": "1537 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "cayden970207/nb3-pixel-character-craft — Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down ",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "publishedAt": "2026-12-13T03:00:55Z",
+      "snippet": "1219 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/101-percent-of-astra-6.3 — unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "publishedAt": "2026-12-17T17:43:09Z",
+      "snippet": "1147 stars · PowerShell"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "publishedAt": "2026-12-18T21:31:00.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li> <li><a href=\"https://github.com/datasette/datasette-open-data-search\">dataset",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "publishedAt": "2026-12-18T19:58:31.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p> ",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "publishedAt": "2026-12-18T19:54:46.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p> ",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "publishedAt": "2026-12-18T17:30:39.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p> <p>You can use it in <code>pyproject.t",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "publishedAt": "2026-12-18T15:33:37.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span> <span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span> <span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_fr",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "publishedAt": "2026-12-18T08:03:51.000Z",
+      "snippet": " <blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p> <p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a si",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p> <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/llm\">llm</a></p> ",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "2026.51: Widgets and Workbenches",
+      "url": "https://stratechery.com/2026/widgets-and-workbenches/",
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "snippet": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+      "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+      "publishedAt": "2026-12-18T11:00:00.000Z",
+      "snippet": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "snippet": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "snippet": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "publishedAt": "2026-12-18T15:00:00.000Z",
+      "snippet": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2890c-6139-769b-b5ce-acb296a5332c/01a2890c-62bc-7f14-b39c-ff573d3e2c6a.mp3"
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "I interviewed the most transparent founder ever (and he revealed his bank balance)",
+      "publishedAt": "2026-12-18T11:44:00.000Z",
+      "snippet": "Make more $ and work less (15 lessons from A $250M founder): https://clickhubspot.com/fjkj Episode 893: Sam Parr ( https://x.com/theSamParr ) talks to Guillaume Moubeche ( https://x.com/GuillaumeMbh ) about how he just made $55 million from a company he bootstrapped to a $250 million. — Show Notes: 00:00 The numbers 05:05 I wanted to be rich 09:05 Does $10M change your life? 10:10 Why sell? 16:15 Guillaume’s OS 21:45 Guillaume breaks down his liquid portfolio 25:25 The advantage of being rich wh",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS8496779818.mp3"
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "Controlling a Computer With Just Your Thoughts?",
+      "url": "https://www.youtube.com/shorts/_ZH7srJVw20",
+      "publishedAt": "2026-12-18T20:16:41.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}
