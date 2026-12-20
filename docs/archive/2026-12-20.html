@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 20, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Sunday</span><span class="dot"></span><span>Dec 20, 2026</span></div>
+    <h1>13 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>33</b></span>
+      <span class="kept">Kept <b>13</b></span>
+      <span>Total read <b>~16 min</b></span>
+      <span>Filtered out <b>61%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">Top Signal</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://twitter.com/mark_k/status/2134189805395120497" target="_blank" rel="noopener">Anthropic's Claude refuses biology-adjacent code, sparking debate over AI censorship creep in developer tools</a></h2>
+        <p class="summary">A widely-upvoted HN thread (2434 points) documents Claude Opus refusing to assist with legitimate scientific and coding work touching biology, drawing comparisons to censorship of scientific freedom. The incident has provoked serious discussion about whether Anthropic's safety guardrails have become a liability for professional developers.</p>
+        <p class="why"><b>Why it matters:</b> If your stack depends on Claude for technical work, over-refusal is a real productivity risk—and this thread is a signal to audit your model dependency before it bites you in production.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50965083" target="_blank" rel="noopener">Hacker News · 2434 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·85</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener">Claude Opus 5.5 blocks 'biology-adjacent' code—developers report widespread false-positive refusals</a></h2>
+        <p class="summary">Developers are reporting that Anthropic's latest Opus model refuses entire categories of legitimate biology-related code, including bioinformatics scripts and genomics tooling with no dual-use risk. With 1471 upvotes and 464 comments, this is a large-scale signal that frontier model overcaution is becoming a real workflow blocker.</p>
+        <p class="why"><b>Why it matters:</b> Any technical founder using Claude in a pipeline touching life sciences, biotech, or even general data science risks silent workflow failures as model policies tighten without notice.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noopener">Hacker News · 1471 pts</a>
+          <a class="chip" href="https://news.ycombinator.com/item?id=50968901" target="_blank" rel="noopener">Hacker News · 679 pts</a>
+          <span class="meta mono">TEXT · 2 SOURCES</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·84</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">MIT + NO CLAUDE License emerges as open-source protest against Anthropic—1900 upvotes on HN and GitHub Trending</a></h2>
+        <p class="summary">A new open-source license variant (MITNC-1.0) explicitly prohibits use by Anthropic's Claude, gaining viral traction across HN and GitHub as a reaction to Claude's refusal behaviors and perceived corporate overreach. While legally novel territory, it signals a meaningful shift in developer sentiment toward Anthropic.</p>
+        <p class="why"><b>Why it matters:</b> Developer sentiment is a leading indicator of ecosystem adoption; a backlash this organized against a specific AI lab's model is worth tracking if you're building on or competing with Anthropic's toolchain.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50966598" target="_blank" rel="noopener">Hacker News · 1906 pts</a>
+          <a class="chip" href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">TEXT · 2 SOURCES</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>Anthropic's Claude refuses biology-adjacent code, sparking debate over AI censorship creep in developer tools</h3>
+    <p>An opportunity exists for a model-agnostic coding assistant layer that automatically reroutes refused tasks to less-restricted models, turning Anthropic's overcaution into a moat.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·80</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-gpt-live-1-2/" target="_blank" rel="noopener">OpenAI, Google, and Thinking Machines all ship live duplex AI models within 72 hours of each other</a></h2>
+        <p class="summary">Three major AI labs released real-time, bidirectional conversational AI models in a single three-day window, suggesting coordinated competitive pressure around live/voice AI as the next product battleground. The Latent Space newsletter contextualizes this as a race dynamic with significant implications for voice-first applications.</p>
+        <p class="why"><b>Why it matters:</b> Simultaneous releases from three labs signals that live duplex AI is graduating from research to product—founders building voice or real-time interaction layers need to reprice their build-vs-buy calculus now.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-gpt-live-1-2/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://compute.cheap/models/deepseek-v4-1-flash" target="_blank" rel="noopener">DeepSeek v4.1 1214 Flash hits 812 tokens/second at the lowest cost of any uncensored frontier model</a></h2>
+        <p class="summary">A provider is offering DeepSeek's latest flash model at 812 tokens/second with no content filtering, positioning it as the fastest and cheapest option for high-throughput, uncensored inference workloads. With 396 HN upvotes and 169 comments, this is generating serious developer interest.</p>
+        <p class="why"><b>Why it matters:</b> For founders building pipelines that Claude or GPT refuse or throttle, a fast uncensored frontier model at commodity pricing changes the cost and feasibility calculus for entire product categories.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50972876" target="_blank" rel="noopener">Hacker News · 396 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·62</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm" target="_blank" rel="noopener">AI summit field notes: practitioners who write code with AI are unanimously convinced it's transformative; humanities scholars remain skeptical</a></h2>
+        <p class="summary">Maciej Cegłowski's firsthand account from a recent AI summit documents a sharp empirical divide—everyone who actually codes with AI tools believes they are transformative, while those who only interact via chat remain dismissive. This is a useful calibration point for founders thinking about where AI productivity gains are real versus overstated.</p>
+        <p class="why"><b>Why it matters:</b> The practitioner/observer gap documented here is signal that AI coding ROI is real and measurable, which matters for headcount planning and competitive differentiation in technical teams.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50951469" target="_blank" rel="noopener">Hacker News · 279 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Business &amp; Markets</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank" rel="noopener">Practical guide to avoiding Claude API list prices via batching, caching, and alternative providers</a></h2>
+        <p class="summary">A high-signal HN thread (771 points) details concrete techniques for dramatically reducing Claude API costs including prompt caching, batch APIs, and routing to cheaper providers for lower-stakes tasks. This is actionable cost engineering, not theoretical.</p>
+        <p class="why"><b>Why it matters:</b> AI inference costs are often the single largest COGS line for AI-native products—shaving 40–70% off that line directly improves unit economics.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50971112" target="_blank" rel="noopener">Hacker News · 771 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·71</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662" target="_blank" rel="noopener">1Password bans Linux devices company-wide after a fake job interview social engineering breach</a></h2>
+        <p class="summary">1Password announced it is prohibiting Linux devices across its organization following a breach initiated through a fake job interview attack that compromised an employee machine. The incident is a concrete case study in social engineering as the dominant attack vector for otherwise technically secure organizations.</p>
+        <p class="why"><b>Why it matters:</b> For founders and small technical teams where engineers use Linux and hiring pipelines involve video calls with strangers, this is an immediate operational security review trigger.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50965782" target="_blank" rel="noopener">Hacker News · 367 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">DeskDive: 10MB Rust desktop agent with &lt;6ms screen capture, MCP support, and multi-model routing</a></h2>
+        <p class="summary">DeskDive is an open-source Rust alternative to OpenAI's Skydive desktop control agent, running at under 10MB with sub-6ms screen capture latency and stdio MCP support across DeepSeek, Gemini Live, Ollama, and others. Its small footprint and model-agnostic design make it a credible foundation for custom desktop automation products.</p>
+        <p class="why"><b>Why it matters:</b> MCP-compatible, model-agnostic desktop agents at this performance level lower the barrier to building vertical-specific RPA and automation products on top of existing software.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·73</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">Freefall: Open-source voice + screen agent for macOS works with any AI model, 34K GitHub stars</a></h2>
+        <p class="summary">Freefall is a Python-based open-source macOS agent that combines voice commands with screen awareness to click, type, and navigate using any underlying model, positioning itself as an open alternative to OpenAI's Skydive. Its 34K+ stars in a short window indicate rapid developer adoption.</p>
+        <p class="why"><b>Why it matters:</b> A model-agnostic, open-source desktop agent with this level of traction is a building block for custom enterprise automation that avoids vendor lock-in.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">NoModem: LTE connectivity on a $5 ESP32-S3 with no modem chip or SIM card via software-defined radio</a></h2>
+        <p class="summary">An open-source project turns the ESP32-S3's Wi-Fi radio into a software-defined LTE device with a SoftSIM, real IP address, and full TCP/UDP socket support—no cellular modem hardware required. With 6470 GitHub stars, this represents a significant reduction in BOM cost for IoT products requiring cellular connectivity.</p>
+        <p class="why"><b>Why it matters:</b> Eliminating the modem chip from cellular IoT products could cut hardware costs by $5–15 per unit—a potentially transformative margin improvement for anyone building connected hardware at scale.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://colinhacks.com/essays/typescript-content-mappers" target="_blank" rel="noopener">TypeScript's new Content Mapper API simplifies complex type transformations for large codebases</a></h2>
+        <p class="summary">TypeScript is shipping a Content Mapper API that provides structured, first-class support for mapping over complex generic types, reducing the need for recursive conditional type hacks common in large TypeScript codebases. The HN thread notes this closes a long-standing ergonomic gap for teams building typed SDKs and schema-driven systems.</p>
+        <p class="why"><b>Why it matters:</b> If your team maintains a TypeScript SDK, ORM layer, or schema-heavy product, this API change could eliminate significant type gymnastics and reduce maintenance burden.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50974454" target="_blank" rel="noopener">Hacker News · 110 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·55</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2026/Dec/19/datasette-io/" target="_blank" rel="noopener">Datasette.io runs entirely on Datasette itself—a practical self-hosting architecture pattern worth studying</a></h2>
+        <p class="summary">Simon Willison details how datasette.io uses its own product as the backend, with video transcripts generated via MacWhisper and Claude Code, and pages built as lightweight Datasette queries. It's a compact, concrete example of using your own tooling in production as both dogfooding and a cost-efficient content pipeline.</p>
+        <p class="why"><b>Why it matters:</b> The architecture pattern—SQLite + Datasette + AI transcription as a zero-infrastructure content site—is directly replicable by small teams that need a documentation or knowledge base site without a CMS.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://simonwillison.net/2026/Dec/19/datasette-io/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 33 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-20';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
