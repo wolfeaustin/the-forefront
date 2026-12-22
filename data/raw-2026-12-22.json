@@ -1,0 +1,403 @@
+{
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22T10:08:16.513Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "publishedAt": "2026-12-22T06:05:14.000Z",
+      "snippet": "584 points · 148 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51002442",
+      "hnPoints": 584
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "snippet": "2068 points · 595 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50999227",
+      "hnPoints": 2068
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "snippet": "670 points · 276 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51000839",
+      "hnPoints": 670
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "publishedAt": "2026-12-22T07:21:28.000Z",
+      "snippet": "314 points · 158 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51002896",
+      "hnPoints": 314
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-22T02:10:43.000Z",
+      "snippet": "599 points · 116 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51000756",
+      "hnPoints": 599
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "publishedAt": "2026-12-22T07:34:38.000Z",
+      "snippet": "302 points · 42 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51002983",
+      "hnPoints": 302
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "publishedAt": "2026-12-22T07:36:41.000Z",
+      "snippet": "93 points · 70 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51002999",
+      "hnPoints": 93
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "snippet": "1179 points · 1278 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50995718",
+      "hnPoints": 1179
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publishedAt": "2026-12-22T00:09:39.000Z",
+      "snippet": "455 points · 71 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50999634",
+      "hnPoints": 455
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "snippet": "747 points · 249 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50996047",
+      "hnPoints": 747
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "publishedAt": "2026-12-22T02:25:42.000Z",
+      "snippet": "439 points · 66 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51000903",
+      "hnPoints": 439
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "publishedAt": "2026-12-21T08:55:01.000Z",
+      "snippet": "169 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50987780",
+      "hnPoints": 169
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "publishedAt": "2026-12-21T17:05:56.000Z",
+      "snippet": "832 points · 230 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50993391",
+      "hnPoints": 832
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "publishedAt": "2026-12-21T17:48:14.000Z",
+      "snippet": "485 points · 160 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50994007",
+      "hnPoints": 485
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "publishedAt": "2026-12-22T00:48:53.000Z",
+      "snippet": "162 points · 35 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51000025",
+      "hnPoints": 162
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Apple Container (2025)",
+      "url": "https://github.com/apple/container",
+      "publishedAt": "2026-12-21T23:42:42.000Z",
+      "snippet": "216 points · 45 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50999318",
+      "hnPoints": 216
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Vending-Bench 3",
+      "url": "https://andonlabs.com/evals/vending-bench-3",
+      "publishedAt": "2026-12-19T02:07:57.000Z",
+      "snippet": "150 points · 42 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50960488",
+      "hnPoints": 150
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "publishedAt": "2026-12-21T23:59:00.000Z",
+      "snippet": "552 points · 108 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50999499",
+      "hnPoints": 552
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "publishedAt": "2026-12-21T18:24:44.000Z",
+      "snippet": "228 points · 78 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50994523",
+      "hnPoints": 228
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "publishedAt": "2026-12-21T15:50:02.000Z",
+      "snippet": "313 points · 91 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50992330",
+      "hnPoints": 313
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "publishedAt": "2026-12-21T19:10:16.000Z",
+      "snippet": "177 points · 107 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50995231",
+      "hnPoints": 177
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anthropics/rattle — no description",
+      "url": "https://github.com/anthropics/rattle",
+      "publishedAt": "2026-12-17T15:10:54Z",
+      "snippet": "30686 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "url": "https://github.com/the-shop/mitnc",
+      "publishedAt": "2026-12-19T13:24:49Z",
+      "snippet": "20824 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only ce",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "publishedAt": "2026-12-17T08:51:46Z",
+      "snippet": "10104 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release — Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "publishedAt": "2026-12-16T14:12:21Z",
+      "snippet": "3113 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Bndrwe/bob — 3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "publishedAt": "2026-12-18T20:56:48Z",
+      "snippet": "2921 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "SirilLM/siri-llm — Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "publishedAt": "2026-12-16T14:01:50Z",
+      "snippet": "2576 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "emberian/swarmholler — Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "url": "https://github.com/emberian/swarmholler",
+      "publishedAt": "2026-12-16T21:24:57Z",
+      "snippet": "2343 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator — Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+.",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "publishedAt": "2026-12-17T18:51:24Z",
+      "snippet": "2228 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "publishedAt": "2026-12-19T10:07:18Z",
+      "snippet": "2019 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "TiElixir/blender-anything — Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "publishedAt": "2026-12-16T12:56:18Z",
+      "snippet": "1905 stars · Python"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "snippet": " <blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than O",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "snippet": " <p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p> <p>The release is overshadowed by Anthropic's <a href=\"https://www.anthropic",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "publishedAt": "2026-12-21T20:27:51.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p> <a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin that adds file storage and management to Datasette.</p> <p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like <a href=\"https://github.com/datasette/datasette-files-s3\">datasette-files-s3</a>.</p> <p>Files can be attached to existing ",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "The 2026 Stratechery Year in Review",
+      "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "snippet": "The most popular and most important posts on Stratechery in 2026.",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+      "publishedAt": "2026-12-21T21:09:52.000Z",
+      "snippet": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "enclosure": "https://substack-post-media.s3.amazonaws.com/public/images/f326a792-10b4-4973-a127-eefad1d01549_1456x1048.png"
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+      "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+      "publishedAt": "2026-12-21T20:38:06.000Z",
+      "snippet": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+      "enclosure": "https://api.substack.com/feed/podcast/230225230/cdfbc2f62db229a901b6a5b084b4ab9d.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "publishedAt": "2026-12-22T03:18:21.000Z",
+      "snippet": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "publishedAt": "2026-12-21T19:58:55.000Z",
+      "snippet": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "snippet": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a298e4-0569-7131-9ab3-9186861ac98a/01a298e4-079b-7a7e-9bf2-fa03f9dd4276.mp3"
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "7 criminally overlooked ideas from Japan ft. Steph Smith",
+      "publishedAt": "2026-12-21T12:17:00.000Z",
+      "snippet": "Get Steph's database with 100+ stats that will shape the next decade: https://clickhubspot.com/flje Episode 894: Shaan Puri ( https://x.com/ShaanVP ) and Sam Parr ( https://x.com/theSamParr ) talk to Steph Smith (https://x.com/stephsmithio ) about the business ideas she brought back from Japan. — Show Notes: (00:00) Imported business ideas (03:09) Coffee sommeliers (06:13) Japanese milk (15:26) Better chicken (17:43) Apple tasting (19:58) Matcha shop run by seniors (25:58) Akiya: Japan’s $5K hom",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS2115436222.mp3"
+    }
+  ]
+}

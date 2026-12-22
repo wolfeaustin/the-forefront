@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 22, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Tuesday</span><span class="dot"></span><span>Dec 22, 2026</span></div>
+    <h1>11 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>37</b></span>
+      <span class="kept">Kept <b>11</b></span>
+      <span>Total read <b>~13 min</b></span>
+      <span>Filtered out <b>70%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">Top Signal</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener">Anthropic releases Claude Opus 5.6 and Sonnet 5.6 — same price, major capability jump, 2x usage limits for subscribers</a></h2>
+        <p class="summary">Anthropic shipped two new models today priced identically to their predecessors but with substantially improved benchmark performance; Opus 5.6 now tops the Artificial Analysis Intelligence Index at less than half the cost-per-task of the previous leader. Subscribers also get a free usage-limit reset for the holiday period, making this a meaningful upgrade without a cost increase.</p>
+        <p class="why"><b>Why it matters:</b> If you're building on Claude, today's drop-in replacements are meaningfully more capable at no extra cost — worth re-evaluating any workflow you'd previously ruled out as too expensive or too weak.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50995718" target="_blank" rel="noopener">Hacker News · 1179 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1" target="_blank" rel="noopener">Anthropic refuses to provide its own tokenizer to developers — 2068-point HN thread signals serious API trust problem</a></h2>
+        <p class="summary">A heavily upvoted Hacker News post documents Anthropic declining to give developers access to its tokenizer, which is a fundamental tool needed to manage context windows and costs accurately. The thread has 595 comments, suggesting this is a widespread frustration rather than an isolated complaint.</p>
+        <p class="why"><b>Why it matters:</b> If you're building cost-sensitive or context-sensitive applications on Claude, the inability to accurately count tokens before sending requests is a real operational and financial risk.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50999227" target="_blank" rel="noopener">Hacker News · 2068 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·74</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/" target="_blank" rel="noopener">4,000 malicious agent skills on skills.sh are delivering a Windows infostealer via the agent skill ecosystem</a></h2>
+        <p class="summary">Attackers have seeded a skills marketplace with roughly 4,000 malicious entries that deliver Windows infostealer malware, representing the first significant supply-chain attack targeting the emerging agent-skill ecosystem. This is the agent equivalent of the npm malware problem, arriving earlier than most practitioners anticipated.</p>
+        <p class="why"><b>Why it matters:</b> Anyone building or deploying AI agents that consume third-party skills or plugins needs a vetting process now — this attack vector will only grow as agent marketplaces proliferate.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50992330" target="_blank" rel="noopener">Hacker News · 313 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>Anthropic releases Claude Opus 5.6 and Sonnet 5.6 — same price, major capability jump, 2x usage limits for subscribers</h3>
+    <p>The cost-per-task drop at the top of the intelligence index reopens agent and reasoning use-cases that were previously cost-prohibitive; teams that benchmarked and rejected agentic workflows 6 months ago should re-run those numbers now.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" target="_blank" rel="noopener">Opus 5.6 hits #1 on Artificial Analysis Intelligence Index at half the cost of previous leader Fable 5.2</a></h2>
+        <p class="summary">Artificial Analysis scores Opus 5.6 at 65 on its Intelligence Index — 3 points above former top-scorer Fable 5.2 and 10 points above Opus 5.5 — while delivering better cost efficiency at every effort level. Even Opus 5.6 at low-effort settings outperforms several models that cost more at full effort.</p>
+        <p class="why"><b>Why it matters:</b> Independent benchmark data from a primary source gives you a concrete basis for model-selection decisions rather than relying on Anthropic's own framing.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://simonwillison.net/2026/Dec/21/artificial-analysis/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-claude-opus-sonnet-5-6/" target="_blank" rel="noopener">AINews deep-dive: Opus 5.6 hits SOTA while #DeClaude controversy exposes Anthropic's pretraining safeguards</a></h2>
+        <p class="summary">The Latent Space roundup covers both the technical performance story — Opus 5.6 as the new state-of-the-art on cost-adjusted intelligence — and the growing developer backlash against Anthropic's overly aggressive content filtering, dubbed #DeClaude. The dual narrative matters: best model on paper, but operational reliability is becoming a real concern for builders.</p>
+        <p class="why"><b>Why it matters:</b> Understanding that the safeguard problem is systemic and widespread (not edge-case noise) is essential for anyone deciding whether to build on Anthropic's API or diversify to alternatives.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-claude-opus-sonnet-5-6/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·56</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://andonlabs.com/evals/vending-bench-3" target="_blank" rel="noopener">Vending-Bench 3: new benchmark tests AI agents on long-horizon, real-world business tasks</a></h2>
+        <p class="summary">Vending-Bench 3 is an agent benchmark designed around multi-step business operations — the kind of tasks that actually matter for autonomous business workflows — rather than academic reasoning puzzles. It provides a more grounded signal for which frontier models are ready for real deployment in operational contexts.</p>
+        <p class="why"><b>Why it matters:</b> Before deploying agents in your business, you want benchmarks that predict real-world task completion, not math olympiad scores — this is a better instrument for that decision.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50960488" target="_blank" rel="noopener">Hacker News · 150 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Business &amp; Markets</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/" target="_blank" rel="noopener">Anthropic allegedly lobbying regulators in response to DeepSeek's price pressure — HN flags potential conflict of interest</a></h2>
+        <p class="summary">A 670-point HN thread alleges that Anthropic is seeking favorable government regulation as a competitive response to DeepSeek's dramatically lower prices, raising questions about whether safety rhetoric is being used to entrench incumbents. The strategic implication: regulatory capture risk is now a live variable in the frontier AI market.</p>
+        <p class="why"><b>Why it matters:</b> If you're betting on API providers or building businesses that depend on the current pricing landscape, understanding how regulation might artificially prop up incumbent costs matters for your 2–3 year planning.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51000839" target="_blank" rel="noopener">Hacker News · 670 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·58</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://sparcero.com/apis/eu-uk-exchanges/" target="_blank" rel="noopener">Free EU stock price API unlocked by MiFID II regulation — no key required</a></h2>
+        <p class="summary">A developer has built and open-sourced a free real-time EU stock price API made possible by MiFID II's data transparency mandates, covering exchanges that previously required expensive data subscriptions. For anyone building European market tooling, this removes a significant cost and legal barrier.</p>
+        <p class="why"><b>Why it matters:</b> If you're building fintech products, trading tools, or acquisition-analysis dashboards that need European market data, this eliminates what was previously a meaningful infrastructure cost.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=50987780" target="_blank" rel="noopener">Hacker News · 169 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·66</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">NoModem: LTE on a $5 ESP32-S3 with no modem chip and no SIM card — 10K GitHub stars</a></h2>
+        <p class="summary">This open-source project turns an ESP32-S3's Wi-Fi radio into a software-defined LTE device with a SoftSIM, real IP, and full TCP/UDP sockets — eliminating both the modem chip and physical SIM from connected hardware designs. At $5 BOM cost for LTE connectivity, this meaningfully changes the economics of IoT product development.</p>
+        <p class="why"><b>Why it matters:</b> Hardware founders building connected products can potentially cut cellular connectivity costs dramatically and simplify their BOM; worth evaluating whether this production-grade path exists yet.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·63</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">Bob: 3D modeling and path tracing for AI agents — 194x faster than Blender, single 1.11 MB file</a></h2>
+        <p class="summary">Bob is a dependency-free Python file that gives AI agents a full 3D modeling, lighting, and path-tracing environment and benchmarks 194x faster than Blender across 31 test parts. Designed specifically for agentic workflows rather than human UX, it's a purpose-built primitive for AI-driven 3D content generation.</p>
+        <p class="why"><b>Why it matters:</b> If you're building agents that need to generate, manipulate, or render 3D content — product visualization, game assets, architectural previews — this removes a major integration headache.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·61</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://mesmer.tools/free-tools/tts-generator" target="_blank" rel="noopener">Distilled KokoroTTS runs at 600–1200x realtime in 0.7 MB — deployable anywhere including edge</a></h2>
+        <p class="summary">A knowledge-distilled version of KokoroTTS achieves 600–1200x realtime TTS inference in a 0.7 MB model, making high-quality text-to-speech viable on microcontrollers, browsers, and other severely resource-constrained environments. This is a step-change in what's deployable without a cloud call.</p>
+        <p class="why"><b>Why it matters:</b> Any product that needs voice output — customer service bots, accessibility tools, IoT devices — can now run TTS locally with no latency and no per-call API cost.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51000025" target="_blank" rel="noopener">Hacker News · 162 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 37 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-22';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
