@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Dec 23, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Wednesday</span><span class="dot"></span><span>Dec 23, 2026</span></div>
+    <h1>13 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>35</b></span>
+      <span class="kept">Kept <b>13</b></span>
+      <span>Total read <b>~16 min</b></span>
+      <span>Filtered out <b>63%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/" target="_blank" rel="noopener">Independent Third-Party Assessment of Anthropic's Agent Control and Monitoring Systems Published</a></h2>
+        <p class="summary">An external audit of Anthropic's agent control and monitoring infrastructure has been published, providing a rare primary-source look at how a frontier lab thinks about containing and supervising autonomous agents. This is directly relevant to anyone building agentic systems who needs to understand real safety architecture rather than marketing claims.</p>
+        <p class="why"><b>Why it matters:</b> Understanding how Anthropic actually constrains agents in production gives technical builders a concrete reference architecture for their own agentic product safety layers.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51019266" target="_blank" rel="noopener">Hacker News · 137 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·85</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/" target="_blank" rel="noopener">Google's Gemini Returns to Frontier-Model Competitiveness</a></h2>
+        <p class="summary">Community consensus on Hacker News (419 points, 206 comments) is that Google has closed the quality gap and brought Gemini back to parity with the top frontier models. This represents a meaningful shift in the competitive landscape after a period where Anthropic and OpenAI dominated benchmark and vibe-check discussions.</p>
+        <p class="why"><b>Why it matters:</b> A credibly three-way frontier race changes API pricing leverage and forces product teams to re-evaluate model selection assumptions baked into their stacks.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51012173" target="_blank" rel="noopener">Hacker News · 419 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·84</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">Mistral Discovery: Frontier AI Models Made Accessible Directly to Scientists</a></h2>
+        <p class="summary">Mistral launched 'Discovery,' a program or product targeting scientific research use cases, drawing 1,500 HN points and 308 comments — unusually strong engagement suggesting this is substantive. Positioning frontier AI directly for scientists rather than through enterprise intermediaries could accelerate research workflows and open a new distribution channel.</p>
+        <p class="why"><b>Why it matters:</b> Scientific research is a high-willingness-to-pay vertical where AI tools that actually improve experimental throughput can command premium pricing.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51008586" target="_blank" rel="noopener">Hacker News · 1500 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://plicara.ai/essays/bitter-lesson-still-upon-us/" target="_blank" rel="noopener">The Bitter Lesson Revisited: Scale Remains the Dominant Force in AI Progress</a></h2>
+        <p class="summary">A widely-read HN post (173 points, 91 comments) revisits Rich Sutton's 'bitter lesson' — that general methods leveraging compute consistently beat human-knowledge-encoding approaches — arguing it still holds in the current era of frontier models. The piece appears to push back on narratives that clever architectures or reasoning tricks are displacing scale.</p>
+        <p class="why"><b>Why it matters:</b> Founders building AI products need to correctly model whether the value they're adding is durable or will be absorbed by the next scale increment from a frontier lab.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51017768" target="_blank" rel="noopener">Hacker News · 173 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·67</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart" target="_blank" rel="noopener">Moonshot Kimi 3.2 Flash: Another Competitive Frontier Model Enters the Field</a></h2>
+        <p class="summary">Moonshot AI released Kimi 3.2 Flash, adding another competitive model to an increasingly crowded frontier tier. While details are sparse from the HN post alone, the continued pace of frontier-quality model releases from non-US labs matters for anyone making API vendor decisions.</p>
+        <p class="why"><b>Why it matters:</b> More frontier-quality models mean more pricing pressure and more options for cost-sensitive applications — worth benchmarking against your current stack.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51019176" target="_blank" rel="noopener">Hacker News · 128 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>LTE Connectivity on a $5 ESP32-S3 — No Modem Chip, No SIM Card Required</h3>
+    <p>IoT product builders could prototype low-cost cellular-connected devices without Quectel/SIMCom modems; a managed SoftSIM provisioning service or a dev-kit business around this architecture could find early traction.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">Business &amp; Markets</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·82</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://latent.space/p/ainews-openhands-micro1/" target="_blank" rel="noopener">Proprietary Codebases Are Selling for $25K+ as AI Training Data — One Company Offered a Full Acquisition</a></h2>
+        <p class="summary">A Latent Space report details a founder who received $25,000 for his codebase as AI training data, with one of OpenHands' largest customers subsequently pursuing a full company acquisition. This signals a nascent but real market where proprietary code and domain-specific datasets have monetizable value beyond their primary business use.</p>
+        <p class="why"><b>Why it matters:</b> Technical founders sitting on specialized codebases or domain datasets may have an overlooked asset they can monetize now, independent of their core business.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://latent.space/p/ainews-openhands-micro1/" target="_blank" rel="noopener">Latent Space</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·70</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://mistral.ai/pricing/" target="_blank" rel="noopener">Mistral Launches $1,800/Month Max Tier, Signaling Premium Positioning for Heavy AI Users</a></h2>
+        <p class="summary">Mistral is introducing a high-usage tier priced at $1,800/month targeting power users or teams with large 'vibe coding' workloads. This is a pricing signal worth tracking: European frontier labs are now confident enough in their product to compete in the enterprise/power-user tier rather than undercutting on price.</p>
+        <p class="why"><b>Why it matters:</b> Understanding where frontier labs are setting their pricing ceiling helps founders calibrate what AI-powered products can charge and what cost structures are viable.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51014479" target="_blank" rel="noopener">Hacker News · 328 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·92</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">LTE Connectivity on a $5 ESP32-S3 — No Modem Chip, No SIM Card Required</a></h2>
+        <p class="summary">The NoModem project repurposes the ESP32-S3's Wi-Fi radio as a software-defined LTE phone, using a SoftSIM to get a real IP address with UDP/TCP sockets — no dedicated cellular modem required. At ~10K GitHub stars, this is a genuinely novel hardware hack with serious implications for IoT device cost structures.</p>
+        <p class="why"><b>Why it matters:</b> If this technique matures, it could slash BOM costs for connected hardware products by eliminating the cellular modem line item entirely.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/jonathanmuller/NoModem" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/Sudhendra/pretrain-index" target="_blank" rel="noopener">Pre-Training Knowledge Base with 354 AI Specs, 1,450 Edges, and MCP API Goes Open Source</a></h2>
+        <p class="summary">The pretrain-index repo is a Markdown-first knowledge graph covering 354 specifications, 24 frontier lab fleets, and 1,104 live-verified sources — all queryable via REST or MCP. It's essentially a structured, machine-readable map of the AI infrastructure landscape with an API surface designed for agent consumption.</p>
+        <p class="why"><b>Why it matters:</b> A small team building AI agents or research tools gets a free, structured knowledge layer about the AI ecosystem that would take months to assemble manually.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/Sudhendra/pretrain-index" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·73</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8" target="_blank" rel="noopener">UTM 5 Adds Snapshots and Disposable VMs to Apple Silicon Virtualization</a></h2>
+        <p class="summary">UTM 5 ships snapshot support and throwaway VM instances using Apple's native Virtualization framework, making it practical to run isolated, ephemeral environments on a Mac without reaching for cloud VMs. For developers building or testing agentic systems that need sandboxed execution environments, this meaningfully lowers the friction of local testing.</p>
+        <p class="why"><b>Why it matters:</b> Disposable local VMs are a key primitive for safely running AI-generated code and agent tool calls without cloud round-trips or cost.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51018472" target="_blank" rel="noopener">Hacker News · 194 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·63</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">Single-File 3D Modeling and Rendering Engine Built for AI Agents</a></h2>
+        <p class="summary">The 'bob' repo is a 1.16 MB, zero-dependency 3D modeling, lighting, and rendering engine written specifically for AI agent consumption — packaged as a single Python file. The design philosophy of fitting a full rendering pipeline into an agent-friendly, dependency-free artifact is a novel approach to agent tooling.</p>
+        <p class="why"><b>Why it matters:</b> As AI agents take on more creative and design tasks, purpose-built tools with minimal footprint that fit inside an agent's context become a real infrastructure category.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·60</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/" target="_blank" rel="noopener">OpenTelemetry Tracing in Datasette Surfaces Slow SQL Queries in Production Dashboards</a></h2>
+        <p class="summary">Alex Garcia integrated OpenTelemetry tracing into Datasette and used it to diagnose a slow SQL query inside a dashboard built on 7 million rows. This is a concrete, replicable technique for adding observability to data-heavy Python web applications without heavyweight APM tooling.</p>
+        <p class="why"><b>Why it matters:</b> Small technical teams running data products can adopt this exact pattern — OTel in a Python data app — to get production-grade query debugging without paying for enterprise observability tools.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Listen &amp; Watch</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·58</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.youtube.com/watch?v=EgWnOHcr_XQ" target="_blank" rel="noopener">How Xendit Processed $70B in Payments by Starting Small in Southeast Asia</a></h2>
+        <p class="summary">Y Combinator's video features Xendit's founder explaining how they built a dominant Southeast Asian payments processor by starting with a Lego-simple integration and expanding methodically. The playbook for payments infrastructure in emerging markets — where incumbents are weak and switching costs build fast — is directly applicable to founders eyeing similar regional opportunities.</p>
+        <p class="why"><b>Why it matters:</b> The emerging-market payments infrastructure playbook is repeatable in adjacent verticals and regions where the same gap between merchant need and legacy bank capability exists.</p>
+        <div class="mediacard video">
+          <a class="playbtn" href="https://www.youtube.com/watch?v=EgWnOHcr_XQ" aria-label="Watch video">▶</a>
+          <div class="mediainfo">
+            <span class="mediatitle">Watch on YouTube</span>
+            <span class="mediadur mono">VIDEO</span>
+          </div>
+        </div>
+        <div class="srcrow">
+          <a class="chip" href="https://www.youtube.com/watch?v=EgWnOHcr_XQ" target="_blank" rel="noopener">Y Combinator (YouTube)</a>
+          <span class="meta mono">VIDEO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 35 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2026-12-23';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

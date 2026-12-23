@@ -1,0 +1,375 @@
+{
+  "date": "2026-12-23",
+  "fetchedAt": "2026-12-23T10:08:16.662Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "publishedAt": "2026-12-23T06:27:34.000Z",
+      "snippet": "128 points · 21 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51019176",
+      "hnPoints": 128
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "snippet": "1503 points · 781 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51012156",
+      "hnPoints": 1503
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "publishedAt": "2026-12-23T04:44:21.000Z",
+      "snippet": "194 points · 16 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51018472",
+      "hnPoints": 194
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888",
+      "publishedAt": "2026-12-22T16:16:01.000Z",
+      "snippet": "832 points · 95 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51008888",
+      "hnPoints": 832
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "publishedAt": "2026-12-23T08:07:08.000Z",
+      "snippet": "81 points · 15 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51019938",
+      "hnPoints": 81
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "publishedAt": "2026-12-23T06:40:37.000Z",
+      "snippet": "137 points · 98 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51019266",
+      "hnPoints": 137
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "publishedAt": "2026-12-22T20:33:31.000Z",
+      "snippet": "480 points · 212 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51012951",
+      "hnPoints": 480
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "publishedAt": "2026-12-23T00:28:03.000Z",
+      "snippet": "519 points · 56 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51016411",
+      "hnPoints": 519
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The bitter lesson is still upon us",
+      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+      "publishedAt": "2026-12-23T02:59:09.000Z",
+      "snippet": "173 points · 91 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51017768",
+      "hnPoints": 173
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "snippet": "328 points · 85 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51014479",
+      "hnPoints": 328
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "publishedAt": "2026-12-22T19:47:35.000Z",
+      "snippet": "419 points · 206 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51012173",
+      "hnPoints": 419
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "New York governor vetoes threat to the open web",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "publishedAt": "2026-12-21T22:11:36.000Z",
+      "snippet": "451 points · 113 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50998293",
+      "hnPoints": 451
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "We're probably looking at the end of running “stable versions”",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+      "publishedAt": "2026-12-21T03:05:02.000Z",
+      "snippet": "86 points · 53 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50984879",
+      "hnPoints": 86
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "publishedAt": "2026-12-22T15:24:53.000Z",
+      "snippet": "400 points · 567 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51008021",
+      "hnPoints": 400
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "publishedAt": "2026-12-23T01:42:43.000Z",
+      "snippet": "714 points · 158 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51017091",
+      "hnPoints": 714
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "snippet": "1500 points · 308 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51008586",
+      "hnPoints": 1500
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "publishedAt": "2026-12-22T20:37:35.000Z",
+      "snippet": "492 points · 250 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51013015",
+      "hnPoints": 492
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "A woman who mapped the moon",
+      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+      "publishedAt": "2026-12-23T00:08:06.000Z",
+      "snippet": "122 points · 8 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51016173",
+      "hnPoints": 122
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Tiny Hat Linux – the new distro for old computers",
+      "url": "https://github.com/xyproto/tinyhat",
+      "publishedAt": "2026-12-23T01:16:36.000Z",
+      "snippet": "89 points · 33 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51016887",
+      "hnPoints": 89
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anthropics/rattle — no description",
+      "url": "https://github.com/anthropics/rattle",
+      "publishedAt": "2026-12-17T15:10:54Z",
+      "snippet": "31922 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "url": "https://github.com/the-shop/mitnc",
+      "publishedAt": "2026-12-19T13:24:49Z",
+      "snippet": "22795 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "jonathanmuller/NoModem — LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only ce",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "publishedAt": "2026-12-17T08:51:46Z",
+      "snippet": "10789 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Bndrwe/bob — A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "publishedAt": "2026-12-18T20:56:48Z",
+      "snippet": "3296 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "21ar/open-ui — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "url": "https://github.com/21ar/open-ui",
+      "publishedAt": "2026-12-21T06:15:06Z",
+      "snippet": "3086 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "julianpatrick73/Anime-AI-Image-Video-Generator — Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+.",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "publishedAt": "2026-12-17T18:51:24Z",
+      "snippet": "2239 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "publishedAt": "2026-12-19T10:07:18Z",
+      "snippet": "2069 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "publishedAt": "2026-12-19T21:14:14Z",
+      "snippet": "1747 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "51bodila/101-percent-of-astra-6.3 — unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "publishedAt": "2026-12-17T17:43:09Z",
+      "snippet": "1551 stars · PowerShell"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "RitOnchain/opentick — Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "url": "https://github.com/RitOnchain/opentick",
+      "publishedAt": "2026-12-19T18:23:00Z",
+      "snippet": "1408 stars · HTML"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flig",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li> </ul> </blockquote> <p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p> ",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claud",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "snippet": " <p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementati",
+      "enclosure": null
+    },
+    {
+      "source": "Stratechery",
+      "media": "text",
+      "title": "Winter Break: December 22nd to January 4th",
+      "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+      "publishedAt": "2026-12-22T15:04:04.000Z",
+      "snippet": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule. The full […]",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+      "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+      "publishedAt": "2026-12-22T13:31:57.000Z",
+      "snippet": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+      "enclosure": "https://api.substack.com/feed/podcast/228761111/b498429609b6f4c615a9adcaaecd40ea.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "snippet": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "enclosure": null
+    },
+    {
+      "source": "Invest Like the Best",
+      "media": "podcast",
+      "title": "Jeremy Stern on Art, Culture, and Politics in the Shadow of AI - [Invest Like the Best, EP.506]",
+      "url": "https://colossus.com/episode/human-watermarks/",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "snippet": "My guest today is Jeremy Stern, the editor-in-chief of Colossus. Over lunch, he and I were trying to put into words what we could spend the next few decades studying together. The phrase he landed on was \"human excellence.\" When I asked him who best embodied that idea, he told me about David, a bomb technician from East Texas who served alongside him in the Army. David turned down every chance to become an officer so he could devote himself to his craft. We begin with that story and what Jeremy ",
+      "enclosure": "https://traffic.megaphone.fm/CLS8582811518.mp3"
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "Xendit Built A Company Doing $70B In Payments By Starting With Lego",
+      "url": "https://www.youtube.com/watch?v=EgWnOHcr_XQ",
+      "publishedAt": "2026-12-22T15:00:07.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}
