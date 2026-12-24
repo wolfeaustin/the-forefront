@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-24",
+  "fetchedAt": "2026-12-24T10:08:17.485Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "publishedAt": "2026-12-24T06:01:58.000Z",
+      "snippet": "312 points · 123 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51033885",
+      "hnPoints": 312
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "snippet": "1125 points · 152 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51025885",
+      "hnPoints": 1125
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "publishedAt": "2026-12-22T00:22:44.000Z",
+      "snippet": "716 points · 1017 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50999769",
+      "hnPoints": 716
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "publishedAt": "2026-12-22T17:40:08.000Z",
+      "snippet": "156 points · 98 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51010247",
+      "hnPoints": 156
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "snippet": "344 points · 119 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51030851",
+      "hnPoints": 344
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "snippet": "466 points · 233 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51030873",
+      "hnPoints": 466
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "snippet": "438 points · 198 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51026332",
+      "hnPoints": 438
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "publishedAt": "2026-12-24T02:13:48.000Z",
+      "snippet": "377 points · 377 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51032133",
+      "hnPoints": 377
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "publishedAt": "2026-12-23T21:18:15.000Z",
+      "snippet": "213 points · 114 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51029028",
+      "hnPoints": 213
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "snippet": "365 points · 142 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51025260",
+      "hnPoints": 365
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "publishedAt": "2026-12-24T01:38:28.000Z",
+      "snippet": "155 points · 74 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51031812",
+      "hnPoints": 155
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "publishedAt": "2026-12-23T20:57:30.000Z",
+      "snippet": "233 points · 17 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51028780",
+      "hnPoints": 233
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "publishedAt": "2026-12-23T21:04:41.000Z",
+      "snippet": "127 points · 44 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51028871",
+      "hnPoints": 127
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "publishedAt": "2026-12-23T20:02:11.000Z",
+      "snippet": "179 points · 44 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51028154",
+      "hnPoints": 179
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "publishedAt": "2026-12-23T19:56:25.000Z",
+      "snippet": "171 points · 80 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51028083",
+      "hnPoints": 171
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Tragedy of WebRTC",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "publishedAt": "2026-12-23T22:12:22.000Z",
+      "snippet": "132 points · 48 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51029680",
+      "hnPoints": 132
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "publishedAt": "2026-12-24T05:23:39.000Z",
+      "snippet": "104 points · 41 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51033607",
+      "hnPoints": 104
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "publishedAt": "2026-12-23T20:45:35.000Z",
+      "snippet": "113 points · 21 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51028661",
+      "hnPoints": 113
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "publishedAt": "2026-12-23T17:58:39.000Z",
+      "snippet": "172 points · 52 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51026488",
+      "hnPoints": 172
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "url": "https://github.com/the-shop/mitnc",
+      "publishedAt": "2026-12-19T13:24:49Z",
+      "snippet": "23795 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "21ar/open-ui — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "url": "https://github.com/21ar/open-ui",
+      "publishedAt": "2026-12-21T06:15:06Z",
+      "snippet": "3913 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Bndrwe/bob — A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "publishedAt": "2026-12-18T20:56:48Z",
+      "snippet": "3642 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "url": "https://github.com/PycKamil/skyfall",
+      "publishedAt": "2026-12-19T22:45:06Z",
+      "snippet": "2336 stars · Swift"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Taichu-AI/ZDTaichu5.1-4B — ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "publishedAt": "2026-12-18T15:11:56Z",
+      "snippet": "2279 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "publishedAt": "2026-12-19T10:07:18Z",
+      "snippet": "2122 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "publishedAt": "2026-12-19T21:14:14Z",
+      "snippet": "1785 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "RitOnchain/opentick — Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "url": "https://github.com/RitOnchain/opentick",
+      "publishedAt": "2026-12-19T18:23:00Z",
+      "snippet": "1491 stars · HTML"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "vunokfertoas/codex-jailbreak — Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "publishedAt": "2026-12-21T22:18:06Z",
+      "snippet": "1217 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "khang99kl/ai-pentest — AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "publishedAt": "2026-12-22T00:14:01Z",
+      "snippet": "1166 stars · Python"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "publishedAt": "2026-12-23T23:55:15.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p> Datasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p> <p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of suppor",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "snippet": " <blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p> <p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the p",
+      "enclosure": null
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+      "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+      "publishedAt": "2026-12-23T13:02:43.000Z",
+      "snippet": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+      "enclosure": "https://api.substack.com/feed/podcast/229623393/dca0d69b767699892c65a99fd316d684.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "snippet": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes/",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "snippet": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "snippet": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "enclosure": null
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "How to stay dangerous in the AI era",
+      "publishedAt": "2026-12-23T12:33:00.000Z",
+      "snippet": "Free: Agent-Ready Business Playbook https://clickhubspot.com/wgekt Episode 895: Shaan Puri ( https://x.com/ShaanVP ) and Sam Parr ( https://x.com/theSamParr ) talk about how to hire the most important person in your business. — Show Notes: 00:00 The greatest interns of all time 03:49 Kellogg’s intern invents Apple Jacks 08:47 The intern who performed heart surgery on himself 12:39 Shaan wants to hire an intern 16:46 Shaan’s pyramid of talent 20:13 Talent density 28:39 Mostly Metrics 31:46 Are yo",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS8180992065.mp3"
+    }
+  ]
+}
