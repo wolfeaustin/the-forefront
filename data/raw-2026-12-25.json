@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-25",
+  "fetchedAt": "2026-12-25T10:08:34.293Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "publishedAt": "2026-12-23T19:17:45.000Z",
+      "snippet": "1565 points · 537 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51027595",
+      "hnPoints": 1565
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "publishedAt": "2026-12-25T05:34:38.000Z",
+      "snippet": "600 points · 191 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51046440",
+      "hnPoints": 600
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "publishedAt": "2026-12-21T14:59:51.000Z",
+      "snippet": "1079 points · 150 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=50991550",
+      "hnPoints": 1079
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "publishedAt": "2026-12-25T02:58:54.000Z",
+      "snippet": "162 points · 61 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51045612",
+      "hnPoints": 162
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "publishedAt": "2026-12-24T19:48:05.000Z",
+      "snippet": "545 points · 172 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51041924",
+      "hnPoints": 545
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "publishedAt": "2026-12-24T21:42:31.000Z",
+      "snippet": "309 points · 86 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51043148",
+      "hnPoints": 309
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "publishedAt": "2026-12-24T15:58:26.000Z",
+      "snippet": "1333 points · 401 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51039205",
+      "hnPoints": 1333
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "publishedAt": "2026-12-25T02:49:27.000Z",
+      "snippet": "112 points · 49 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51045551",
+      "hnPoints": 112
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "publishedAt": "2026-12-24T11:23:22.000Z",
+      "snippet": "848 points · 1083 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51036098",
+      "hnPoints": 848
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "publishedAt": "2026-12-24T15:42:51.000Z",
+      "snippet": "499 points · 230 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51039008",
+      "hnPoints": 499
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "snippet": "1386 points · 166 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51025885",
+      "hnPoints": 1386
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "publishedAt": "2026-12-23T23:50:16.000Z",
+      "snippet": "270 points · 458 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51030842",
+      "hnPoints": 270
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "publishedAt": "2026-12-24T17:05:01.000Z",
+      "snippet": "259 points · 124 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51040075",
+      "hnPoints": 259
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "publishedAt": "2026-12-23T20:50:59.000Z",
+      "snippet": "181 points · 88 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51028723",
+      "hnPoints": 181
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "url": "https://adam.am/saysans/",
+      "publishedAt": "2026-12-23T20:34:29.000Z",
+      "snippet": "233 points · 113 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51028540",
+      "hnPoints": 233
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "publishedAt": "2026-12-24T20:40:16.000Z",
+      "snippet": "143 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51042528",
+      "hnPoints": 143
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "publishedAt": "2026-12-24T03:58:11.000Z",
+      "snippet": "179 points · 85 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51032936",
+      "hnPoints": 179
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "publishedAt": "2026-12-24T10:33:33.000Z",
+      "snippet": "161 points · 26 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51035762",
+      "hnPoints": 161
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I spent three months investigating Pangram's false positives",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "publishedAt": "2026-12-23T14:39:11.000Z",
+      "snippet": "161 points · 86 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51023662",
+      "hnPoints": 161
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "An Ode to Header Files (2025)",
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "publishedAt": "2026-12-24T18:33:57.000Z",
+      "snippet": "126 points · 96 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51041097",
+      "hnPoints": 126
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cutting files is a broken abstraction",
+      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "publishedAt": "2026-12-23T10:29:11.000Z",
+      "snippet": "90 points · 33 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51021064",
+      "hnPoints": 90
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "publishedAt": "2026-12-24T11:33:09.000Z",
+      "snippet": "1210 points · 724 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51036170",
+      "hnPoints": 1210
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "publishedAt": "2026-12-25T01:04:56.000Z",
+      "snippet": "82 points · 18 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51044928",
+      "hnPoints": 82
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "publishedAt": "2026-12-24T11:07:04.000Z",
+      "snippet": "271 points · 96 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51035998",
+      "hnPoints": 271
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Langlands Lab",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "publishedAt": "2026-12-23T09:36:47.000Z",
+      "snippet": "208 points · 88 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51020661",
+      "hnPoints": 208
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "url": "https://github.com/the-shop/mitnc",
+      "publishedAt": "2026-12-19T13:24:49Z",
+      "snippet": "24461 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "21ar/open-ui — A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "url": "https://github.com/21ar/open-ui",
+      "publishedAt": "2026-12-21T06:15:06Z",
+      "snippet": "4408 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "publishedAt": "2026-12-24T12:09:19Z",
+      "snippet": "3259 stars · Go"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "PycKamil/skyfall — A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "url": "https://github.com/PycKamil/skyfall",
+      "publishedAt": "2026-12-19T22:45:06Z",
+      "snippet": "2809 stars · Swift"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "cvhris144/uncensored-ai-photo-video-generators — Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "publishedAt": "2026-12-24T08:25:57Z",
+      "snippet": "2290 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "khanhduytran0/3uFPSync — Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "publishedAt": "2026-12-19T10:07:18Z",
+      "snippet": "2169 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "Sudhendra/pretrain-index — Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+      "url": "https://github.com/Sudhendra/pretrain-index",
+      "publishedAt": "2026-12-19T21:14:14Z",
+      "snippet": "1802 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "vunokfertoas/codex-jailbreak — Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+      "url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "publishedAt": "2026-12-21T22:18:06Z",
+      "snippet": "1567 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "RitOnchain/opentick — Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "url": "https://github.com/RitOnchain/opentick",
+      "publishedAt": "2026-12-19T18:23:00Z",
+      "snippet": "1555 stars · HTML"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop — Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "publishedAt": "2026-12-22T09:24:35Z",
+      "snippet": "1457 stars · TypeScript"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "publishedAt": "2026-12-24T22:58:15.000Z",
+      "snippet": " <p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p> <a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p> <p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "publishedAt": "2026-12-24T19:22:22.000Z",
+      "snippet": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2a96e-0c78-7dbf-8d94-cdecf3eb5d89/01a2a96e-0e36-70dd-b626-8d8d70923380.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "publishedAt": "2026-12-24T08:09:05.000Z",
+      "snippet": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "enclosure": null
+    }
+  ]
+}
