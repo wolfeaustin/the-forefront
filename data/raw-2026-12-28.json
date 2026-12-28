@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-28",
+  "fetchedAt": "2026-12-28T10:08:44.776Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "publishedAt": "2026-12-28T07:38:47.000Z",
+      "snippet": "362 points · 149 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51083345",
+      "hnPoints": 362
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "publishedAt": "2026-12-28T02:59:06.000Z",
+      "snippet": "404 points · 98 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51081074",
+      "hnPoints": 404
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "publishedAt": "2026-12-28T00:56:44.000Z",
+      "snippet": "509 points · 263 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51080048",
+      "hnPoints": 509
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Pulling up the ladder, locking down the future",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "snippet": "1471 points · 623 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51074546",
+      "hnPoints": 1471
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "publishedAt": "2026-12-28T03:45:35.000Z",
+      "snippet": "99 points · 8 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51081476",
+      "hnPoints": 99
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "publishedAt": "2026-12-28T02:32:15.000Z",
+      "snippet": "1442 points · 409 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51080837",
+      "hnPoints": 1442
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "publishedAt": "2026-12-28T00:46:43.000Z",
+      "snippet": "154 points · 63 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51079983",
+      "hnPoints": 154
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "publishedAt": "2026-12-28T01:14:56.000Z",
+      "snippet": "125 points · 329 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51080177",
+      "hnPoints": 125
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "snippet": "573 points · 103 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51075712",
+      "hnPoints": 573
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "publishedAt": "2026-12-28T00:19:36.000Z",
+      "snippet": "135 points · 81 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51079804",
+      "hnPoints": 135
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "FM Radio Cartridge for Game Boy",
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "publishedAt": "2026-12-28T04:39:26.000Z",
+      "snippet": "91 points · 4 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51081936",
+      "hnPoints": 91
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "New Collision Attacks on SHA-512",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "publishedAt": "2026-12-27T11:10:56.000Z",
+      "snippet": "618 points · 182 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51072633",
+      "hnPoints": 618
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "My Little Software Factory",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "publishedAt": "2026-12-28T02:42:00.000Z",
+      "snippet": "83 points · 31 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51080911",
+      "hnPoints": 83
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "publishedAt": "2026-12-28T01:49:16.000Z",
+      "snippet": "116 points · 48 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51080492",
+      "hnPoints": 116
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "publishedAt": "2026-12-28T00:21:13.000Z",
+      "snippet": "86 points · 24 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51079811",
+      "hnPoints": 86
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "url": "https://tinyapps.org/",
+      "publishedAt": "2026-12-27T13:45:12.000Z",
+      "snippet": "388 points · 81 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51073734",
+      "hnPoints": 388
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "publishedAt": "2026-12-25T02:05:02.000Z",
+      "snippet": "173 points · 44 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51045308",
+      "hnPoints": 173
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "snippet": "406 points · 316 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51073598",
+      "hnPoints": 406
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "publishedAt": "2026-12-27T15:05:27.000Z",
+      "snippet": "275 points · 123 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51074580",
+      "hnPoints": 275
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
+      "publishedAt": "2026-12-28T01:08:01.000Z",
+      "snippet": "165 points · 78 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51080118",
+      "hnPoints": 165
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "publishedAt": "2026-12-27T10:13:54.000Z",
+      "snippet": "516 points · 205 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51072336",
+      "hnPoints": 516
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "publishedAt": "2026-12-27T23:05:55.000Z",
+      "snippet": "397 points · 308 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51079241",
+      "hnPoints": 397
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "I built a camera lens that works like the human eye [video]",
+      "url": "https://www.youtube.com/watch?v=C0heNYbhG3s",
+      "publishedAt": "2026-12-23T14:53:05.000Z",
+      "snippet": "180 points · 17 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51023882",
+      "hnPoints": 180
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "publishedAt": "2026-12-27T12:25:25.000Z",
+      "snippet": " <p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static fi",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "publishedAt": "2026-12-27T11:54:04.000Z",
+      "snippet": " <p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p> <blockquote> <p>Many of the people ",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "publishedAt": "2026-12-27T10:05:56.000Z",
+      "snippet": " <p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p> <p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a ",
+      "enclosure": null
+    }
+  ]
+}
