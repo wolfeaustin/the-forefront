@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-29",
+  "fetchedAt": "2026-12-29T10:08:23.176Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "snippet": "640 points · 436 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51097445",
+      "hnPoints": 640
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "publishedAt": "2026-12-29T01:30:04.000Z",
+      "snippet": "309 points · 116 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51097527",
+      "hnPoints": 309
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "publishedAt": "2026-12-28T19:51:59.000Z",
+      "snippet": "612 points · 294 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093131",
+      "hnPoints": 612
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "publishedAt": "2026-12-28T16:52:49.000Z",
+      "snippet": "838 points · 142 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51090336",
+      "hnPoints": 838
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "publishedAt": "2026-12-28T19:39:32.000Z",
+      "snippet": "457 points · 147 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51092981",
+      "hnPoints": 457
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "publishedAt": "2026-12-29T01:13:50.000Z",
+      "snippet": "226 points · 80 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51097400",
+      "hnPoints": 226
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "snippet": "564 points · 153 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51090466",
+      "hnPoints": 564
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "publishedAt": "2026-12-29T05:28:12.000Z",
+      "snippet": "87 points · 30 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51099356",
+      "hnPoints": 87
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "publishedAt": "2026-12-28T22:13:22.000Z",
+      "snippet": "227 points · 46 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51095312",
+      "hnPoints": 227
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "publishedAt": "2026-12-27T08:02:30.000Z",
+      "snippet": "86 points · 41 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51071582",
+      "hnPoints": 86
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
+      "snippet": "1719 points · 399 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093837",
+      "hnPoints": 1719
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "publishedAt": "2026-12-28T20:36:56.000Z",
+      "snippet": "954 points · 327 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093851",
+      "hnPoints": 954
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "publishedAt": "2026-12-28T20:16:25.000Z",
+      "snippet": "819 points · 370 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51093501",
+      "hnPoints": 819
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "publishedAt": "2026-12-28T19:36:56.000Z",
+      "snippet": "196 points · 108 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51092939",
+      "hnPoints": 196
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Lockfree Programming: A Mental Model",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "publishedAt": "2026-12-27T02:22:32.000Z",
+      "snippet": "138 points · 33 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51069475",
+      "hnPoints": 138
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Inference Cooperative",
+      "url": "https://inference.coop/",
+      "publishedAt": "2026-12-29T00:18:46.000Z",
+      "snippet": "89 points · 11 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51096845",
+      "hnPoints": 89
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "publishedAt": "2026-12-28T15:40:59.000Z",
+      "snippet": "264 points · 100 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51089265",
+      "hnPoints": 264
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "publishedAt": "2026-12-28T07:39:31.000Z",
+      "snippet": "1068 points · 2189 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51083354",
+      "hnPoints": 1068
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth",
+      "publishedAt": "2026-12-24T22:29:12Z",
+      "snippet": "11312 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "publishedAt": "2026-12-24T12:09:19Z",
+      "snippet": "7910 stars · Go"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/bloodshot — A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "publishedAt": "2026-12-25T22:13:37Z",
+      "snippet": "6374 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "publishedAt": "2026-12-25T22:36:33Z",
+      "snippet": "4550 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "User-fpj/-NSFW-AI-Image-Video-Generator —  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy c",
+      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "publishedAt": "2026-12-26T18:25:56Z",
+      "snippet": "3066 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "LiteLoaderCC/LiteloaderCC — 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "publishedAt": "2026-12-23T04:35:10Z",
+      "snippet": "2836 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "rysana-os/ftlc — FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "publishedAt": "2026-12-25T16:00:50Z",
+      "snippet": "1976 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "everettjf/PocketNT — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "url": "https://github.com/everettjf/PocketNT",
+      "publishedAt": "2026-12-26T01:02:34Z",
+      "snippet": "1964 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "canaone-ca/canada-one — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "publishedAt": "2026-12-24T10:10:00Z",
+      "snippet": "1958 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "brocketdesign/cat-cursor — Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "publishedAt": "2026-12-25T02:53:11Z",
+      "snippet": "1579 stars · Swift"
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+      "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+      "publishedAt": "2026-12-28T16:01:03.000Z",
+      "snippet": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+      "enclosure": "https://substack-post-media.s3.amazonaws.com/public/images/b30e7d71-aa98-4639-ae66-ba66192d11d6_1456x1048.png"
+    },
+    {
+      "source": "Lenny's Newsletter",
+      "media": "text",
+      "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "publishedAt": "2026-12-28T13:02:52.000Z",
+      "snippet": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+      "enclosure": "https://api.substack.com/feed/podcast/229686697/6a86080bcee60e03f85ad26fa0a2e527.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "snippet": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "snippet": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "enclosure": null
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "The happiest billionaire I know showed me how he plans his year",
+      "publishedAt": "2026-12-28T13:30:00.000Z",
+      "snippet": "Steal Jesse's yearly planning system: https://clickhubspot.com/oegv Episode 896: Shaan Puri ( https://x.com/ShaanVP ) talks to Jesse Itzler ( https://x.com/JesseItzler ) about how to live an epic 2027. — Show Notes: (00:00) Mr. December (04:29) Science of success vs. art of fulfillment (05:37) Misogi (09:38) You vs. you (10:35) Think in semesters (12:07) Every day is two days (12:46) Subtraction (18:04) Adult adventure trips (21:51) Put together the A-team (23:41) Get out of your house (25:37) J",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS4141481459.mp3"
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "A Robot Designed to Care for Your Loved Ones",
+      "url": "https://www.youtube.com/shorts/G-b0y9UmtNA",
+      "publishedAt": "2026-12-28T19:41:04.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}
