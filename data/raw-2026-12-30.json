@@ -1,0 +1,396 @@
+{
+  "date": "2026-12-30",
+  "fetchedAt": "2026-12-30T10:08:31.948Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "publishedAt": "2026-12-28T16:44:20.000Z",
+      "snippet": "233 points · 155 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51090202",
+      "hnPoints": 233
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "publishedAt": "2026-12-29T20:01:30.000Z",
+      "snippet": "1132 points · 476 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51109070",
+      "hnPoints": 1132
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "publishedAt": "2026-12-30T06:35:19.000Z",
+      "snippet": "107 points · 40 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51115249",
+      "hnPoints": 107
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "publishedAt": "2026-12-29T20:50:58.000Z",
+      "snippet": "576 points · 387 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51109767",
+      "hnPoints": 576
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "snippet": "476 points · 207 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51114459",
+      "hnPoints": 476
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "publishedAt": "2026-12-29T23:33:38.000Z",
+      "snippet": "275 points · 24 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51111927",
+      "hnPoints": 275
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "publishedAt": "2026-12-29T16:56:17.000Z",
+      "snippet": "733 points · 324 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51106419",
+      "hnPoints": 733
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "publishedAt": "2026-12-29T17:06:32.000Z",
+      "snippet": "310 points · 45 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51106581",
+      "hnPoints": 310
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "publishedAt": "2026-12-29T15:33:56.000Z",
+      "snippet": "279 points · 155 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51105149",
+      "hnPoints": 279
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "publishedAt": "2026-12-28T21:12:02.000Z",
+      "snippet": "163 points · 162 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51094394",
+      "hnPoints": 163
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "snippet": "1667 points · 845 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51104011",
+      "hnPoints": 1667
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "publishedAt": "2026-12-29T03:36:59.000Z",
+      "snippet": "158 points · 29 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51098506",
+      "hnPoints": 158
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "publishedAt": "2026-12-29T20:17:47.000Z",
+      "snippet": "247 points · 39 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51109304",
+      "hnPoints": 247
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "publishedAt": "2026-12-29T19:14:09.000Z",
+      "snippet": "222 points · 115 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51108394",
+      "hnPoints": 222
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "snippet": "529 points · 135 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51105330",
+      "hnPoints": 529
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "publishedAt": "2026-12-29T15:16:26.000Z",
+      "snippet": "191 points · 88 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51104864",
+      "hnPoints": 191
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "publishedAt": "2026-12-29T21:29:12.000Z",
+      "snippet": "181 points · 90 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51110347",
+      "hnPoints": 181
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Why is everyone making the same game?",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "publishedAt": "2026-12-29T22:09:08.000Z",
+      "snippet": "571 points · 387 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51110905",
+      "hnPoints": 571
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "publishedAt": "2026-12-29T19:11:52.000Z",
+      "snippet": "204 points · 71 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51108351",
+      "hnPoints": 204
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "publishedAt": "2026-12-29T16:30:26.000Z",
+      "snippet": "272 points · 33 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51106023",
+      "hnPoints": 272
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "5.4M Solar Panels",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "publishedAt": "2026-12-29T20:13:52.000Z",
+      "snippet": "121 points · 60 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51109261",
+      "hnPoints": 121
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "publishedAt": "2026-12-29T11:30:35.000Z",
+      "snippet": "122 points · 25 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51102137",
+      "hnPoints": 122
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "url": "https://github.com/fursonek/smooth",
+      "publishedAt": "2026-12-24T22:29:12Z",
+      "snippet": "12621 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "yetone/alma — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "publishedAt": "2026-12-24T12:09:19Z",
+      "snippet": "8183 stars · Go"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/bloodshot — A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "publishedAt": "2026-12-25T22:13:37Z",
+      "snippet": "7236 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "publishedAt": "2026-12-25T22:36:33Z",
+      "snippet": "5177 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "url": "https://github.com/zhinea/tinydroid",
+      "publishedAt": "2026-12-28T04:20:34Z",
+      "snippet": "2967 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "everettjf/PocketNT — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "url": "https://github.com/everettjf/PocketNT",
+      "publishedAt": "2026-12-26T01:02:34Z",
+      "snippet": "2817 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "andrew-babo/gflow4ai — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "publishedAt": "2026-12-29T09:47:29Z",
+      "snippet": "2120 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "NarYuki/Droidmony — HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "publishedAt": "2026-12-28T08:05:24Z",
+      "snippet": "2103 stars · Kotlin"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "rysana-os/ftlc — FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "publishedAt": "2026-12-25T16:00:50Z",
+      "snippet": "2095 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "canaone-ca/canada-one — Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "publishedAt": "2026-12-24T10:10:00Z",
+      "snippet": "1955 stars · JavaScript"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "snippet": " <p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/3d-printing\">3d-printing</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"htt",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "publishedAt": "2026-12-30T01:19:23.000Z",
+      "snippet": " <blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never wanted to be a software engineer, or an artisanal coder.</p> <p>As a kid? I wanted to be an <em>inve",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "snippet": " <p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img src=\"https://static.simonwillison.net/static/2026/datasette-advent-grid.webp\" alt=\"A grid of 25 video thumbnails - day one is Large CSV import",
+      "enclosure": null
+    },
+    {
+      "source": "The Pragmatic Engineer",
+      "media": "text",
+      "title": "GitHub alternatives for the \"AI era\"",
+      "url": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+      "publishedAt": "2026-12-29T14:32:47.000Z",
+      "snippet": "GitHub is struggling to deal with agentic load. An overview of vendors that are more fit for \"AI-native\" loads: Entire, Anthropic's Scion, OpenAI's Pando, Cloudflare Artifacts, and more",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram/",
+      "publishedAt": "2026-12-29T21:57:06.000Z",
+      "snippet": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c1c0-c9e7-7c18-9c91-2cc637efba91/01a2c3c7-787a-7707-9009-8a7db049e245.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "publishedAt": "2026-12-29T06:27:20.000Z",
+      "snippet": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "enclosure": null
+    },
+    {
+      "source": "Invest Like the Best",
+      "media": "podcast",
+      "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+      "url": "https://colossus.com/episode/return-on-ideas/",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "snippet": "Max Levchin is the CEO of Affirm, which he founded to build a more honest financial product. A bank executive warned him it wouldn't work, but 15 years later, Affirm has issued about $200 billion in loans and still hasn't charged a late fee. He got the idea from his credit score, which was still suffering from payments he'd missed as a teenager, years after the sale of PayPal had made him wealthy. When he looked into why, he saw a lending industry betting against its customers, and he's been try",
+      "enclosure": "https://traffic.megaphone.fm/CLS5739266872.mp3"
+    },
+    {
+      "source": "Y Combinator (YouTube)",
+      "media": "video",
+      "title": "3 Founder Journeys From Taipei To Silicon Valley",
+      "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+      "publishedAt": "2026-12-29T15:00:08.000Z",
+      "snippet": "",
+      "enclosure": null
+    }
+  ]
+}
