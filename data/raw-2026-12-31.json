@@ -1,0 +1,377 @@
+{
+  "date": "2026-12-31",
+  "fetchedAt": "2026-12-31T10:08:19.749Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "publishedAt": "2026-12-31T08:50:46.000Z",
+      "snippet": "115 points · 40 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51130170",
+      "hnPoints": 115
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "snippet": "591 points · 365 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51125724",
+      "hnPoints": 591
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "snippet": "1150 points · 534 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51120999",
+      "hnPoints": 1150
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "publishedAt": "2026-12-31T06:05:35.000Z",
+      "snippet": "199 points · 65 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51129195",
+      "hnPoints": 199
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "publishedAt": "2026-12-31T01:19:32.000Z",
+      "snippet": "212 points · 64 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51127216",
+      "hnPoints": 212
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "snippet": "576 points · 167 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51120843",
+      "hnPoints": 576
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "snippet": "435 points · 248 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51121362",
+      "hnPoints": 435
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "publishedAt": "2026-12-30T09:22:20.000Z",
+      "snippet": "172 points · 77 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51116563",
+      "hnPoints": 172
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "publishedAt": "2026-12-30T18:58:40.000Z",
+      "snippet": "130 points · 45 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51122603",
+      "hnPoints": 130
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "publishedAt": "2026-12-30T22:09:49.000Z",
+      "snippet": "173 points · 52 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51125212",
+      "hnPoints": 173
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+      "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+      "publishedAt": "2026-12-29T13:00:09.000Z",
+      "snippet": "95 points · 36 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51103003",
+      "hnPoints": 95
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "publishedAt": "2026-12-30T16:38:42.000Z",
+      "snippet": "383 points · 179 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51120890",
+      "hnPoints": 383
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "snippet": "1023 points · 220 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51120884",
+      "hnPoints": 1023
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "publishedAt": "2026-12-27T17:39:29.000Z",
+      "snippet": "195 points · 63 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51076195",
+      "hnPoints": 195
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "publishedAt": "2026-12-28T22:04:32.000Z",
+      "snippet": "110 points · 12 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51095175",
+      "hnPoints": 110
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "publishedAt": "2026-12-30T20:12:23.000Z",
+      "snippet": "418 points · 168 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51123718",
+      "hnPoints": 418
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Oooops they did it again [video]",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "publishedAt": "2026-12-30T00:04:58.000Z",
+      "snippet": "109 points · 44 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51112272",
+      "hnPoints": 109
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "publishedAt": "2026-12-28T16:44:20.000Z",
+      "snippet": "1134 points · 761 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51090202",
+      "hnPoints": 1134
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "The stubborn genius of Theodore Major",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+      "publishedAt": "2026-12-28T18:11:00.000Z",
+      "snippet": "88 points · 16 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51091612",
+      "hnPoints": 88
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Running Windows NT on a PlayStation 2",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "publishedAt": "2026-12-30T22:37:27.000Z",
+      "snippet": "93 points · 73 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51125610",
+      "hnPoints": 93
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "publishedAt": "2026-12-30T19:51:05.000Z",
+      "snippet": "190 points · 105 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51123381",
+      "hnPoints": 190
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "publishedAt": "2026-12-30T14:28:52.000Z",
+      "snippet": "124 points · 100 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51119282",
+      "hnPoints": 124
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/bloodshot — A code-first film studio written in Blood",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "publishedAt": "2026-12-25T22:13:37Z",
+      "snippet": "8013 stars · C"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "context-dot-dev/blood-browser — A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "publishedAt": "2026-12-25T22:36:33Z",
+      "snippet": "5692 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "url": "https://github.com/zhinea/tinydroid",
+      "publishedAt": "2026-12-28T04:20:34Z",
+      "snippet": "4046 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "everettjf/PocketNT — Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "url": "https://github.com/everettjf/PocketNT",
+      "publishedAt": "2026-12-26T01:02:34Z",
+      "snippet": "3754 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "DeadInternetStudios/wet-pixels — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "publishedAt": "2026-12-30T17:21:59Z",
+      "snippet": "3073 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "NarYuki/Droidmony — HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "publishedAt": "2026-12-28T08:05:24Z",
+      "snippet": "2998 stars · Kotlin"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "constantterm/gln — no description",
+      "url": "https://github.com/constantterm/gln",
+      "publishedAt": "2026-12-29T06:10:22Z",
+      "snippet": "2706 stars · Lean"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "rysana-os/ftlc — FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "publishedAt": "2026-12-25T16:00:50Z",
+      "snippet": "2204 stars · C++"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "andrew-babo/gflow4ai — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "publishedAt": "2026-12-29T09:47:29Z",
+      "snippet": "2140 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "brocketdesign/cat-cursor — Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "publishedAt": "2026-12-25T02:53:11Z",
+      "snippet": "1783 stars · Swift"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "snippet": " <blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustrating",
+      "enclosure": null
+    },
+    {
+      "source": "The Pragmatic Engineer",
+      "media": "text",
+      "title": "How is AI changing the way we build software? Essays from software engineers",
+      "url": "https://blog.pragmaticengineer.com/how-is-ai-changing-the-way-we-build-software-essays-from-software-engineers/",
+      "publishedAt": "2026-12-30T13:10:22.000Z",
+      "snippet": "How is AI changing the way we build software? Excerpts from six category winners of our recent essay contest, with links to 80 more by software engineers and experts",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "publishedAt": "2026-12-31T06:33:49.000Z",
+      "snippet": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "enclosure": null
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "publishedAt": "2026-12-30T22:45:31.000Z",
+      "snippet": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "enclosure": "https://podcasts.beehiiv.com/3967c1f2-cb97-4eb0-a5c0-21a1d2579408/01a15fdf-0e93-7e1a-880d-d73752a1f915/01a2c8ba-140d-704f-a67c-a9a497a23fd3/01a2c8ba-15f4-7446-83fb-541ba506353a.mp3"
+    },
+    {
+      "source": "Latent Space",
+      "media": "text",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "publishedAt": "2026-12-30T10:40:07.000Z",
+      "snippet": "December 29, 2026 — CFP closes tomorrow!",
+      "enclosure": null
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "The 2026 Milly Awards: Best and worst of the year",
+      "publishedAt": "2026-12-30T12:20:00.000Z",
+      "snippet": "Get Sam's guide to turn ChatGPT into your life coach: https://clickhubspot.com/qkgb Episode 897: Shaan Puri ( https://x.com/ShaanVP ) and Sam Parr ( https://x.com/theSamParr ) bring you the 2026 Milly Awards. — Show Notes: (00:00) The 2026 Milly Awards (03:10) Best Investment of the Year (19:40) Worst Investment of the Year (24:40) Biggest Personal L (42:55) Billy of the Year (54:55) Coolest Moment of the Year (1:02:55) Frame-Breaking Person / Favorite Guest (1:09:05) Meme of the Year (1:12:20) ",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS9019813178.mp3"
+    }
+  ]
+}
