@@ -1,0 +1,330 @@
+{
+  "date": "2027-01-02",
+  "fetchedAt": "2027-01-02T16:48:11.242Z",
+  "errors": [
+    {
+      "source": "Anthropic News",
+      "error": "Status code 404"
+    },
+    {
+      "source": "Import AI",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Dwarkesh Podcast",
+      "error": "Status code 403"
+    },
+    {
+      "source": "Founders Podcast",
+      "error": "Status code 404"
+    }
+  ],
+  "items": [
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "CoMaps release 2026.12.27 – Indoor maps",
+      "url": "https://www.comaps.app/news/2026-12-27/Release-2026.12.27-release-notes/",
+      "publishedAt": "2027-01-02T13:29:44.000Z",
+      "snippet": "203 points · 54 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51159838",
+      "hnPoints": 203
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "url": "https://42-decks.vercel.app/",
+      "publishedAt": "2027-01-02T12:08:03.000Z",
+      "snippet": "279 points · 99 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51159201",
+      "hnPoints": 279
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "url": "https://reclaimthenet.org/france-ants-id-agency-hacked-again-social-media-id-checks",
+      "publishedAt": "2027-01-02T15:42:35.000Z",
+      "snippet": "116 points · 25 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51161166",
+      "hnPoints": 116
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "publishedAt": "2027-01-02T02:42:33.000Z",
+      "snippet": "794 points · 146 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51155532",
+      "hnPoints": 794
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "publishedAt": "2027-01-02T05:49:21.000Z",
+      "snippet": "630 points · 237 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51156787",
+      "hnPoints": 630
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "publishedAt": "2027-01-01T14:12:19.000Z",
+      "snippet": "694 points · 608 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51147014",
+      "hnPoints": 694
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "publishedAt": "2027-01-02T08:15:53.000Z",
+      "snippet": "208 points · 60 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51157653",
+      "hnPoints": 208
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "publishedAt": "2027-01-02T04:13:42.000Z",
+      "snippet": "290 points · 96 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51156201",
+      "hnPoints": 290
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "My 250-kilowatt home radar system",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "publishedAt": "2026-12-30T23:56:19.000Z",
+      "snippet": "251 points · 36 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51126426",
+      "hnPoints": 251
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "3D printing: How we print our own server parts",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "publishedAt": "2026-12-30T18:55:50.000Z",
+      "snippet": "243 points · 116 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51122560",
+      "hnPoints": 243
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Fonts Can Do What?",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "publishedAt": "2026-12-30T16:18:18.000Z",
+      "snippet": "86 points · 23 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51120632",
+      "hnPoints": 86
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "publishedAt": "2027-01-02T01:14:47.000Z",
+      "snippet": "392 points · 194 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51154827",
+      "hnPoints": 392
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "publishedAt": "2027-01-01T17:06:58.000Z",
+      "snippet": "869 points · 273 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51148915",
+      "hnPoints": 869
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "publishedAt": "2027-01-01T21:44:14.000Z",
+      "snippet": "420 points · 81 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51152617",
+      "hnPoints": 420
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "How many hours does it take to make a friend?",
+      "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+      "publishedAt": "2026-12-31T09:24:37.000Z",
+      "snippet": "135 points · 67 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51130398",
+      "hnPoints": 135
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "publishedAt": "2027-01-01T15:43:02.000Z",
+      "snippet": "689 points · 582 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51147917",
+      "hnPoints": 689
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "publishedAt": "2027-01-02T11:58:16.000Z",
+      "snippet": "174 points · 152 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51159124",
+      "hnPoints": 174
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "publishedAt": "2026-12-28T19:09:21.000Z",
+      "snippet": "316 points · 91 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51092557",
+      "hnPoints": 316
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Greece becomes first EU country to ban social media for children under 15",
+      "url": "https://knews.kathimerini.com.cy/en/news/greece-becomes-first-eu-country-to-ban-social-media-for-children-under-15",
+      "publishedAt": "2027-01-02T13:19:07.000Z",
+      "snippet": "166 points · 170 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51159760",
+      "hnPoints": 166
+    },
+    {
+      "source": "Hacker News",
+      "media": "text",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "publishedAt": "2027-01-01T13:29:19.000Z",
+      "snippet": "277 points · 110 comments",
+      "hnUrl": "https://news.ycombinator.com/item?id=51146566",
+      "hnPoints": 277
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "zhinea/tinydroid — An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "url": "https://github.com/zhinea/tinydroid",
+      "publishedAt": "2026-12-28T04:20:34Z",
+      "snippet": "6101 stars · Rust"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "DeadInternetStudios/wet-pixels — Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "publishedAt": "2026-12-30T17:21:59Z",
+      "snippet": "6035 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "NarYuki/Droidmony — HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "publishedAt": "2026-12-28T08:05:24Z",
+      "snippet": "3861 stars · Kotlin"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "colombo-77/Trapman — Endless honeypot maze for AI attack agents",
+      "url": "https://github.com/colombo-77/Trapman",
+      "publishedAt": "2026-12-28T20:59:58Z",
+      "snippet": "3215 stars · JavaScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "constantterm/gln — no description",
+      "url": "https://github.com/constantterm/gln",
+      "publishedAt": "2026-12-29T06:10:22Z",
+      "snippet": "3177 stars · Lean"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "mino-minomushi/NatuPy — 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "publishedAt": "2026-12-29T07:20:14Z",
+      "snippet": "2967 stars · Python"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "anomalyco/bleed — A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "url": "https://github.com/anomalyco/bleed",
+      "publishedAt": "2026-12-29T14:47:44Z",
+      "snippet": "2616 stars · n/a"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "indahcajames65/wan-video-cost-comparison — Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "publishedAt": "2026-12-31T20:44:38Z",
+      "snippet": "2321 stars · HTML"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "andrew-babo/gflow4ai — GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "publishedAt": "2026-12-29T09:47:29Z",
+      "snippet": "2190 stars · TypeScript"
+    },
+    {
+      "source": "GitHub Trending",
+      "media": "repo",
+      "title": "chayanforyou/OpenScanner — A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "url": "https://github.com/chayanforyou/OpenScanner",
+      "publishedAt": "2026-12-31T10:15:46Z",
+      "snippet": "2048 stars · Kotlin"
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "publishedAt": "2027-01-02T09:01:52.000Z",
+      "snippet": " <p>I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it.</p> <p>Sadly that joke doesn't work so well any more, because <a href=\"https://simonwillison.net/2027/Jan/1/2026-in-llms/#imagination-class-models\">imagination-class models</a> make almost everything \"trivial\" by that definition.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/programming\">programming</a>, <a href=\"https://simonw",
+      "enclosure": null
+    },
+    {
+      "source": "Simon Willison",
+      "media": "text",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "snippet": " <p>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a <em>lot</em>.</p> <p>This post i",
+      "enclosure": null
+    },
+    {
+      "source": "My First Million",
+      "media": "podcast",
+      "title": "This guy is going 365 days without using a screen",
+      "publishedAt": "2027-01-01T13:58:00.000Z",
+      "snippet": "David's free 80/20 Guide to Going Screenless: https://clickhubspot.com/slgk Episode 898: Sam Parr ( https://x.com/theSamParr ) interviews the guy who is going screen free for 365 days. — Show Notes: (00:00) What happens if you go 365 days without screens? (02:00) The Year Unplugged experiment (03:52) Is going screenless actually making him happier? (05:00) Going viral before going offline (07:30) The results after 30 days without screens (08:49) How to go screenless without quitting your job (10",
+      "enclosure": "https://pdst.fm/e/traffic.megaphone.fm/HS2005967521.mp3"
+    }
+  ]
+}

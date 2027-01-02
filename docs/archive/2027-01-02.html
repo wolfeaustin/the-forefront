@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Forefront — Jan 2, 2027</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;900&family=Instrument+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2;
+    --ink:#191C1A;
+    --muted:#6B7370;
+    --line:#DDDCD4;
+    --signal:#0E6B4F;
+    --signal-soft:#E4EFE9;
+    --amber:#9A6A12;
+    --card:#FFFFFF;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Instrument Sans',system-ui,sans-serif;
+    font-size:16px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Spline Sans Mono',monospace}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+
+  /* Masthead */
+  header{border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:10}
+  .mast{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0}
+  .logo{font-family:'Schibsted Grotesk';font-weight:900;font-size:19px;letter-spacing:-0.02em}
+  .logo span{color:var(--signal)}
+  .mastnav{display:flex;gap:18px;font-size:13px;color:var(--muted)}
+  .mastnav a{color:inherit;text-decoration:none}
+  .mastnav a:hover,.mastnav a:focus-visible{color:var(--ink)}
+  a:focus-visible{outline:2px solid var(--signal);outline-offset:2px;border-radius:2px}
+
+  /* Day header + the filter stat (signature) */
+  .dayhead{padding:44px 0 30px}
+  .datemeta{display:flex;gap:14px;align-items:center;font-size:12.5px;color:var(--muted);letter-spacing:0.06em;text-transform:uppercase}
+  .datemeta .dot{width:4px;height:4px;border-radius:50%;background:var(--line)}
+  h1{font-family:'Schibsted Grotesk';font-weight:700;font-size:clamp(28px,5vw,38px);letter-spacing:-0.03em;line-height:1.1;margin:10px 0 18px}
+  .filterstat{
+    display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px 22px;
+    border:1px solid var(--line);background:var(--card);
+    border-radius:8px;padding:12px 16px;font-size:13px;color:var(--muted)
+  }
+  .filterstat b{font-family:'Spline Sans Mono';font-weight:600;color:var(--ink);font-size:14px}
+  .filterstat .kept b{color:var(--signal)}
+
+  /* Sections */
+  .section{padding:26px 0 6px}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-family:'Spline Sans Mono';font-size:11.5px;font-weight:600;
+    letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);
+    margin-bottom:6px
+  }
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* Story */
+  .story{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+  .story:last-child{border-bottom:none}
+  .rail{padding-top:3px}
+  .score{font-family:'Spline Sans Mono';font-size:13px;font-weight:600;color:var(--signal)}
+  .meter{display:flex;gap:2px;margin-top:6px}
+  .meter i{width:8px;height:3px;background:var(--line);border-radius:1px}
+  .meter i.on{background:var(--signal)}
+  .story h2{font-family:'Schibsted Grotesk';font-weight:700;font-size:19px;letter-spacing:-0.015em;line-height:1.25;margin-bottom:6px}
+  .story h2 a{color:inherit;text-decoration:none}
+  .story h2 a:hover{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
+  .summary{font-size:15px;color:#3A403D;margin-bottom:10px}
+  .why{
+    font-size:14px;color:var(--signal);font-weight:500;
+    padding-left:12px;border-left:2px solid var(--signal);
+    margin-bottom:12px
+  }
+  .why b{font-weight:600}
+  .srcrow{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;font-size:12.5px}
+  .chip{
+    border:1px solid var(--line);background:var(--card);border-radius:99px;
+    padding:3px 10px;color:var(--muted);text-decoration:none
+  }
+  .chip:hover{border-color:var(--muted);color:var(--ink)}
+  .meta{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--muted);margin-left:auto;white-space:nowrap}
+
+  /* Media cards (podcast / video) */
+  .mediacard{
+    display:flex;align-items:center;gap:14px;
+    border:1px solid var(--line);background:var(--card);border-radius:9px;
+    padding:12px 14px;margin-bottom:12px
+  }
+  .mediacard.video{background:#15181B;border-color:#15181B}
+  .mediacard.video .mediatitle{color:#F2F2EE}
+  .mediacard.video .mediadur{color:#9BA3A0}
+  .playbtn{
+    width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--signal);color:#fff;font-size:13px;flex-shrink:0;
+    display:flex;align-items:center;justify-content:center;padding-left:3px
+  }
+  .playbtn:hover{background:#0A553F}
+  .mediainfo{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .mediatitle{font-size:13.5px;font-weight:600}
+  .mediadur{font-size:11px;color:var(--muted);letter-spacing:0.04em}
+  .highlights{
+    display:flex;flex-direction:column;gap:6px;margin-bottom:12px;
+    padding:12px 14px;border-left:2px solid var(--line)
+  }
+  .hl-label{font-size:10.5px;font-weight:600;letter-spacing:0.14em;color:var(--muted)}
+  .hl{font-size:13.5px;color:var(--ink);text-decoration:none;display:flex;gap:10px;align-items:baseline}
+  .hl:hover{color:var(--signal)}
+  .hl .ts{font-size:11.5px;color:var(--signal);font-weight:600;flex-shrink:0}
+
+  /* Opportunity callout */
+  .opp{
+    background:var(--signal-soft);border:1px solid #C9DED3;border-radius:10px;
+    padding:20px 20px 16px;margin:26px 0
+  }
+  .opp .eyebrow{color:var(--signal)}
+  .opp .eyebrow::after{background:#C9DED3}
+  .opp h3{font-family:'Schibsted Grotesk';font-weight:700;font-size:17px;margin-bottom:6px}
+  .opp p{font-size:14.5px;color:#2C4A3E;margin-bottom:8px}
+  .opp .tag{font-family:'Spline Sans Mono';font-size:11.5px;color:var(--signal)}
+
+  /* Activity tracking */
+  .story.read h2 a{color:var(--muted)}
+  .story.read h2 a::after{content:" ✓";color:var(--signal);font-size:0.8em}
+  .story.read .score{color:var(--muted)}
+  .story.read .meter i.on{background:#BFC9C3}
+  .savebtn{cursor:pointer;font-family:'Instrument Sans',system-ui,sans-serif;font-size:12.5px}
+  .savebtn.on{background:var(--signal-soft);border-color:#C9DED3;color:var(--signal);font-weight:600}
+  .youstat b{color:var(--ink)}
+
+  /* Footer / subscribe */
+  .subscribe{
+    margin:40px 0 60px;border:1px solid var(--line);background:var(--card);
+    border-radius:10px;padding:24px;text-align:center
+  }
+  .subscribe h4{font-family:'Schibsted Grotesk';font-weight:700;font-size:18px;margin-bottom:4px}
+  .subscribe p{font-size:14px;color:var(--muted);margin-bottom:14px}
+  .subrow{display:flex;gap:8px;max-width:400px;margin:0 auto}
+  .subrow input{
+    flex:1;border:1px solid var(--line);border-radius:7px;padding:10px 12px;
+    font:inherit;font-size:14px;background:var(--paper)
+  }
+  .subrow button{
+    border:none;border-radius:7px;background:var(--ink);color:var(--paper);
+    font:inherit;font-size:14px;font-weight:600;padding:10px 16px;cursor:pointer
+  }
+  .subrow button:hover{background:#000}
+  footer{border-top:1px solid var(--line);padding:18px 0 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+
+  @media (max-width:560px){
+    .story{grid-template-columns:1fr;gap:8px}
+    .rail{display:flex;align-items:center;gap:10px;padding-top:0}
+    .meter{margin-top:0}
+    .meta{margin-left:0;width:100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .story{animation:rise .4s ease both}
+    @keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap mast">
+    <div class="logo">The Forefront<span>.</span></div>
+    <nav class="mastnav"><a href="../index.html">Today</a><a href="./">Archive</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="dayhead">
+    <div class="datemeta mono"><span>Saturday</span><span class="dot"></span><span>Jan 2, 2027</span></div>
+    <h1>12 things worth your attention today.</h1>
+    <div class="filterstat">
+      <span>Scanned <b>32</b></span>
+      <span class="kept">Kept <b>12</b></span>
+      <span>Total read <b>~14 min</b></span>
+      <span>Filtered out <b>63%</b></span>
+    </div>
+  </div>
+  <section class="section">
+    <div class="eyebrow">Top Signal</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·95</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+      </div>
+      <div>
+        <h2><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" target="_blank" rel="noopener">2026 in LLMs: Agents Go Mainstream, Anthropic IPOs at $1T, Recursive Self-Improvement Emerges</a></h2>
+        <p class="summary">Simon Willison's annual LLM retrospective argues that 2026 was the year AI agents became genuinely useful software, not a research curiosity, and that AI-written code crossed a threshold where 95% AI authorship is unremarkable. The post also notes early signals of recursive self-improvement and a lab business model that unlocked massive capital.</p>
+        <p class="why"><b>Why it matters:</b> This is the highest-signal annual synthesis of where AI actually landed — essential for any founder making product or investment bets that depend on AI capability timelines.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51154827" target="_blank" rel="noopener">Hacker News · 392 pts</a>
+          <a class="chip" href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" target="_blank" rel="noopener">Simon Willison</a>
+          <span class="meta mono">TEXT · 2 SOURCES</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·88</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://news.ycombinator.com/item?id=51147014" target="_blank" rel="noopener">HN Thread: How Developers Are Avoiding AI Vendor Lock-In in Practice</a></h2>
+        <p class="summary">A high-engagement Ask HN thread (694 points, 608 comments) surfaces the actual tools, abstraction layers, and architectural patterns developers are using to stay portable across LLM providers. Unlike punditry, this is real practitioners sharing real production decisions.</p>
+        <p class="why"><b>Why it matters:</b> Understanding the lock-in avoidance strategies your peers are adopting tells you both what architectural decisions to make now and where tooling gaps remain.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51147014" target="_blank" rel="noopener">Hacker News · 694 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·85</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/" target="_blank" rel="noopener">What If Software Demand, Not Developer Supply, Is the Real Bottleneck?</a></h2>
+        <p class="summary">A widely-discussed essay (689 points, 582 comments) argues that the constraint on software output has never been developer hours but rather the ability to identify, specify, and fund valuable software — a bottleneck AI won't dissolve. The implication is that AI coding tools may expand the market for software rather than compress developer wages.</p>
+        <p class="why"><b>Why it matters:</b> If the demand-bottleneck thesis is right, the correct bet is building tools that help non-technical principals specify and validate software, not tools that purely accelerate coding.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51147917" target="_blank" rel="noopener">Hacker News · 689 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·63</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" target="_blank" rel="noopener">Vim Vulnerability Allows Arbitrary Command Execution on Open — Patch Now</a></h2>
+        <p class="summary">A newly disclosed flaw in Vim allows an attacker to execute arbitrary Linux or macOS commands simply by getting a user to open a maliciously crafted file in the editor. The attack surface is broad given Vim's ubiquity in developer and server environments.</p>
+        <p class="why"><b>Why it matters:</b> If any developer on your team uses Vim on a production or development machine, this is an immediately actionable security item requiring a patch or workaround.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51092557" target="_blank" rel="noopener">Hacker News · 316 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <aside class="opp">
+    <div class="eyebrow">Opportunity Hidden in Today's News</div>
+    <h3>2026 in LLMs: Agents Go Mainstream, Anthropic IPOs at $1T, Recursive Self-Improvement Emerges</h3>
+    <p>The normalization of 95% AI-written code suggests a real market for tooling, auditing, and governance layers that help small teams manage AI-generated codebases safely and compliantly.</p>
+    <span class="tag mono">DERIVED FROM TODAY'S STORIES · CONFIDENCE: SPECULATIVE</span>
+  </aside>
+  <section class="section">
+    <div class="eyebrow">AI &amp; Research</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·80</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://spacexsi.com/legal/terms-of-service" target="_blank" rel="noopener">Grok's Terms of Service Claim Irrevocable Rights to Redistribute User-Generated Content</a></h2>
+        <p class="summary">xAI's Grok TOU apparently includes language granting the company an irrevocable, royalty-free right to use, reproduce, and redistribute content users submit — a clause materially broader than competitors' terms. This has legal and strategic implications for any business considering Grok integration or API usage.</p>
+        <p class="why"><b>Why it matters:</b> Any founder evaluating Grok for a product or feeding proprietary data into it needs to understand that the TOU may give xAI perpetual rights to that content.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51152617" target="_blank" rel="noopener">Hacker News · 420 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·75</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1" target="_blank" rel="noopener">LLM Benchmark Gaming Is Worse Than You Think: A Practitioner's Teardown</a></h2>
+        <p class="summary">A high-scoring HN post (630 points, 237 comments) titled 'Blood language' digs into how LLM benchmarks are systematically gamed or misinterpreted, arguing that the gap between benchmark scores and real-world utility is larger and more structurally entrenched than commonly acknowledged. The author proposes more rigorous evaluation approaches.</p>
+        <p class="why"><b>Why it matters:</b> Founders and teams making model selection decisions based on published benchmarks need to understand where those numbers mislead — this post appears to be a substantive practitioner critique, not typical hype.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51156787" target="_blank" rel="noopener">Hacker News · 630 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="section">
+    <div class="eyebrow">Tools &amp; Repos</div>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·78</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/zhinea/tinydroid" target="_blank" rel="noopener">TinyDroid: Full Android 11 Emulator in 50 MB RAM, No VM, Runs in Browser</a></h2>
+        <p class="summary">An open-source Rust project (6,100+ stars) runs Android 11 applications inside a single process without a virtual machine, consuming only 50 MB of RAM, on Windows, Linux, and in the browser. The technical approach — process-level isolation without hypervisor overhead — is a significant engineering departure from existing Android emulation.</p>
+        <p class="why"><b>Why it matters:</b> Ultra-lightweight Android emulation opens real product possibilities in mobile testing, SaaS browser-based app previews, and sandboxed app delivery that were previously cost-prohibitive.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/zhinea/tinydroid" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·72</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/colombo-77/Trapman" target="_blank" rel="noopener">Trapman: Open-Source Honeypot Maze Designed to Trap and Waste AI Attack Agents</a></h2>
+        <p class="summary">A JavaScript project (3,200+ stars) creates an endless, procedurally generated honeypot environment specifically designed to detect, fingerprint, and exhaust automated AI-powered attackers rather than just log them. The approach targets the new class of agentic threats that can navigate traditional honeypots.</p>
+        <p class="why"><b>Why it matters:</b> As AI-powered attack agents become capable of traversing conventional defenses, security tooling that specifically targets agent behavior patterns is a meaningful defensive evolution worth understanding.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/colombo-77/Trapman" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·68</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/" target="_blank" rel="noopener">3D-Printing Custom Server Parts In-House: A Practical Ops Playbook</a></h2>
+        <p class="summary">A detailed writeup (243 points, 116 comments) documents one team's process for designing and printing replacement and custom server rack components — cable guides, blanking panels, brackets — rather than sourcing them. The post covers material selection, tolerances, and the economics that make it worthwhile.</p>
+        <p class="why"><b>Why it matters:</b> Small technical teams running their own hardware can meaningfully cut procurement lead times and costs for low-criticality parts; this is a reproducible playbook, not a one-off hack.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51122560" target="_blank" rel="noopener">Hacker News · 243 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·65</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/DeadInternetStudios/wet-pixels" target="_blank" rel="noopener">Wet Pixels: AI-Powered Real-Time 3D Lighting for Pixel Art, with Godot Integration</a></h2>
+        <p class="summary">An open-source Python toolkit and AI agent skill (6,000+ stars) solves dynamic 3D lighting and weather effects for pixel art games, integrating directly with Godot. The technical approach uses an AI agent to generate normal maps and lighting data at runtime rather than hand-authoring them.</p>
+        <p class="why"><b>Why it matters:</b> Small indie game studios and solo developers can now add production-quality lighting to pixel art without the art budget that previously made it inaccessible.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/DeadInternetStudios/wet-pixels" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·58</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://github.com/anomalyco/bleed" target="_blank" rel="noopener">Bleed: Browser-Based Design Tool with Live Shaders and Agent Integration, No Account Required</a></h2>
+        <p class="summary">An open-source browser tool combines layout, photo editing, live GLSL shaders, and code on a single canvas, and is designed to work with both humans and AI agents as first-class operators. No account or installation required; the agent-native design is the distinguishing architectural choice.</p>
+        <p class="why"><b>Why it matters:</b> A design tool built from the ground up to be operated by AI agents rather than retrofitted suggests a new class of creative automation pipelines that are worth prototyping against.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://github.com/anomalyco/bleed" target="_blank" rel="noopener">GitHub Trending</a>
+          <span class="meta mono">REPO · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="story">
+      <div class="rail">
+        <div class="score">S·55</div>
+        <div class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div>
+        <h2><a href="https://ooopsie.dev/" target="_blank" rel="noopener">OoOpsie: Interactive Simulator for Out-of-Order CPU Pipeline Execution</a></h2>
+        <p class="summary">A browser-based tool (277 points) lets users step through out-of-order execution pipelines interactively, visualizing how modern CPUs speculatively execute, reorder, and commit instructions. It's aimed at developers who want to reason about performance at the microarchitecture level.</p>
+        <p class="why"><b>Why it matters:</b> Developers writing performance-critical code or working on compilers, emulators, or systems software gain a hands-on mental model for microarchitecture that is hard to build from documentation alone.</p>
+        <div class="srcrow">
+          <a class="chip" href="https://news.ycombinator.com/item?id=51146566" target="_blank" rel="noopener">Hacker News · 277 pts</a>
+          <span class="meta mono">TEXT · 1 SOURCE</span>
+        </div>
+      </div>
+    </article>
+  </section>
+</main>
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px">
+    <span>The Forefront — we read 32 things so you don't have to.</span>
+    <span class="mono">EDITED BY A HUMAN · DRAFTED BY AI</span>
+  </div>
+</footer>
+<script>(function(){
+  var KEY = 'forefront:activity:2027-01-02';
+  // localStorage with in-memory fallback (some embedded previews block storage)
+  var store;
+  try {
+    localStorage.setItem('__ff_test','1');
+    localStorage.removeItem('__ff_test');
+    store = localStorage;
+  } catch (e) {
+    var mem = {};
+    store = {
+      getItem: function(k){ return (k in mem) ? mem[k] : null; },
+      setItem: function(k,v){ mem[k] = v; }
+    };
+  }
+
+  function load(){
+    try { return JSON.parse(store.getItem(KEY)) || {read:{}, saved:{}}; }
+    catch(e){ return {read:{}, saved:{}}; }
+  }
+  function persist(){ try { store.setItem(KEY, JSON.stringify(data)); } catch(e){} }
+
+  var data = load();
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+
+  function storyId(s){
+    var h = s.querySelector('h2');
+    return h ? h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60) : '';
+  }
+
+  // Activity stat in the header bar
+  var bar = document.querySelector('.filterstat');
+  var stat = document.createElement('span');
+  stat.className = 'youstat';
+  if (bar) bar.appendChild(stat);
+
+  function render(){
+    var readCount = 0, savedCount = 0;
+    stories.forEach(function(s){
+      var k = storyId(s);
+      var isRead = !!data.read[k], isSaved = !!data.saved[k];
+      if (isRead) readCount++;
+      if (isSaved) savedCount++;
+      s.classList.toggle('read', isRead);
+      var btn = s.querySelector('.savebtn');
+      if (btn){
+        btn.textContent = isSaved ? 'Saved ✓' : 'Save';
+        btn.classList.toggle('on', isSaved);
+      }
+    });
+    stat.innerHTML = 'You: <b>' + readCount + '</b> read · <b>' + savedCount + '</b> saved';
+  }
+
+  stories.forEach(function(s){
+    var k = storyId(s);
+
+    // Any click into the story's content counts as engagement
+    s.querySelectorAll('a, .playbtn, .hl').forEach(function(el){
+      el.addEventListener('click', function(){
+        data.read[k] = Date.now();
+        persist(); render();
+      });
+    });
+
+    // Save button in the source row
+    var row = s.querySelector('.srcrow');
+    if (row){
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'chip savebtn';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        if (data.saved[k]) { delete data.saved[k]; } else { data.saved[k] = Date.now(); }
+        persist(); render();
+      });
+      var meta = row.querySelector('.meta');
+      row.insertBefore(btn, meta || null);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
